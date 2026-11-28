@@ -1,0 +1,46 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Grupo VIP · 3 artes de escassez no PADRÃO DAS POSTAGENS DO INSTAGRAM (instagram-estilo/README.md): assinatura de 3 colunas no topo, Playfair itálica grande, Poppins de peso misto, faixa vinho, faixa dourada com fio, faixa café + pílula. Conta Pedro, 28/11/2026. -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{background:#000}
+.f{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:Poppins}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.a{position:absolute}.S{font-family:'Playfair Display';font-style:italic;font-weight:400}
+.top{position:absolute;top:92px;left:88px;right:88px;display:flex;justify-content:space-between;font-size:20px;letter-spacing:.02em;color:#fff}
+.top b{font-weight:700}.top i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#3797F0;margin-left:6px;vertical-align:-1px}
+.rod{position:absolute;bottom:56px;left:88px;right:88px;display:flex;justify-content:space-between;font-size:15px;letter-spacing:.14em;line-height:1.5;text-transform:uppercase;opacity:.8}
+.vinho{background:#6E1A2A;color:#fff;padding:6px 18px;display:inline-block;font-weight:600;letter-spacing:.04em}
+.balao{display:inline-block;background:#fff;color:#2b2b2b;border-radius:16px;padding:10px 22px;font-size:24px;letter-spacing:.04em;position:relative}
+.balao:after{content:'';position:absolute;left:36px;bottom:-12px;border:12px solid transparent;border-top-color:#fff;border-bottom:0}
+.fio{display:flex;align-items:center;gap:18px;justify-content:center}.fio i{flex:1;height:2px;background:#B9A27A;position:relative}.fio i:before{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:#B9A27A;top:-4px}
+.fio i:first-child:before{left:0}.fio i:last-child:before{right:0}
+.pilula{display:inline-flex;gap:14px;align-items:center;border:2px solid currentColor;border-radius:99px;padding:14px 30px;font-size:24px;font-weight:600;letter-spacing:.06em}
+</style></head><body><div id="x"></div><script>
+const top_=c=>`<div class="top" style="color:${c}"><span><b>CLINICA.</b>DRA<b>JACI</b>CUNHA<i></i></span><span>CIRURGIÃ-DENTISTA</span><span>@clinica.dra<b>jaci</b>cunha</span></div>`;
+const rod=c=>`<div class="rod" style="color:${c}"><span>Dra Jaci Cunha<br>Harmonização facial<br>@clinica.drajacicunha</span><span style="text-align:right">Clínica Dra. Jaci Cunha<br>Av. Militar, em frente à Praça do Viva - Zé Doca/MA.<br>CRO-MA 8514 · procedimentos após avaliação</span></div>`;
+const A={
+// 1 · copia c1-1 (foto inteira + balão + Playfair gigante + sans de peso misto)
+1:`<div class="bg" style="background-image:url(hd/jaci-off-white-frasco-botox.png)"></div>
+<div class="a" style="inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0,transparent 25%,transparent 45%,rgba(30,18,14,.85) 82%)"></div>${top_('#fff')}
+<div class="a" style="left:0;right:0;top:700px;text-align:center"><div class="balao">GRUPO <b>VIP</b> · SÓ ATÉ 30/11</div>
+<div class="S" style="color:#fff;font-size:104px;line-height:1;margin-top:16px">Últimas vagas<br>de novembro</div>
+<div style="color:#fff;font-size:36px;margin-top:22px;font-weight:300">toxina botulínica com <b style="font-weight:700">35% off</b></div>
+<div style="color:#fff;font-size:36px;font-weight:300">preenchimento com <b style="font-weight:700">15% off</b></div></div>${rod('#fff')}`,
+// 2 · copia "Bioestimulador" (creme, faixa dourada com fio, número) + faixas vinho de "E EU SEMPRE AVISO"
+2:`<div class="bg" style="background:#F3EADD"></div>${top_('#6B4E3D')}
+<div class="a" style="left:0;right:0;top:250px;text-align:center;color:#6B4E3D"><div style="font-size:26px;letter-spacing:.3em;font-weight:600">AGENDAMENTOS ATÉ</div>
+<div class="S" style="font-size:300px;line-height:1;color:#B9A27A">30/11</div>
+<div class="fio" style="margin:10px 140px 0"><i></i><span class="S" style="font-size:60px">depois, a condição acaba</span><i></i></div></div>
+<div class="a" style="left:0;right:0;top:820px;text-align:center"><div><span class="vinho" style="font-size:44px">35% OFF · TOXINA BOTULÍNICA</span></div>
+<div style="margin-top:18px"><span class="vinho" style="font-size:44px">15% OFF · PREENCHIMENTO</span></div>
+<div style="color:#6B4E3D;font-size:28px;margin-top:40px">Exclusivo para quem está no <b>grupo VIP</b>.</div></div>${rod('#6B4E3D')}`,
+// 3 · copia "Antes de qualquer procedimento, eu observo" (foto + faixa café + pílula com seta)
+3:`<div class="bg" style="background-image:url(hd/jaci-off-white-sofa-sorrindo.png)"></div>
+<div class="a" style="inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2) 0,transparent 22%,transparent 50%,rgba(30,18,14,.8) 85%)"></div>${top_('#fff')}
+<div class="a" style="left:0;right:0;top:760px;text-align:center"><span class="S" style="background:#4A3328;color:#fff;font-size:76px;padding:4px 26px;line-height:1.25;-webkit-box-decoration-break:clone;box-decoration-break:clone">Restam poucos horários</span>
+<div style="color:#fff;font-size:32px;margin-top:22px;font-style:italic;font-weight:300">Quem <b style="font-weight:700">agenda primeiro</b>, <u>garante a condição</u>.</div>
+<div style="color:#fff;font-size:28px;margin-top:10px;font-weight:300">Toxina <b style="font-weight:700">35% off</b> · Preenchimento <b style="font-weight:700">15% off</b> · até 30/11</div>
+<div class="pilula" style="color:#fff;margin-top:36px">CHAME NO PRIVADO <span>→</span></div></div>${rod('#fff')}`};
+const i=+new URLSearchParams(location.search).get('a')||1;document.getElementById('x').innerHTML=`<section class="f">${A[i]}</section>`;
+Promise.all([document.fonts.ready,new Promise(r=>{const m=new Image();m.onload=m.onerror=r;m.src=(getComputedStyle(document.querySelector('.bg')).backgroundImage.match(/url\("?(.*?)"?\)/)||[])[1]||''})]).then(()=>window.pronto=true);
+</script></body></html>
