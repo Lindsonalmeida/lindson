@@ -1,0 +1,25 @@
+{
+  "_leia": "Robô WhatsApp da Clínica Dra. Jaci Cunha (conta Lindson, 28/11/2026). SEPARADO do time VIRTÙ: outro número, fila /api/sdr-jaci, token próprio. Teto conservador. Horas em 24h, intervalo em minutos.",
+  "jaci": {
+    "nome": "Robô Jaci",
+    "inicio": "",
+    "teto": 25,
+    "inicial": 20,
+    "aumento": 5,
+    "hora_ini": "09:00",
+    "hora_fim": "18:00",
+    "intervalo_min": 6,
+    "intervalo_max": 13,
+    "digitando": true,
+    "fim_de_semana": false,
+    "teto_followups": 25
+  },
+  "publico": {
+    "genero": "feminino",
+    "idade_minima": null,
+    "excluir_se_declarar_menor": true,
+    "ddd": "98",
+    "cidades": ["Zé Doca", "Araguanã", "Governador Newton Bello"],
+    "fonte_cidades": "Wikipédia/IBGE, verbete Zé Doca (infobox de limites): Araguanã ao norte e Governador Newton Bello ao sul fazem divisa com Zé Doca; são as sedes vizinhas mais próximas pela BR-316. Consultado em 28/11/2026."
+  }
+}

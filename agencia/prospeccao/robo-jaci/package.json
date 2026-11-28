@@ -1,0 +1,3 @@
+{ "name": "robo-jaci", "private": true, "type": "module",
+  "scripts": { "start": "node robo.js", "importar": "node importar.js", "test": "node testes/filtro.test.mjs" },
+  "dependencies": { "whatsapp-web.js": "1.34.7", "qrcode-terminal": "0.12.0" } }

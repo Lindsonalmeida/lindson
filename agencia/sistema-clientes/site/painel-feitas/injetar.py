@@ -24,7 +24,7 @@ def injetar(pasta, _de_novo=False):
         i = s.rfind('</body>'); s = s[:i] + tags + '\n' + s[i:] if i > -1 else s + '\n' + TAG + '\n'
         open(p, 'w').write(s); feitos.append(f)
     if feitos and not _de_novo: injetar(pasta, True)  # 2ª passada: painel recém-montado às vezes só ganha o postados.js na segunda (visto na Mova, 20/11/2026)
-    return feitos + biblioteca(pasta)
+    return feitos + biblioteca(pasta) + robo_jaci(pasta)
 
 def biblioteca(pasta):
     """Menu lateral "Biblioteca" em todo painel de cliente (pedido do Lindson, 20/11/2026; Builder Squad, conta Lindson).
@@ -41,4 +41,15 @@ def biblioteca(pasta):
         i = s.rfind('</body>'); s = s[:i] + tag + '\n' + s[i:] if i > -1 else s + '\n' + tag + '\n'
         open(p, 'w').write(s); feitos.append(f + ' (biblioteca)')
     return feitos
+def robo_jaci(pasta):
+    """Aba "Robô WhatsApp" só no painel da Jaci (robô separado do VIRTÙ, /api/sdr-jaci). Conta Lindson, 28/11/2026."""
+    js = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'painel-robo-jaci', 'robo-jaci.js')
+    p = os.path.join(pasta, 'jaci.html')
+    if not os.path.exists(js) or not os.path.exists(p): return []
+    shutil.copy(js, os.path.join(pasta, 'robo-jaci.js'))
+    s = open(p).read()
+    if '/painel/robo-jaci.js' in s: return []
+    i = s.rfind('</body>'); tag = '<script src="/painel/robo-jaci.js"></script>'
+    s = s[:i] + tag + '\n' + s[i:] if i > -1 else s + '\n' + tag + '\n'
+    open(p, 'w').write(s); return ['jaci.html (robô whatsapp)']
 if __name__ == '__main__': print(injetar(sys.argv[1]))

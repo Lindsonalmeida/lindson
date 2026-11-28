@@ -1,0 +1,9 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+token.txt
+enviados-*.json
+ja-enviados.json
+followups-*.json
+contatos/
+revisao-*.csv
