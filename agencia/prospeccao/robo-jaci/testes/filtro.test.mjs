@@ -20,3 +20,9 @@ const vcf = 'BEGIN:VCARD\nVERSION:3.0\nFN:Francisca Lima\nTEL;TYPE=CELL:+55 98 9
 r = classificar(lerVCF(vcf), { ...op, regiaoConfirmada: true });
 assert.deepEqual(r.enviar.map(x => x.wa), ['5598982220001']);
 console.log('filtro ok');
+// importar-grupo (28/11/2026): filtro de mulheres, revisão, origem grupo, sem cidade, convite
+{ const { classificarGrupo, codigoConvite } = await import('../filtro.js');
+  const r = classificarGrupo([{ nome: 'Maria Souza', fone: '5598981112222' }, { nome: 'João', fone: '5598981113333' }, { nome: '', fone: '5511981114444' }, { nome: 'Clínica', fone: '5598981115555', eu: true }]);
+  if (r.enviar.length !== 1 || r.enviar[0].origem !== 'grupo' || r.revisao.length !== 1 || r.fora.length !== 2) throw new Error('classificarGrupo');
+  if (codigoConvite('https://chat.whatsapp.com/ABCDEFGHIJ1234567890xy') !== 'ABCDEFGHIJ1234567890xy') throw new Error('convite');
+  console.log('importar-grupo ok'); }

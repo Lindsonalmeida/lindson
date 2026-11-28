@@ -15,4 +15,6 @@ $l = $sh.CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Ro
 $l.TargetPath = Join-Path $pasta 'iniciar.cmd'; $l.WorkingDirectory = $pasta; $l.Save()
 $l = $sh.CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Importar contatos Jaci.lnk'))
 $l.TargetPath = Join-Path $pasta 'importar.cmd'; $l.WorkingDirectory = $pasta; $l.Save()
-Write-Host "`nPronto. Ícones 'Robô Jaci' e 'Importar contatos Jaci' na Área de Trabalho."
+$l = $sh.CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'Importar grupo Jaci.lnk'))
+$l.TargetPath = Join-Path $pasta 'importar-grupo.cmd'; $l.WorkingDirectory = $pasta; $l.Save()
+Write-Host "`nPronto. Ícones 'Robô Jaci', 'Importar contatos Jaci' e 'Importar grupo Jaci' na Área de Trabalho."

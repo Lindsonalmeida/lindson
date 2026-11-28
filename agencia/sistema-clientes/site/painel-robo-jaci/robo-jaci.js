@@ -34,22 +34,23 @@
     const j = await r.json().catch(() => ({})); if (!r.ok) alert(j.erro || 'Não deu certo.'); await carrega();
   }
   const quando = s => s ? new Date(s).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';
-  const GRUPOS = { conversas: ['respondeu', 'agendar', 'humano'], revisao: ['revisao'], fila: ['fila', 'reservado'], enviados: ['enviado', 'perdido'], parados: ['optout', 'menor', 'semwa', 'excluido'] };
+  const GRUPOS = { conversas: ['respondeu', 'agendar', 'humano'], revisao: ['revisao'], fila: ['fila', 'reservado'], enviados: ['enviado', 'perdido'], parados: ['optout', 'menor', 'semwa', 'excluido'], parceiros: null, grupo: null };
   V.robo = () => {
     if (!D) { if (!carregando) carrega(); return `<p class="rb-nota">${erro ? esc(erro) : 'Carregando o robô…'}</p>`; }
     const c = D.contadores, R = D.robo || {}, vivo = R.visto && Date.now() - Date.parse(R.visto) < 15 * 60e3;
-    const lista = D.leads.filter(x => GRUPOS[FILTRO].includes(x.etapa)).slice().reverse().slice(0, 300);
+    const lista = D.leads.filter(x => FILTRO === 'parceiros' ? x.segmento === 'parceiros' : FILTRO === 'grupo' ? x.origem === 'grupo' : GRUPOS[FILTRO].includes(x.etapa)).slice().reverse().slice(0, 300);
     return `<div class="rb-est"><span><i class="${vivo && !R.pausado ? 'on' : ''}"></i>${R.pausado ? 'Pausado' : vivo ? esc(R.estado || 'Ligado') : 'Desligado (abra o Robô Jaci no PC)'}</span>
 <span>Hoje: ${c.hoje}/${R.limite || 20}</span><span>Último sinal: ${quando(R.visto) || 'nunca'}</span>
 <button class="rb-b" data-rb="${R.pausado ? 'retomar' : 'pausar'}">${R.pausado ? 'Retomar envios' : 'Pausar envios'}</button><button class="rb-b" data-rb="atualizar">Atualizar</button></div>
 <div class="rb-num"><div><b>${c.fila}</b><span>Na fila</span></div><div><b>${c.enviados}</b><span>Enviados</span></div><div><b>${c.respostas}</b><span>Respostas</span></div>
 <div><b>${c.agendar}</b><span>Querem agendar</span></div><div><b>${c.humano}</b><span>Com a equipe</span></div><div><b>${c.revisao}</b><span>Para revisar</span></div><div><b>${c.optout}</b><span>Pediram p/ parar</span></div></div>
-<div class="rb-filtros">${Object.keys(GRUPOS).map(k => `<button class="rb-b" data-rbf="${k}" aria-pressed="${k === FILTRO}">${{ conversas: 'Conversas', revisao: 'Revisão manual', fila: 'Fila', enviados: 'Enviados', parados: 'Opt-out e parados' }[k]}</button>`).join('')}</div>
+<div class="rb-filtros">${Object.keys(GRUPOS).map(k => `<button class="rb-b" data-rbf="${k}" aria-pressed="${k === FILTRO}">${{ conversas: 'Conversas', revisao: 'Revisão manual', fila: 'Fila', enviados: 'Enviados', parados: 'Opt-out e parados', parceiros: 'Parceiros (' + (c.parceiros || 0) + ')', grupo: 'Grupo da clínica (' + (c.grupo || 0) + ')' }[k]}</button>`).join('')}</div>
+${FILTRO === 'parceiros' ? '<p class="rb-nota">Negócios de Zé Doca, Araguanã e Gov. Newton Bello convidados para parceria de indicação (B2B). Mensagem e follow-up próprios (D+3 e D+6); sem preço nem procedimento. Quem aceitar conversar vem para "Com a equipe".</p>' : ''}
 ${FILTRO === 'revisao' ? '<p class="rb-nota">Contatos que o robô não pôde confirmar (nome que serve para os dois sexos, nome fora da lista ou cidade não informada). Libere só quem for mulher e da região; o robô nunca adivinha.</p>' : ''}
 ${FILTRO === 'conversas' ? '<p class="rb-nota">"Quer agendar" e "Com a equipe" esperam alguém da clínica responder no WhatsApp (o robô já parou nessas conversas). Preço, queixa de saúde e irritação sempre vêm para cá.</p>' : ''}
 <div class="rb-wrap"><table class="rb-tab"><thead><tr><th>Nome</th><th>WhatsApp</th><th>Situação</th><th>Detalhe</th><th></th></tr></thead><tbody>
 ${lista.map(x => `<tr><td>${esc(x.nome)}</td><td><a href="https://wa.me/${esc(x.wa)}" target="_blank" rel="noopener">${esc(x.wa.slice(2))}</a></td><td>${ET[x.etapa] || esc(x.etapa)}</td>
-<td>${esc(x.agendar ? 'Prefere ' + [x.agendar.dia, x.agendar.periodo].filter(Boolean).join(', ') : x.motivo || x.cidade || '')}${x.enviadoEm ? '<br><small>enviado ' + quando(x.enviadoEm) + '</small>' : ''}</td>
+<td>${esc(x.agendar ? 'Prefere ' + [x.agendar.dia, x.agendar.periodo].filter(Boolean).join(', ') : (x.segmento === 'parceiros' ? 'Parceiro · ' + (x.nicho || '') + ' · ' + (x.cidade || '') : x.origem === 'grupo' ? 'Grupo da clínica · ' : '') + (x.motivo || x.cidade || ''))}${x.enviadoEm ? '<br><small>enviado ' + quando(x.enviadoEm) + '</small>' : ''}</td>
 <td>${x.etapa === 'revisao' ? `<button class="rb-b" data-rba="liberar" data-id="${esc(x.id)}">Liberar</button><button class="rb-b" data-rba="excluir" data-id="${esc(x.id)}">Excluir</button>` : ['humano', 'agendar'].includes(x.etapa) ? `<button class="rb-b" data-rba="devolver" data-id="${esc(x.id)}">Devolver ao robô</button>` : ''}</td></tr>`).join('') || '<tr><td colspan="5">Nada aqui por enquanto.</td></tr>'}
 </tbody></table></div>`;
   };

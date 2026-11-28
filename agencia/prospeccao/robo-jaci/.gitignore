@@ -7,3 +7,4 @@ ja-enviados.json
 followups-*.json
 contatos/
 revisao-*.csv
+config.local.json

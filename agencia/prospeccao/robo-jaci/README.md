@@ -11,6 +11,9 @@ Separado do time VIRTÙ (`robo-sdr/`): outro chip (o número da clínica), sess�
 2. Descompacte `robo-jaci.zip`, dê dois cliques em `instalar.cmd` e cole o token do Robô Jaci.
 3. Abra o ícone **Robô Jaci**. No celular da clínica: WhatsApp → Aparelhos conectados → Conectar um aparelho → leia o QR.
 4. Exporte os contatos (Google Contatos → Exportar → CSV do Google; ou no celular, Contatos → Exportar .vcf) e arraste o arquivo em cima do ícone **Importar contatos Jaci**. Responda "s" se todos forem da região.
-5. Acompanhe no painel da Jaci, aba **Robô WhatsApp**: fila, enviados, respostas, opt-outs e a revisão manual (nomes que servem para os dois sexos ou sem cidade).
+5. **Grupo da clínica:** feche o Robô Jaci, abra **Importar grupo Jaci** e cole o link de convite do grupo (ou ENTER para escolher na lista). Se o número da clínica não estiver no grupo, aparece um aviso e só entra se você digitar `s`. Mulheres vão para a fila, nomes duvidosos para a revisão, todos com origem "grupo" (sem filtro de cidade). Cada pessoa recebe uma mensagem de reativação **no privado** (nunca no grupo), no mesmo ritmo de 30/dia. O link não fica salvo em arquivo público (só como argumento ou em `config.local.json`).
+6. Acompanhe no painel da Jaci, aba **Robô WhatsApp**: fila, enviados, respostas, opt-outs e a revisão manual (nomes que servem para os dois sexos ou sem cidade).
+
+**Parceiros (B2B):** negócios da região convidados para parceria de indicação entram pela Central (semente em `functions/_sdr_jaci_parceiros.js` no privado), com mensagem e follow-up próprios (D+3, D+6). Aba Robô WhatsApp → Parceiros.
 
 Teste dos filtros: `node testes/filtro.test.mjs`. Lista de contatos nunca vai para o GitHub (`contatos/` e `revisao-*.csv` no `.gitignore`).

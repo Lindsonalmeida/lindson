@@ -131,3 +131,24 @@ export function classificar(contatos, op) {
   }
   return { enviar, revisao, fora };
 }
+
+// ---- importar-grupo.js (28/11/2026): participantes do grupo da clínica
+export const codigoConvite = t => { const m = String(t || '').match(/chat\.whatsapp\.com\/(?:invite\/)?([A-Za-z0-9]{10,40})/); return m ? m[1] : (/^[A-Za-z0-9]{18,40}$/.test(String(t).trim()) ? String(t).trim() : ''); };
+
+// classifica os participantes: homem sai, nome ambíguo/sem nome vai para revisão, mulher vai para a fila. Cidade não conta.
+export function classificarGrupo(pessoas) {
+  const enviar = [], revisao = [], fora = [], vistos = new Set();
+  for (const p of pessoas) {
+    const wa = normalizaFone(p.fone); const nome = String(p.nome || '').trim();
+    if (!wa) { fora.push({ nome, motivo: 'sem celular válido' }); continue; }
+    if (vistos.has(wa)) continue; vistos.add(wa);
+    if (p.eu) { fora.push({ nome, wa, motivo: 'é o número da clínica' }); continue; }
+    const item = { nome: nome || 'Cliente', wa, cidade: '', origem: 'grupo' };
+    const g = nome ? generoPorNome(nome) : { g: '?', motivo: 'sem nome no contato' };
+    if (g.g === 'M') fora.push({ ...item, motivo: 'masculino' });
+    else if (g.g === 'F') enviar.push({ ...item, status: 'fila', motivo: 'grupo da clínica' });
+    else revisao.push({ ...item, status: 'revisao', motivo: 'grupo da clínica · ' + (g.motivo || 'nome não identificado') });
+  }
+  return { enviar, revisao, fora };
+}
+
