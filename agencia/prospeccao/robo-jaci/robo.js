@@ -50,7 +50,7 @@ let pronto = false; setTimeout(() => { if (!pronto) { diz('WhatsApp não abriu e
 
 const meus = new Set(), ultimoEnvio = {}, ocupado = new Set(), pendente = {};
 async function digitaEEnvia(chatId, texto) {
-  if (!String(chatId).endsWith('@c.us')) throw new Error('envio bloqueado: só conversa privada (nunca em grupo)');
+  if (!/@(c\.us|lid)$/.test(String(chatId))) throw new Error('envio bloqueado: só conversa privada (nunca em grupo)');
   try { const chat = await wa.getChatById(chatId); await chat.sendSeen(); await espera(1500 + Math.random() * 2500); if (CFG.digitando) await chat.sendStateTyping(); } catch (e) {}
   await espera(Math.min(texto.length * 55, 12000) + Math.random() * 2500);
   meus.add(texto.trim()); await wa.sendMessage(chatId, texto); ultimoEnvio[chatId] = Date.now();
