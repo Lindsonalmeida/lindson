@@ -72,11 +72,14 @@ async function umEnvio() {
   if (!id) { await api('', { acao: 'semwa', id: c.id }); diz(`${c.nome}: sem WhatsApp`); return 'pulou'; }
   // imagem de abertura (Lindson 28/11): vai antes do texto, se o arquivo existir e estiver no prazo (imagem_ate)
   const IMG = join(PASTA, CFG.imagem || 'imagem-abertura.jpg');
-  if (existsSync(IMG) && (!CFG.imagem_ate || hoje() <= CFG.imagem_ate)) {
-    try { await wa.sendMessage(id._serialized, MessageMedia.fromFilePath(IMG)); await espera(3000 + Math.random() * 3000); } catch (e) { diz('Imagem não foi:', e.message); }
-  }
+  const comImg = existsSync(IMG) && (!CFG.imagem_ate || hoje() <= CFG.imagem_ate);
   const partes = c.msg.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
-  for (let i = 0; i < partes.length; i++) { if (i) await espera(3000 + Math.random() * 4000); await digitaEEnvia(id._serialized, partes[i]); }
+  for (let i = 0; i < partes.length; i++) { if (i) await espera(3000 + Math.random() * 4000); await digitaEEnvia(id._serialized, partes[i]);
+    if (i === 0 && comImg) { // imagem depois da saudação (com a conversa já aberta, o WhatsApp aceita a mídia)
+      await espera(2500 + Math.random() * 2500);
+      try { const chat = await wa.getChatById(id._serialized); await chat.sendMessage(MessageMedia.fromFilePath(IMG), { sendSeen: false }); }
+      catch (e) { try { await wa.sendMessage(id._serialized, MessageMedia.fromFilePath(IMG), { sendSeen: false }); } catch (e2) { diz('Imagem não foi:', e2.message); } }
+    } }
   NOVAS.soma(); somaJa(c.wa); await api('', { acao: 'enviado', id: c.id });
   diz(`${c.nome}: enviado ✓ (${NOVAS.ler()}/${limiteDoDia(CFG)} hoje)`); return 'ok';
 }
