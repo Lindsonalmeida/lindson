@@ -26,12 +26,15 @@ const argLink = process.argv.slice(2).find(a => !a.startsWith('--')) || LOCAL.co
   wa.on('qr', qr => { console.log('\nEscaneie com o WhatsApp DA CLÍNICA (Aparelhos conectados → Conectar um aparelho):'); qrcode.generate(qr, { small: true }); });
   wa.on('ready', async () => {
     try {
-      const chats = (await wa.getChats()).filter(c => c.isGroup); let grupo = null;
-      const cod = codigoConvite(argLink);
+      await new Promise(r => setTimeout(r, 8000)); // espera o WhatsApp Web carregar as conversas
+      const cod = codigoConvite(argLink); let grupo = null;
+      const listaGrupos = async () => { try { return (await wa.getChats()).filter(c => c.isGroup); } catch (e) { console.log('(não consegui listar os grupos: ' + e.message + ')'); return []; } };
+      const chats = cod ? [] : await listaGrupos();
       if (cod) {
         const info = await wa.getInviteInfo(cod); const gid = info && (info.id && (info.id._serialized || info.id));
         console.log('Convite do grupo:', info && (info.subject || info.groupMetadata?.subject) || '(sem nome)');
-        grupo = chats.find(c => c.id._serialized === gid);
+        try { grupo = gid ? await wa.getChatById(gid) : null; if (grupo && !grupo.isGroup) grupo = null; } catch (e) { grupo = null; }
+        if (grupo) { try { const m = grupo.groupMetadata || {}; if (!m.participants && !grupo.participants?.length) grupo = null; } catch (e) {} }
         if (!grupo) {
           console.log('\nAVISO: o número da clínica ainda NÃO está nesse grupo.');
           if (!/^s$/i.test((await rl.question('Entrar no grupo com o número da clínica? Só entra se digitar s (s/n) ')).trim())) { console.log('Não entrei. Nada foi importado.'); process.exit(0); }
@@ -59,7 +62,7 @@ const argLink = process.argv.slice(2).find(a => !a.startsWith('--')) || LOCAL.co
       const resp = await fetch(CENTRAL, { method: 'POST', headers: { Authorization: 'Bearer ' + TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify({ acao: 'adicionar', contatos: r.enviar.concat(r.revisao) }) });
       const j = await resp.json(); if (!resp.ok) { console.log('Erro da Central:', j.erro || resp.status); process.exit(1); }
       console.log(`Pronto: ${j.adicionados} novos na fila (${j.revisao} na revisão), ${j.fora.length} já estavam lá ou pediram para parar. Nada foi enviado no grupo.`);
-    } catch (e) { console.log('Erro:', e.message); }
+    } catch (e) { console.log('Erro:', e && (e.stack || e.message || e)); console.log('\nTente de novo em 1 minuto; se repetir, mande um print.'); }
     process.exit(0);
   });
   wa.initialize();
