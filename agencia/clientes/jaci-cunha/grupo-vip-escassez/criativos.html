@@ -1,0 +1,40 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Grupo VIP · 3 artes de escassez no PADRÃO DAS POSTAGENS DO INSTAGRAM (instagram-estilo/README.md): assinatura de 3 colunas no topo, Playfair itálica grande, Poppins de peso misto, faixa vinho, faixa dourada com fio, faixa café + pílula. Conta Pedro, 28/11/2026. -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{background:#000}
+.f{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.a{position:absolute}.S{font-family:'Playfair Display';font-style:italic;font-weight:400}
+.top{position:absolute;top:250px;left:88px;right:88px;display:flex;justify-content:space-between;font-size:20px;letter-spacing:.02em;color:#fff}
+.top b{font-weight:700}.top i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#3797F0;margin-left:6px;vertical-align:-1px}
+.rod{position:absolute;bottom:330px;left:88px;right:88px;display:flex;justify-content:space-between;font-size:15px;letter-spacing:.14em;line-height:1.5;text-transform:uppercase;opacity:.8}
+.vinho{background:#6E1A2A;color:#fff;padding:6px 18px;display:inline-block;font-weight:600;letter-spacing:.04em}
+.balao{display:inline-block;background:#fff;color:#2b2b2b;border-radius:16px;padding:10px 22px;font-size:24px;letter-spacing:.04em;position:relative}
+.balao:after{content:'';position:absolute;left:36px;bottom:-12px;border:12px solid transparent;border-top-color:#fff;border-bottom:0}
+.fio{display:flex;align-items:center;gap:18px;justify-content:center}.fio i{flex:1;height:2px;background:#B9A27A;position:relative}.fio i:before{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:#B9A27A;top:-4px}
+.fio i:first-child:before{left:0}.fio i:last-child:before{right:0}
+.pilula{display:inline-flex;gap:14px;align-items:center;border:2px solid currentColor;border-radius:99px;padding:14px 30px;font-size:24px;font-weight:600;letter-spacing:.06em}
+</style></head><body><div id="x"></div><script>
+const top_=c=>`<div class="top" style="color:${c}"><span><b>CLINICA.</b>DRA<b>JACI</b>CUNHA<i></i></span><span>CIRURGIÃ-DENTISTA</span><span>@clinica.dra<b>jaci</b>cunha</span></div>`;
+const rod=c=>`<div class="rod" style="color:${c}"><span>Dra Jaci Cunha<br>Harmonização facial</span><span style="text-align:right">Av. Militar, em frente à Praça do Viva - Zé Doca/MA.<br>CRO-MA 8514 · procedimentos após avaliação</span></div>`;
+const foto=f=>`<div class="bg" style="background-image:url(hd/${f}.png)"></div><div class="a" style="inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0,transparent 20%,transparent 42%,rgba(30,18,14,.88) 78%)"></div>`;
+const cta=(t,c='#fff')=>`<div class="pilula" style="color:${c};margin-top:40px;font-size:30px">${t} <span>→</span></div>`;
+const A={
+1:`${foto('jaci-nude-sofa-corpo-inteiro')}${top_('#fff')}<div class="a" style="left:0;right:0;top:980px;text-align:center;color:#fff"><div class="balao" style="font-size:28px">HARMONIZAÇÃO <b>NATURAL</b></div>
+<div class="S" style="font-size:112px;line-height:1.02;margin-top:16px">Você, só que<br>mais descansada.</div><div style="font-size:34px;font-weight:300;margin-top:20px">sem exagero, sem <b style="font-weight:700">cara de procedimento</b></div>${cta('AGENDE SUA AVALIAÇÃO')}</div>${rod('#fff')}`,
+2:`<div class="bg" style="background:#F3EADD"></div>${top_('#6B4E3D')}<div class="a" style="left:96px;right:96px;top:470px;color:#6B4E3D;text-align:center">
+<div style="font-size:30px;letter-spacing:.3em;font-weight:600">ANTES DE QUALQUER PROCEDIMENTO</div><div class="S" style="font-size:118px;line-height:1.05;margin-top:30px">eu observo<br>o seu rosto.</div>
+<div style="margin-top:50px;text-align:left;font-size:36px;line-height:1.9">${['Como você <b>sorri</b> e se expressa','O que <b>incomoda</b> você no espelho','O que <b>combina</b> com o seu rosto'].map(t=>`<div><span style="display:inline-block;width:38px;height:38px;border-radius:50%;background:#2F5D50;color:#fff;font-size:22px;text-align:center;line-height:38px;margin-right:18px">✓</span>${t}</div>`).join('')}</div>
+<div class="fio" style="margin:50px 60px 0"><i></i><span class="S" style="font-size:52px;color:#B9A27A">planejamento é tudo</span><i></i></div>${cta('CONHEÇA A AVALIAÇÃO','#6E1A2A')}</div>${rod('#6B4E3D')}`,
+3:`${foto('jaci-off-white-frasco-botox')}${top_('#fff')}<div class="a" style="left:0;right:0;top:1000px;text-align:center;color:#fff"><div class="balao" style="font-size:28px">TOXINA <b>BOTULÍNICA</b></div>
+<div class="S" style="font-size:112px;line-height:1.02;margin-top:16px">Suavizar sem<br>congelar.</div><div style="font-size:34px;font-weight:300;margin-top:20px">a dose certa preserva <b style="font-weight:700">as suas expressões</b></div>${cta('TIRE SUAS DÚVIDAS')}</div>${rod('#fff')}`,
+4:`<div class="bg" style="background:#6E1A2A"></div>${top_('#F3EADD')}<div class="a" style="left:96px;right:96px;top:560px;color:#F3EADD;text-align:center">
+<div style="font-size:30px;letter-spacing:.3em;font-weight:600;opacity:.85">E EU SEMPRE AVISO</div><div class="S" style="font-size:124px;line-height:1.05;margin-top:30px">Natural não é<br>fazer pouco.</div>
+<div style="margin-top:30px"><span style="background:#F3EADD;color:#6E1A2A;padding:6px 20px;font-size:44px;font-weight:600">É fazer o certo para você.</span></div>
+<div style="font-size:32px;margin-top:50px;font-weight:300;line-height:1.5">Cada rosto tem um planejamento.<br>O procedimento só é indicado <b style="font-weight:700">depois da avaliação</b>.</div>${cta('CHAME NO WHATSAPP','#F3EADD')}</div>${rod('#F3EADD')}`,
+5:`${foto('jaci-off-white-sofa-sorrindo')}${top_('#fff')}<div class="a" style="left:0;right:0;top:980px;text-align:center"><span class="S" style="background:#4A3328;color:#fff;font-size:92px;padding:4px 30px;line-height:1.3;-webkit-box-decoration-break:clone;box-decoration-break:clone">Vem me conhecer</span>
+<div style="color:#fff;font-size:36px;margin-top:28px;font-weight:300">Harmonização facial em <b style="font-weight:700">Zé Doca/MA</b></div><div style="color:#fff;font-size:30px;margin-top:10px;font-style:italic;font-weight:300">um atendimento com calma, do jeito que você merece</div>${cta('AGENDE SUA AVALIAÇÃO')}</div>${rod('#fff')}`};
+const i=+new URLSearchParams(location.search).get('a')||1;document.getElementById('x').innerHTML=`<section class="f">${A[i]}</section>`;
+Promise.all([document.fonts.ready,new Promise(r=>{const m=new Image();m.onload=m.onerror=r;m.src=(getComputedStyle(document.querySelector('.bg')).backgroundImage.match(/url\("?(.*?)"?\)/)||[])[1]||''})]).then(()=>window.pronto=true);
+</script></body></html>
