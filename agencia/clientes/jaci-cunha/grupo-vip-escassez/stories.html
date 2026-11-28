@@ -1,0 +1,38 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Grupo VIP · 3 artes de escassez no PADRÃO DAS POSTAGENS DO INSTAGRAM (instagram-estilo/README.md): assinatura de 3 colunas no topo, Playfair itálica grande, Poppins de peso misto, faixa vinho, faixa dourada com fio, faixa café + pílula. Conta Pedro, 28/11/2026. -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{background:#000}
+.f{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.a{position:absolute}.S{font-family:'Playfair Display';font-style:italic;font-weight:400}
+.top{position:absolute;top:250px;left:88px;right:88px;display:flex;justify-content:space-between;font-size:20px;letter-spacing:.02em;color:#fff}
+.top b{font-weight:700}.top i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#3797F0;margin-left:6px;vertical-align:-1px}
+.rod{position:absolute;bottom:330px;left:88px;right:88px;display:flex;justify-content:space-between;font-size:15px;letter-spacing:.14em;line-height:1.5;text-transform:uppercase;opacity:.8}
+.vinho{background:#6E1A2A;color:#fff;padding:6px 18px;display:inline-block;font-weight:600;letter-spacing:.04em}
+.balao{display:inline-block;background:#fff;color:#2b2b2b;border-radius:16px;padding:10px 22px;font-size:24px;letter-spacing:.04em;position:relative}
+.balao:after{content:'';position:absolute;left:36px;bottom:-12px;border:12px solid transparent;border-top-color:#fff;border-bottom:0}
+.fio{display:flex;align-items:center;gap:18px;justify-content:center}.fio i{flex:1;height:2px;background:#B9A27A;position:relative}.fio i:before{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:#B9A27A;top:-4px}
+.fio i:first-child:before{left:0}.fio i:last-child:before{right:0}
+.pilula{display:inline-flex;gap:14px;align-items:center;border:2px solid currentColor;border-radius:99px;padding:14px 30px;font-size:24px;font-weight:600;letter-spacing:.06em}
+</style></head><body><div id="x"></div><script>
+const top_=c=>`<div class="top" style="color:${c}"><span><b>CLINICA.</b>DRA<b>JACI</b>CUNHA<i></i></span><span>CIRURGIÃ-DENTISTA</span><span>@clinica.dra<b>jaci</b>cunha</span></div>`;
+const rod=c=>`<div class="rod" style="color:${c}"><span>Dra Jaci Cunha<br>Harmonização facial</span><span style="text-align:right">Av. Militar, em frente à Praça do Viva - Zé Doca/MA.<br>CRO-MA 8514 · procedimentos após avaliação</span></div>`;
+const foto=f=>`<div class="bg" style="background-image:url(hd/${f}.png)"></div><div class="a" style="inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3) 0,transparent 20%,transparent 42%,rgba(30,18,14,.88) 78%)"></div>`;
+const cta=(t,c='#fff')=>`<div class="pilula" style="color:${c};margin-top:40px;font-size:30px">${t} <span>→</span></div>`;
+const A={
+1:`${foto('jaci-branco-cadeira-sorrindo')}${top_('#fff')}<div class="a" style="left:0;right:0;top:900px;text-align:center;color:#fff"><div class="balao" style="font-size:28px">SÓ ATÉ <b>30/11</b></div>
+<div class="S" style="font-size:280px;line-height:1.15;margin-top:0">35%</div><div style="font-size:46px;font-weight:300">off na <b style="font-weight:700">toxina botulínica</b></div>${cta('AGENDE PELO WHATSAPP')}</div>${rod('#fff')}`,
+2:`<div class="bg" style="background:#F3EADD"></div>${top_('#6B4E3D')}<div class="a" style="left:0;right:0;top:470px;text-align:center;color:#6B4E3D">
+<div style="font-size:30px;letter-spacing:.3em;font-weight:600">OFERTA DE NOVEMBRO</div><div class="S" style="font-size:120px;line-height:1.05;margin-top:30px">Toxina e<br>preenchimento</div>
+<div style="margin-top:60px"><span class="vinho" style="font-size:58px">35% OFF · TOXINA</span></div><div style="margin-top:22px"><span class="vinho" style="font-size:58px">15% OFF · PREENCHIMENTO</span></div>
+<div class="fio" style="margin:60px 160px 0"><i></i><span class="S" style="font-size:56px;color:#B9A27A">até 30/11</span><i></i></div>${cta('CHAME NO WHATSAPP','#6E1A2A')}</div>${rod('#6B4E3D')}`,
+3:`${foto('jaci-preto-sorriso-aberto')}${top_('#fff')}<div class="a" style="left:0;right:0;top:960px;text-align:center;color:#fff"><div class="balao" style="font-size:28px">ÚLTIMOS <b>DIAS</b></div>
+<div class="S" style="font-size:118px;line-height:1;margin-top:16px">Seu botox<br>com 35% off</div><div style="font-size:36px;font-weight:300;margin-top:20px">agendando <b style="font-weight:700">até 30 de novembro</b></div>${cta('QUERO AGENDAR')}</div>${rod('#fff')}`,
+4:`${foto('jaci-off-white-tablet')}${top_('#fff')}<div class="a" style="left:0;right:0;top:1040px;text-align:center;color:#fff"><div class="fio" style="margin:0 120px"><i></i><span class="S" style="font-size:96px">Preenchimento</span><i></i></div>
+<div style="font-size:44px;font-weight:300;margin-top:16px"><u>com <b style="font-weight:700">15% off</b></u> até 30/11</div><div style="font-size:30px;font-weight:300;margin-top:16px;font-style:italic">lábios, olheiras e contorno, com planejamento</div>${cta('AGENDE SUA AVALIAÇÃO')}</div>${rod('#fff')}`,
+5:`${foto('jaci-preto-rennova-sorrindo')}${top_('#fff')}<div class="a" style="left:0;right:0;top:980px;text-align:center"><span class="S" style="background:#4A3328;color:#fff;font-size:92px;padding:4px 30px;line-height:1.3;-webkit-box-decoration-break:clone;box-decoration-break:clone">Só até segunda,<br>30 de novembro</span>
+<div style="color:#fff;font-size:38px;margin-top:28px;font-weight:300">Toxina <b style="font-weight:700">35% off</b> · Preenchimento <b style="font-weight:700">15% off</b></div><div style="color:#fff;font-size:30px;margin-top:10px;font-style:italic;font-weight:300">poucos horários na agenda</div>${cta('CHAME NO WHATSAPP')}</div>${rod('#fff')}`};
+const i=+new URLSearchParams(location.search).get('a')||1;document.getElementById('x').innerHTML=`<section class="f">${A[i]}</section>`;
+Promise.all([document.fonts.ready,new Promise(r=>{const m=new Image();m.onload=m.onerror=r;m.src=(getComputedStyle(document.querySelector('.bg')).backgroundImage.match(/url\("?(.*?)"?\)/)||[])[1]||''})]).then(()=>window.pronto=true);
+</script></body></html>
