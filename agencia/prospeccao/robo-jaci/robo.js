@@ -35,7 +35,14 @@ const api = (q, corpo) => (fila = fila.catch(() => {}).then(() => fetch(CENTRAL 
   .then(async r => { const j = await r.json(); if (!r.ok) throw new Error(j.erro || r.status); return j; })));
 const espera = ms => new Promise(r => setTimeout(r, ms));
 const diz = (...t) => console.log(new Date().toLocaleTimeString('pt-BR'), `[${CFG.nome}]`, ...t);
-const sorteio = () => (CFG.intervalo_min + Math.random() * (CFG.intervalo_max - CFG.intervalo_min)) * 60e3;
+// Lindson 28/11: as 30 do dia precisam sair até as 18h. O intervalo se ajusta ao tempo que falta (mín. 3 min, máx. intervalo_max), com variação.
+const sorteio = () => {
+  const d = new Date(), agora = d.getHours() * 60 + d.getMinutes(), resta = Math.max(1, minutos(CFG.hora_fim) - agora - 5);
+  const faltam = Math.max(1, limiteDoDia(CFG) - NOVAS.ler());
+  const base = Math.min(CFG.intervalo_max, Math.max(3, resta / faltam));
+  return base * (0.75 + Math.random() * 0.4) * 60e3;
+};
+const pausaFU = () => (2 + Math.random() * 3) * 60e3;
 
 const CHROME = [process.env.CHROME, 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', 'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
   (process.env.LOCALAPPDATA || '') + '\\Google\\Chrome\\Application\\chrome.exe', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find(c => c && existsSync(c));
@@ -74,7 +81,7 @@ async function followUps() {
     if (FU.ler() >= CFG.teto_followups) return;
     const id = await wa.getNumberId(f.wa); if (!id) continue;
     await digitaEEnvia(id._serialized, f.msg); FU.soma(); await api('', { acao: 'fu', id: f.id, tipo: f.tipo });
-    diz(`Follow-up ${f.tipo} enviado.`); await espera(sorteio());
+    diz(`Follow-up ${f.tipo} enviado.`); await espera(pausaFU());
   }
 }
 wa.on('ready', async () => {
@@ -90,7 +97,7 @@ wa.on('ready', async () => {
       diz('Erro:', e.message); r = 'erro'; }
     const m = { fora: 'Fora do horário. Aguardando…', limite: 'Limite do dia atingido. Volto amanhã.', vazio: 'Fila vazia (importe contatos ou libere a revisão no painel).', pausado: 'Pausado pelo painel.' }[r];
     if (m && m !== aviso) diz(aviso = m); else if (!m) aviso = '';
-    await espera(r === 'ok' || r === 'pulou' ? sorteio() : (r === 'vazio' ? 30 : r === 'erro' ? 5 : 10) * 60e3);
+    await espera(r === 'ok' || r === 'pulou' ? sorteio() : (r === 'vazio' ? 10 : r === 'erro' ? 5 : 10) * 60e3);
   }
 });
 // conversa: junta as mensagens seguidas da cliente, manda para a Central (IA com as regras do CFO) e responde digitando
