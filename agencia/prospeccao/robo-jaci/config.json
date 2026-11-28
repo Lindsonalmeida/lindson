@@ -11,7 +11,7 @@
     "intervalo_min": 12,
     "intervalo_max": 22,
     "digitando": true,
-    "fim_de_semana": false,
+    "fim_de_semana": true,
     "teto_followups": 30
   },
   "publico": {
