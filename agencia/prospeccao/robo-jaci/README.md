@@ -3,7 +3,7 @@
 Separado do time VIRTÙ (`robo-sdr/`): outro chip (o número da clínica), sessão `jaci`, fila `/api/sdr-jaci`, token `SDR_JACI_TOKEN`, contadores e opt-outs próprios.
 
 **Público:** contatos da Dra. Jaci, mulheres (sem trava de idade; quem disser que é menor sai na hora), de Zé Doca, Araguanã e Governador Newton Bello (`config.json` → `publico`).
-**Ritmo:** 20 novas/dia na 1ª semana, 25 depois (teto 25, nunca passa de 30), seg a sex, 9h às 18h, 6 a 13 min entre envios. Follow-ups D+3, D+6, D+9 à parte (até 25/dia).
+**Ritmo:** 30 novas/dia, seg a sex, 8h às 18h, 12 a 22 min entre envios (pedido do Lindson, 28/11). Follow-ups D+3, D+6, D+9 à parte (até 30/dia).
 **Conversa:** a Central responde com IA (Claude se houver `ANTHROPIC_API_KEY`, senão Workers AI), dentro das regras do CFO (sem preço, sem promessa, sem antes e depois). Preço, queixa de saúde, irritação ou pedido de horário passam para a equipe. "PARAR"/"não quero" = nunca mais recebe.
 
 ## Passo a passo (PC)

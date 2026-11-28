@@ -1,7 +1,7 @@
 // Robô WhatsApp da Clínica Dra. Jaci Cunha (conta Lindson, 28/11/2026). Baseado no robo-sdr, mas SEPARADO do time VIRTÙ:
 // outro chip (o número da clínica), outra sessão (LocalAuth "jaci"), outra fila (/api/sdr-jaci), outro token, outros contadores.
 // Uso: node robo.js   (o iniciar.cmd deixa ligado e religa sozinho)
-// ATENÇÃO: automação no WhatsApp Web vai contra as regras do WhatsApp; por isso o teto é baixo (20 a 25 por dia) e o intervalo é longo.
+// ATENÇÃO: automação no WhatsApp Web vai contra as regras do WhatsApp; por isso o teto é baixo (30 por dia) e o intervalo é longo.
 import pkg from 'whatsapp-web.js';
 import qrcode from 'qrcode-terminal';
 import { readFileSync, writeFileSync, existsSync, renameSync } from 'fs';
@@ -14,7 +14,7 @@ const TOKEN = process.env.SDR_JACI_TOKEN || (existsSync(join(PASTA, 'token.txt')
 if (!TOKEN) { console.log('Falta o arquivo token.txt nesta pasta (rode o instalar.cmd).'); process.exit(1); }
 
 let TODO = {}; try { TODO = JSON.parse(readFileSync(join(PASTA, 'config.json'), 'utf8')); } catch (e) {}
-const CFG = { nome: 'Robô Jaci', inicio: '', teto: 25, inicial: 20, aumento: 5, hora_ini: '09:00', hora_fim: '18:00', intervalo_min: 6, intervalo_max: 13, digitando: true, fim_de_semana: false, teto_followups: 25, ...(TODO.jaci || {}) };
+const CFG = { nome: 'Robô Jaci', inicio: '', teto: 30, inicial: 30, aumento: 0, hora_ini: '08:00', hora_fim: '18:00', intervalo_min: 12, intervalo_max: 22, digitando: true, fim_de_semana: false, teto_followups: 30, ...(TODO.jaci || {}) };
 const hoje = () => new Date().toLocaleDateString('sv-SE');
 if (!/^\d{4}-\d{2}-\d{2}$/.test(CFG.inicio)) { CFG.inicio = hoje(); TODO.jaci = { ...(TODO.jaci || {}), inicio: CFG.inicio };
   try { writeFileSync(join(PASTA, 'config.json.tmp'), JSON.stringify(TODO, null, 2)); renameSync(join(PASTA, 'config.json.tmp'), join(PASTA, 'config.json')); } catch (e) {} }
