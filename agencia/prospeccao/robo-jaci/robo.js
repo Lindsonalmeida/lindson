@@ -7,7 +7,7 @@ import qrcode from 'qrcode-terminal';
 import { readFileSync, writeFileSync, existsSync, renameSync } from 'fs';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
-const { Client, LocalAuth } = pkg;
+const { Client, LocalAuth, MessageMedia } = pkg;
 const PASTA = dirname(fileURLToPath(import.meta.url)); process.chdir(PASTA);
 const CENTRAL = process.env.SDR_CENTRAL || 'https://lindsonalmeida.pages.dev/api/sdr-jaci';
 const TOKEN = process.env.SDR_JACI_TOKEN || (existsSync(join(PASTA, 'token.txt')) ? readFileSync(join(PASTA, 'token.txt'), 'utf8').trim() : '');
@@ -70,6 +70,11 @@ async function umEnvio() {
   if (lerJa().has(so8(c.wa))) { await api('', { acao: 'enviado', id: c.id }); return 'pulou'; }
   const id = await wa.getNumberId(c.wa);
   if (!id) { await api('', { acao: 'semwa', id: c.id }); diz(`${c.nome}: sem WhatsApp`); return 'pulou'; }
+  // imagem de abertura (Lindson 28/11): vai antes do texto, se o arquivo existir e estiver no prazo (imagem_ate)
+  const IMG = join(PASTA, CFG.imagem || 'imagem-abertura.jpg');
+  if (existsSync(IMG) && (!CFG.imagem_ate || hoje() <= CFG.imagem_ate)) {
+    try { await wa.sendMessage(id._serialized, MessageMedia.fromFilePath(IMG)); await espera(3000 + Math.random() * 3000); } catch (e) { diz('Imagem não foi:', e.message); }
+  }
   const partes = c.msg.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
   for (let i = 0; i < partes.length; i++) { if (i) await espera(3000 + Math.random() * 4000); await digitaEEnvia(id._serialized, partes[i]); }
   NOVAS.soma(); somaJa(c.wa); await api('', { acao: 'enviado', id: c.id });

@@ -12,7 +12,9 @@
     "intervalo_max": 22,
     "digitando": true,
     "fim_de_semana": true,
-    "teto_followups": 30
+    "teto_followups": 30,
+    "imagem": "imagem-abertura.jpg",
+    "imagem_ate": "2026-11-30"
   },
   "publico": {
     "genero": "feminino",
