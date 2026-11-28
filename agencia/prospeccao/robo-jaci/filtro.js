@@ -59,6 +59,7 @@ export function normalizaFone(t) {
   if (d.length === 9) d = '98' + d;
   if (d.length === 10 && /^[6-9]/.test(d[2])) d = d.slice(0, 2) + '9' + d.slice(2);
   if (d.length === 11) d = '55' + d;
+  if (d.length === 12 && d.startsWith('55') && /[6-9]/.test(d[4])) d = d.slice(0, 4) + '9' + d.slice(4); // id do WhatsApp sem o 9
   return /^55\d{2}9\d{8}$/.test(d) ? d : '';
 }
 
