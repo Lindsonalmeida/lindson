@@ -33,10 +33,14 @@ const argLink = process.argv.slice(2).find(a => !a.startsWith('--')) || LOCAL.co
       if (cod) {
         const info = await wa.getInviteInfo(cod); const gid = info && (info.id && (info.id._serialized || info.id));
         console.log('Convite do grupo:', info && (info.subject || info.groupMetadata?.subject) || '(sem nome)');
-        try { grupo = gid ? await wa.getChatById(gid) : null; if (grupo && !grupo.isGroup) grupo = null; } catch (e) { grupo = null; }
-        if (grupo) { try { const m = grupo.groupMetadata || {}; if (!m.participants && !grupo.participants?.length) grupo = null; } catch (e) {} }
+        console.log('Id do grupo:', gid || '(sem id)');
+        for (let i = 0; i < 3 && !grupo; i++) {
+          try { const c = gid ? await wa.getChatById(gid) : null; if (c && c.isGroup) grupo = c; } catch (e) { console.log('(tentativa ' + (i + 1) + ': ' + e.message + ')'); }
+          if (!grupo) await new Promise(r => setTimeout(r, 5000));
+        }
+        if (grupo && !(grupo.participants || []).length) { try { const m = await wa.pupPage.evaluate(async id => { const W = window.Store; const g = await W.GroupMetadata.find(W.WidFactory.createWid(id)); return (g && g.participants ? g.participants.getModelsArray() : []).map(p => ({ id: { _serialized: p.id._serialized, user: p.id.user } })); }, gid); if (m.length) grupo = { name: grupo.name, participants: m }; } catch (e) { console.log('(participantes: ' + e.message + ')'); } }
         if (!grupo) {
-          console.log('\nAVISO: o número da clínica ainda NÃO está nesse grupo.');
+          console.log('\nNão consegui abrir o grupo por este número. Confira se o WhatsApp da clínica está no grupo e rode de novo. (Não vou entrar sozinho: essa função está quebrada nesta versão.)'); process.exit(1);
           if (!/^s$/i.test((await rl.question('Entrar no grupo com o número da clínica? Só entra se digitar s (s/n) ')).trim())) { console.log('Não entrei. Nada foi importado.'); process.exit(0); }
           const id = await wa.acceptInvite(cod); await new Promise(r => setTimeout(r, 5000)); grupo = await wa.getChatById(id || gid);
         }
