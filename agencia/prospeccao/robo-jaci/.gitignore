@@ -8,3 +8,4 @@ followups-*.json
 contatos/
 revisao-*.csv
 config.local.json
+exportados/
