@@ -7,10 +7,10 @@ Set-Location $pasta
 Write-Host "`n=== Robô SDR: instalação do time ===`nPasta do robô: $pasta`n"
 if (-not (Get-Command node -ErrorAction SilentlyContinue)) { Write-Host 'Falta o Node.js. Instale em https://nodejs.org (botão LTS) e rode este instalador de novo.'; exit 1 }
 $node = (Get-Command node).Source
-do { $q = Read-Host 'Quantos números (chips) vão trabalhar neste PC? (1, 2 ou 3)' } until ($q -match '^[1-3]$')
+do { $q = Read-Host 'Quantos números (chips) vão trabalhar neste PC? (1, 2, 3 ou 4)' } until ($q -match '^[1-4]$')
 $nums = 1..[int]$q
 $extra = Read-Host 'Algum número já roda em OUTRO PC? Digite quais (ex.: 3) ou só Enter'
-if ($extra -match '[1-3]') { $nums = @($nums | Where-Object { $extra -notmatch "$_" }) ; if (-not $nums) { $nums = 1..[int]$q } }
+if ($extra -match '[1-4]') { $nums = @($nums | Where-Object { $extra -notmatch "$_" }) ; if (-not $nums) { $nums = 1..[int]$q } }
 if (-not (Test-Path (Join-Path $pasta 'token.txt'))) {
   $t = Read-Host 'Cole o token do robô (o mesmo de antes; ele fica só neste PC)'
   Set-Content -Path (Join-Path $pasta 'token.txt') -Value $t.Trim() -NoNewline -Encoding ascii
