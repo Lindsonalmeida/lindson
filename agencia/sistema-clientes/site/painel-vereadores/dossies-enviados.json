@@ -1,0 +1,416 @@
+{
+ "fonte": "Lista oficial do Lindson (29/11/2026): 63 dossiês feitos e enviados + 5 pendentes",
+ "regra": "lead casado pelo nome (exato ou todas as palavras) com _sdr.js e nome de urna TSE 2024; ambíguo ou sem par = null (sem lead na base)",
+ "enviados": [
+  {
+   "nome": "Acassio de Babalu",
+   "leadId": "acassio_23",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Adriana Machado Teixeira",
+   "leadId": "adrianamachado35",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Ailton Sampaio",
+   "leadId": "ailtonsampaiovereador",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Alcemir Costa",
+   "leadId": "alcemirccosta",
+   "pasta": "alcemir-costa",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Amanda Pires",
+   "leadId": "amandapiresdearaujo",
+   "pasta": "amanda-pires",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Amilton Fontes",
+   "leadId": "amiltonfontes_adv",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Ana Célia",
+   "leadId": "ana_celia_2904",
+   "pasta": null,
+   "casamento": "instagram"
+  },
+  {
+   "nome": "Angelita Martins",
+   "leadId": "angelita_martins2502",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Auderisa",
+   "leadId": "auderisa",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Berson do Posto",
+   "leadId": "vereador_bersondopostoburiti",
+   "pasta": "berson-do-posto",
+   "casamento": "parcial"
+  },
+  {
+   "nome": "Bruno Perez",
+   "leadId": "brunoperez1",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Celso Marcionilo",
+   "leadId": "celsodiogomarcionilo",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Charles Gutierre",
+   "leadId": "charles_gutierre",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Chiquim de Adão",
+   "leadId": "vereador_chiquim",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Daluz Flor",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "sem"
+  },
+  {
+   "nome": "Dionei Mendes",
+   "leadId": "dioneimendes01",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Domingos Alberto",
+   "leadId": "_domingos_alberto",
+   "pasta": "domingos-alberto",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Dorivanio Stein",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "sem"
+  },
+  {
+   "nome": "Dr. Holanda",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "ambiguo:dr.elias_holanda,vereador_drelias_holanda"
+  },
+  {
+   "nome": "Dra. Giseli Araújo",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "sem"
+  },
+  {
+   "nome": "Edidacio Lopes",
+   "leadId": "edidaciooliveira",
+   "pasta": "edidacio-lopes",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Edinho Ruete",
+   "leadId": "ederruete",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Edivar Ribeiro",
+   "leadId": "edivarribeiro_oficial",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Erlon Rocha",
+   "leadId": "erlonrochastm",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Euder Leite",
+   "leadId": "euder_leite",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Fabiana de Sandro",
+   "leadId": "fabianadesandrodoboeiro",
+   "pasta": null,
+   "casamento": "parcial"
+  },
+  {
+   "nome": "Prof. Fabiano Fubá",
+   "leadId": "proffabianofuba",
+   "pasta": "fabiano-fuba",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Fernandinho",
+   "leadId": "fernandinhu_vereador",
+   "pasta": "fernandinho",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Francisco do Robertão",
+   "leadId": "francisco_do_robertao",
+   "pasta": "francisco-do-robertao",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Francisco Messias",
+   "leadId": "eufranciscomessias",
+   "pasta": "francisco-messias",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Geovane Abreu",
+   "leadId": null,
+   "pasta": "geovane-abreu",
+   "casamento": "sem"
+  },
+  {
+   "nome": "Geovane dos Santos",
+   "leadId": "geovanedossantos",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Hélio José dos Santos",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "sem"
+  },
+  {
+   "nome": "Herlon Pereira",
+   "leadId": "herlonkatiusalhays",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Hygo Contador",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "sem"
+  },
+  {
+   "nome": "Ildecio de Oliveira",
+   "leadId": "vereadorildecio",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Jardel Barroso",
+   "leadId": "jardel_barroso",
+   "pasta": "jardel-barroso",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Josias da Juco",
+   "leadId": "josiasdajuco",
+   "pasta": "josias-da-juco",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Júlio Cézar Medeiros",
+   "leadId": "juliocezarmedeiroslima",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Júnior Gama",
+   "leadId": "juniorgamaadv",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Laci Júnior",
+   "leadId": null,
+   "pasta": "laci-junior",
+   "casamento": "sem"
+  },
+  {
+   "nome": "Lázaro Martins",
+   "leadId": "lazaromartinstimon",
+   "pasta": "lazaro-martins",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Leo Pinto",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "sem"
+  },
+  {
+   "nome": "Marcos Moura",
+   "leadId": "marcosvcmoura",
+   "pasta": "marcos-moura",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Mesaac Cirqueira",
+   "leadId": "mesaaccirqueira",
+   "pasta": "mesaac-cirqueira",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Ozima Cury Rad",
+   "leadId": "ozimacuryrad",
+   "pasta": "ozima-cury-rad",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Professor Daniel Fabri",
+   "leadId": "prof_daniel_fabri",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Rafael Campaner",
+   "leadId": "rafaelcampaner",
+   "pasta": "rafael-campaner",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Raimundo Penha",
+   "leadId": "raimundopenha",
+   "pasta": "raimundo-penha",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Raniery Barros",
+   "leadId": "ranierybarros11",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Renata Morena",
+   "leadId": "vereadorarenatamorena",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Renatinho",
+   "leadId": "renatinhosouzaver",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Ricardo Seidel",
+   "leadId": "ricardoseidel",
+   "pasta": "ricardo-seidel",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Saló Geré",
+   "leadId": "vereadorsalogere",
+   "pasta": "salo-gere",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Sandro do Proteção",
+   "leadId": "sandrodoprotecao",
+   "pasta": "sandro-do-protecao",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Sara Ferreira",
+   "leadId": "saraerreira",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Professora Silene",
+   "leadId": "silene452",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Sormani Junior",
+   "leadId": null,
+   "pasta": null,
+   "casamento": "sem"
+  },
+  {
+   "nome": "Tássilo Weber",
+   "leadId": "tassiloweber",
+   "pasta": "tassilo-weber",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Thauana Padilha",
+   "leadId": "fulanadethau",
+   "pasta": "thauana-padilha",
+   "casamento": "exato"
+  },
+  {
+   "nome": "Tiago da Serralheria",
+   "leadId": "tiago.ramos_s1000rr",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Ulga Freitas",
+   "leadId": "freitasulga",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Vereador Paulão",
+   "leadId": "paulaovereador",
+   "pasta": null,
+   "casamento": "exato"
+  }
+ ],
+ "pendentes": [
+  {
+   "nome": "Jussara Caçapava",
+   "leadId": "vereadorajussara",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Moacir Batista",
+   "leadId": "moacir.batista.180",
+   "pasta": null,
+   "casamento": "instagram"
+  },
+  {
+   "nome": "César Goleiro",
+   "leadId": "cesar_goleiro",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Cleyton do Som",
+   "leadId": "cleyton.santos00",
+   "pasta": null,
+   "casamento": "exato"
+  },
+  {
+   "nome": "Adriano Furtado",
+   "leadId": "adrianoofurtado",
+   "pasta": null,
+   "casamento": "exato"
+  }
+ ]
+}

@@ -34,7 +34,8 @@ def indice(priv):
         m = re.search(r'```\n(.*?)\n```', open(f, encoding='utf-8').read(), re.S)
         if m: prompts[slug(nome)] = m.group(1).strip()
     cj = os.path.join(D, 'cidades.json'); cidades = json.load(open(cj, encoding='utf-8')) if os.path.exists(cj) else {}
-    return {'dossies': dossies, 'arquivos': arquivos, 'prompts': prompts, 'cidades': cidades, 'tse': tse2024()}
+    ej = os.path.join(D, 'dossies-enviados.json'); env = json.load(open(ej, encoding='utf-8')) if os.path.exists(ej) else {}
+    return {'enviados': env.get('enviados', []), 'pendentes': env.get('pendentes', []), 'dossies': dossies, 'arquivos': arquivos, 'prompts': prompts, 'cidades': cidades, 'tse': tse2024()}
 def tse2024():
     # Votos de vereador 2024 do TSE (tse2024.json aqui ao lado, gerado com fonte e data; ambíguo = fora). Por cidade, os eleitos
     # da base em ordem de votos: rk = posição entre eleitos da base, prio 3 = Top 3, 2 = outro eleito, 1 = suplente, 0 = candidato.
@@ -62,6 +63,10 @@ def injetar(out, priv=None):
         if not alvo: raise SystemExit('Link da aba SDR/Robôs não achado no menu do admin.')
         h = h[:alvo.end()] + LINK + h[alvo.end():]
     bloco = '<!--vereadores-->\n<script>\n' + open(os.path.join(D, '..', 'admin-vereadores.js'), encoding='utf-8').read().replace('</', '<\\/') + '</script>\n<!--/vereadores-->'
+    LINK2 = '<a href="#dossies" data-v="dossies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg>Dossiês enviados</a>'
+    if 'data-v="dossies"' not in h: h = h.replace(LINK, LINK + LINK2, 1)
+    js2 = open(os.path.join(D, '..', 'admin-dossies.js'), encoding='utf-8').read()
+    bloco = bloco.replace('</script>\n<!--/vereadores-->', '</script>\n<script>\n' + js2.replace('</', '<\\/') + '</script>\n<!--/vereadores-->')
     if '<!--vereadores-->' in h: h = re.sub(r'<!--vereadores-->.*?<!--/vereadores-->', lambda m: bloco, h, flags=re.S)
     else: h = h.replace('</body>', bloco + '\n</body>', 1) if '</body>' in h else h.rstrip('\n') + '\n' + bloco + '\n'
     open(caminho, 'w', encoding='utf-8').write(h)
