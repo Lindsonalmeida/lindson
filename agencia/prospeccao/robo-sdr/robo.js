@@ -29,6 +29,10 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(CFG.inicio)) {                 // 1º dia do nú
 // "inicio" vazio (config de 30/dia, 22/11/2026) dava NaN: o limite ia nulo e a Central mostrava /20. Agora sem início = sem aquecimento.
 export const limiteDoDia = (cfg, dia = hoje()) => { const t = Date.parse(cfg.inicio || ''); const sem = isNaN(t) ? 0 : Math.max(0, Math.floor((Date.parse(dia) - t) / (7 * 864e5))); return Math.min(cfg.teto, cfg.inicial + (cfg.aumento || 0) * sem) || cfg.teto || 30; };
 const minutos = s => { const [h, m] = String(s).split(':').map(Number); return h * 60 + (m || 0); };
+// (Lindson, 29/11/2026: "obrigue a enviar as 30 por dia") intervalo se ajusta ao que falta até hora_fim, para fechar o limite do dia
+const passo = () => { const d = new Date(), resta = Math.max(1, minutos(CFG.hora_fim) - (d.getHours() * 60 + d.getMinutes()) - 5), faltam = Math.max(1, limiteDoDia(CFG) - lerConta());
+  const base = Math.min(CFG.intervalo_max, Math.max(2, Math.min(CFG.intervalo_min + Math.random() * (CFG.intervalo_max - CFG.intervalo_min), resta / faltam)));
+  return base * (0.85 + Math.random() * 0.3) * MINUTO; };
 const podeAgora = () => { const d = new Date(), w = d.getDay(), m = d.getHours() * 60 + d.getMinutes(); return (CFG.fim_de_semana || (w >= 1 && w <= 5)) && m >= minutos(CFG.hora_ini) && m < minutos(CFG.hora_fim); };
 const MAX_SEM_WA = 3;               // 3 números sem WhatsApp seguidos = pausa (lista ruim derruba a reputação)
 const CONTA = join(PASTA, `enviados-${NUMERO}.json`);
@@ -117,8 +121,8 @@ wa.on('ready', async () => {
     const msg = { fora: 'Fora do horário. Aguardando…', limite: 'Limite do dia atingido. Volto amanhã às ' + CFG.hora_ini + '.', vazio: 'Sem leads livres para este número. Confiro de novo a cada hora.', pausado: 'Pausado pela Central.', semwa: '3 números sem WhatsApp seguidos. Pausa de 1 dia (confira a lista).' }[r];
     if (msg && msg !== aviso) { diz(msg); aviso = msg; } else if (!msg) aviso = '';
     if (r === 'semwa') { semWa = 0; await espera(24 * 60 * MINUTO); continue; }
-    if (r === 'ok' || r === 'pulou') { await espera((CFG.intervalo_min + Math.random() * (CFG.intervalo_max - CFG.intervalo_min)) * MINUTO); continue; }
-    await espera((r === 'erro' ? (erros >= 3 ? 60 : 3) : r === 'vazio' ? 60 : 10) * MINUTO);
+    if (r === 'ok' || r === 'pulou') { await espera(passo()); continue; }
+    await espera((r === 'erro' ? (erros >= 3 ? 60 : 3) : r === 'vazio' ? 10 : 10) * MINUTO);
   }
 });
 // ---- CONVERSA (22/11/2026): o robô conversa com quem responde, no fluxo da Central (/api/sdr-conversa) ----
