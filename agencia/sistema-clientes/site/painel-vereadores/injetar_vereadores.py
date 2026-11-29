@@ -34,7 +34,22 @@ def indice(priv):
         m = re.search(r'```\n(.*?)\n```', open(f, encoding='utf-8').read(), re.S)
         if m: prompts[slug(nome)] = m.group(1).strip()
     cj = os.path.join(D, 'cidades.json'); cidades = json.load(open(cj, encoding='utf-8')) if os.path.exists(cj) else {}
-    return {'dossies': dossies, 'arquivos': arquivos, 'prompts': prompts, 'cidades': cidades}
+    return {'dossies': dossies, 'arquivos': arquivos, 'prompts': prompts, 'cidades': cidades, 'tse': tse2024()}
+def tse2024():
+    # Votos de vereador 2024 do TSE (tse2024.json aqui ao lado, gerado com fonte e data; ambíguo = fora). Por cidade, os eleitos
+    # da base em ordem de votos: rk = posição entre eleitos da base, prio 3 = Top 3, 2 = outro eleito, 1 = suplente, 0 = candidato.
+    f = os.path.join(D, 'tse2024.json')
+    if not os.path.exists(f): return {}
+    L = json.load(open(f, encoding='utf-8'))['leads']; por = {}
+    for i, v in L.items():
+        if v['situacao'].startswith('eleito'): por.setdefault(v['cidade'], []).append(i)
+    out = {}
+    for i, v in L.items():
+        e = v['situacao'].startswith('eleito')
+        rk = sorted(por[v['cidade']], key=lambda k: -L[k]['votos']).index(i) + 1 if e else None
+        out[i] = {'votos': v['votos'], 'sit': v['situacao'], 'partido': v['partido'], 'urna': v['urna'], 'pos': v['pos'], 'posEleito': v['posEleito'],
+                  'vagas': v['vagas'], 'rk': rk, 'prio': (3 if rk <= 3 else 2) if e else (1 if v['situacao'] == 'suplente' else 0)}
+    return out
 def injetar(out, priv=None):
     priv = priv or os.environ.get('CENTRAL_PRIV') or ('/home/user/centrallindsonalmeida' if os.path.isdir('/home/user/centrallindsonalmeida/dados') else out)
     idx = indice(priv)
@@ -50,5 +65,5 @@ def injetar(out, priv=None):
     if '<!--vereadores-->' in h: h = re.sub(r'<!--vereadores-->.*?<!--/vereadores-->', lambda m: bloco, h, flags=re.S)
     else: h = h.replace('</body>', bloco + '\n</body>', 1) if '</body>' in h else h.rstrip('\n') + '\n' + bloco + '\n'
     open(caminho, 'w', encoding='utf-8').write(h)
-    return f"ok ({len(idx['dossies'])} dossiês, {len(idx['prompts'])} prompts, {len(idx['cidades'])} cidades com dado)"
+    return f"ok ({len(idx['dossies'])} dossiês, {len(idx['prompts'])} prompts, {len(idx['cidades'])} cidades com dado, {len(idx['tse'])} com votos TSE 2024)"
 if __name__ == '__main__': print('aba Vereadores:', injetar(sys.argv[1] if len(sys.argv) > 1 else '/home/user/centrallindsonalmeida'))
