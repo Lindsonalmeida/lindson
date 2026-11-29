@@ -49,6 +49,7 @@ Admin (navegador) ── aba SDR · Prospecção ──► /api/sdr (cookie de a
 | "Falta o arquivo token.txt" | pasta nova sem token | rodar o `instalar.cmd` e colar o token, ou copiar o `token.txt` da pasta antiga |
 | "Central fora do ar: Sem acesso" | token errado | conferir o `token.txt` (o mesmo segredo SDR_TOKEN da Cloudflare) |
 | "A página do WhatsApp recarregou" (detached Frame) | WhatsApp Web recarregou | nada: o robô religa sozinho em 1 min (exit 2 + laço do cmd) |
+| `WhatsApp desconectou: LOGOUT` e a janela reinicia sozinha a cada minuto (sem QR) | o celular removeu o aparelho (Aparelhos conectados) e a sessão salva ficou morta | a partir de 29/11/2026 o robô apaga sozinho a sessão morta desse número; na próxima janela aparece o QR: escanear com o celular **desse** chip. Se a janela não mostrar QR, apagar a pasta `.wwebjs_auth/session-sdr-sdrN` e abrir o ícone de novo |
 | QR aparece de novo todo dia | sessão apagada ou número desconectado no celular | escanear de novo; não usar o mesmo número em outro PC/navegador |
 | Cartão "Desligado" na Central | janela fechada, PC desligado ou sem internet | abrir o ícone Robô SDR N |
 | "Sem leads livres para este número" | lista acabou | pôr leads novos (seção 8) |
