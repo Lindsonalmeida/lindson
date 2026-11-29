@@ -4,7 +4,7 @@
 // ATENÇÃO: automação no WhatsApp Web vai contra as regras do WhatsApp. Use chips separados (decisão do Lindson, 11/11/2026).
 import pkg from 'whatsapp-web.js';
 import qrcode from 'qrcode-terminal';
-import { readFileSync, writeFileSync, existsSync, renameSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, renameSync, rmSync } from 'fs';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
 const { Client, LocalAuth } = pkg;
@@ -71,13 +71,17 @@ wa.on('qr', qr => { console.log(`\n=== ${CFG.nome}: escaneie este QR com o Whats
 wa.on('loading_screen', p => diz(`Carregando WhatsApp ${p}%`));
 wa.on('authenticated', () => diz('Login feito. Esperando o WhatsApp abrir as conversas…'));
 // queda de conexão: só reinicia o processo (a sessão salva continua; o laço do iniciar religa em 1 min, sem pedir QR)
-wa.on('disconnected', r => { diz('WhatsApp desconectou:', r, r === 'LOGOUT' ? '→ o celular removeu este aparelho: abra o robô e escaneie o QR de novo' : '→ religando sem perder o login'); process.exit(r === 'LOGOUT' ? 1 : 2); });
+// (Lindson, 29/11/2026) LOGOUT: apaga a sessão morta deste chip e reinicia, para o QR aparecer sozinho (antes ficava em laço sem QR)
+const limpaSessao = () => { try { rmSync(join(PASTA, '.wwebjs_auth', 'session-' + clientId), { recursive: true, force: true }); diz('Sessão antiga apagada. Reiniciando para mostrar o QR…'); } catch (e) { diz('Não consegui apagar a sessão antiga:', e.message); } };
+wa.on('disconnected', async r => { diz('WhatsApp desconectou:', r, r === 'LOGOUT' ? '→ vou pedir o QR de novo' : '→ religando sem perder o login');
+  if (r === 'LOGOUT') { try { await wa.destroy(); } catch (e) {} await new Promise(x => setTimeout(x, 3000)); limpaSessao(); }
+  process.exit(2); });
 // vigia: se em 4 min o WhatsApp não abriu, ou se a conexão cair e não voltar em 3 min, reinicia (mantém o login)
 let pronto = false, fora = 0;
 setTimeout(() => { if (!pronto) { diz('WhatsApp não abriu em 4 min: reiniciando (o login continua salvo).'); process.exit(2); } }, 4 * 60e3);
 setInterval(async () => { if (!pronto) return; let st = ''; try { st = await Promise.race([wa.getState(), new Promise(r => setTimeout(() => r('TRAVOU'), 30e3))]); } catch (e) { st = 'ERRO'; }
   if (st === 'CONNECTED') { fora = 0; return; } fora++; diz('Conexão do WhatsApp:', st, `(${fora}/3)`); if (fora >= 3) { diz('Reiniciando para reconectar (sem logout).'); process.exit(2); } }, 60e3);
-wa.on('auth_failure', m => { diz('Falha no login do WhatsApp:', m); process.exit(1); });
+wa.on('auth_failure', async m => { diz('Falha no login do WhatsApp:', m); try { await wa.destroy(); } catch (e) {} await new Promise(x => setTimeout(x, 3000)); limpaSessao(); process.exit(2); });
 
 const MINUTO = 60e3;
 let semWa = 0, etapa = '', erros = 0;
