@@ -118,6 +118,8 @@ Compilado em 03/11/2026 pela conta Lindson, a partir da conversa completa (22/10
 
 ---
 
+- 29/11/2026 (conta Leandro): **PROCESSO FIXO de carrossel de autoridade política** ("esse deve ser o processo fixo"): gancho viral/clickbait na capa, gatilhos, foco no aquecimento 2028, FOTO DO LINDSON EM TODAS AS CAPAS (sem repetir), imagens de IA (Gemini) nas internas com conferência dos 8 critérios, sem promessa de voto. Ver `agencia/processos/carrossel-autoridade-politica.md`.
+
 ## 1. Quem é o Lindson, a agência e as 3 contas
 
 - Lindson Almeida: estrategista digital e conteudista em São Luís/MA, com agência de gestão de redes sociais. Também é assessor político. Instagram @lindsonalmeida_.
