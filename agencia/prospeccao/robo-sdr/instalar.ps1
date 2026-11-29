@@ -33,6 +33,8 @@ cd /d "$pasta"
 timeout /t $espera /nobreak >nul
 :loop
 "$node" "$pasta\robo.js" --numero $id
+if %errorlevel%==4 (echo Este numero ja roda em outra janela. Feche-a antes. & pause & exit /b 4)
+if %errorlevel%==1 (echo LOGOUT ou falha de login: escaneie o QR de novo. & pause & exit /b 1)
 echo Robo SDR $n parou. Reiniciando em 1 minuto...
 timeout /t 60 >nul
 goto loop

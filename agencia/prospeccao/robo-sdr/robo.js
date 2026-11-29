@@ -4,7 +4,7 @@
 // ATENÇÃO: automação no WhatsApp Web vai contra as regras do WhatsApp. Use chips separados (decisão do Lindson, 11/11/2026).
 import pkg from 'whatsapp-web.js';
 import qrcode from 'qrcode-terminal';
-import { readFileSync, writeFileSync, existsSync, renameSync, rmSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, renameSync, rmSync, unlinkSync } from 'fs';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
 const { Client, LocalAuth } = pkg;
@@ -12,6 +12,14 @@ const PASTA = dirname(fileURLToPath(import.meta.url));          // sempre a past
 process.chdir(PASTA);
 const arg = process.argv.indexOf('--numero'), NUMERO = (arg > 0 ? process.argv[arg + 1] : process.env.SDR_NUMERO) || 'sdr1';
 if (!/^sdr[1-9]$/.test(NUMERO)) { console.log('Use --numero sdr1 a sdr9.'); process.exit(1); }
+// TRAVA DE INSTÂNCIA ÚNICA (29/11/2026): dois processos com o mesmo número disputam a mesma sessão do WhatsApp e o WhatsApp derruba um com LOGOUT.
+// Causa: o instalador cria atalho na Área de Trabalho E na Inicialização; se o robô já abriu sozinho e alguém abre o ícone, roda duas vezes.
+const LOCK = join(PASTA, `rodando-${NUMERO}.lock`);
+const viva = pid => { try { process.kill(pid, 0); return true; } catch (e) { return e.code === 'EPERM'; } };
+try { const pid = Number(readFileSync(LOCK, 'utf8')); if (pid && pid !== process.pid && viva(pid)) { console.log(`O ${NUMERO} já está rodando em outra janela (PID ${pid}). Feche a outra janela ou não abra este ícone de novo.`); process.exit(4); } } catch (e) {}
+writeFileSync(LOCK, String(process.pid));
+const soltaTrava = () => { try { if (readFileSync(LOCK, 'utf8') === String(process.pid)) unlinkSync(LOCK); } catch (e) {} };
+process.on('exit', soltaTrava); process.on('SIGINT', () => process.exit(0)); process.on('SIGTERM', () => process.exit(0));
 const CENTRAL = process.env.SDR_CENTRAL || 'https://lindsonalmeida.pages.dev/api/sdr';
 const TOKEN = process.env.SDR_TOKEN || (existsSync(join(PASTA, 'token.txt')) ? readFileSync(join(PASTA, 'token.txt'), 'utf8').trim() : '');
 if (!TOKEN) { console.log('Falta o arquivo token.txt nesta pasta (veja o README).'); process.exit(1); }

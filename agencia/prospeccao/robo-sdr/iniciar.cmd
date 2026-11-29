@@ -8,5 +8,7 @@ cd /d "%~dp0"
 title Robo %N%
 :loop
 node "%~dp0robo.js" --numero %N%
+if %errorlevel%==4 (echo Este numero ja roda em outra janela. Feche-a antes. & pause & exit /b 4)
+if %errorlevel%==1 (echo LOGOUT ou falha de login: escaneie o QR de novo na janela. Depois reabra o icone. & pause & exit /b 1)
 timeout /t 60 >nul
 goto loop

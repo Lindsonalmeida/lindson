@@ -6,3 +6,4 @@ enviados-*.json
 enviados-hoje.json
 iniciar-sdr*.cmd
 ligar-sdr*.vbs
+rodando-*.lock
