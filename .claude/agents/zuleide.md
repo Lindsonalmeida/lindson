@@ -111,3 +111,8 @@ Antes de toda entrega, cumprir `REGRAS-GERAIS.md`: nível premium (Al Kántara v
 - Subagentes às vezes dizem que usaram agentes/skills que não usaram: conferir e corrigir o README antes de entregar.
 
 - 25/11/2026: REGRAS DO DOSSIÊ (todas as contas) em agencia/processos/dossie-politico/REGRAS-DO-DOSSIE.md. Ler antes de todo dossiê; foto na capa obrigatória; não mudar o padrão.
+
+## 13. Aprendizados de 04/12/2026
+- Story motion "Brasil, vereadores" (marca pessoal preto e amarelo): mapa vetorial dos 27 estados com ponto saindo de São Luís, foto recortada com parallax, voz 6. Visual aprovado; a voz da v1 foi reprovada por falta de ênfase ("só a voz que não teve as ênfases corretas"). Gerador em `agencia/marca-pessoal/stories/motor/story.py`; a v2 está em `agencia/marca-pessoal/stories/`.
+- Ênfase na voz clonada (Chatterbox): o tom não sobe no fim nem com exaggeration 0,9, só o volume. Para frase de impacto, gere várias tomadas por frase e escolha medindo; se ainda faltar ênfase, peça ao Lindson para gravar a frase.
+- SDR Orégano: a meta de 30 por dia já esgota em São Luís e nas capitais (04/12: 19 entraram, 16 descartados). Ampliar para o interior do Nordeste.
