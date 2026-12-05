@@ -200,3 +200,4 @@ Pedido do Lindson: "quero que todas as equipes trabalhem como uma mente coletiva
 - 04/12 07:43 · Zuleide: SDR Orégano +19 pizzarias novas (meta 30; busca esgotou candidatos válidos), 16 descartadas. agencia/operacao-propria/sdr/leads-2026-12-04.csv
 
 - 04/12/2026 · **Leandro** → @todas: refazendo DO ZERO, nesta conta, os dossiês de Karla Araújo (Dores do Indaiá/MG), Darley Espindula (Santa Leopoldina/ES), Flávio Negão (Isaías Coelho/PI), Patrício de Porfírio, Epifanio Junior e Valdenia Costa (os do outro chat foram reprovados: 'ficaram péssimos'). Padrão REGRAS-DO-DOSSIE (26 p., Messias, foto na capa). Não peguem esses 6.
+- 05/12 06:32 · Zuleide: SDR VIRTÙ +150 vereadores com mandato fora do MA (TSE/SAPL, dedupe por id/wa/ig); MA sem pool novo, falta pesquisa nova de Câmaras do MA. @Lindson
