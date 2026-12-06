@@ -41,6 +41,12 @@ Pedido do Lindson: "crie as regras do dossiê, pra todos". Estas são as regras 
 15. Sem promessa de voto ou de resultado, sem preço e sem nota interna.
 16. **CTA final:** WhatsApp (98) 98562-1808 (link wa.me com mensagem pronta) e "LINDSON ALMEIDA · ESTRATEGISTA DE COMUNICAÇÃO POLÍTICA · @LINDSONALMEIDA_".
 
+16b. **Mostrar o nosso trabalho em todo o dossiê** (Lindson, 06/12/2026: "o dossiê é só uma minúscula parte do nosso trabalho; nosso trabalho é fazer eles serem os vereadores mais votados e vistos da cidade… sem entregar o ouro"):
+    - página 22 no padrão "O dossiê é só o começo" (8 frentes, objetivo "um dos vereadores mais vistos e mais votados da cidade");
+    - faixas "NOSSO TRABALHO" nas páginas 6, 7, 9, 13, 15, 16, 17, 18 e 20;
+    - só o quê, nunca o como; objetivo de trabalho, nunca promessa de votos;
+    - código e exemplo no privado: `dados/agencia/dossie-padrao/` (pagina22.py + gerar.py).
+
 ## D. Conferência e entrega (definição de pronto)
 17. **Abra com zoom** a capa, o meio (págs. 6, 10, 13, 15 e 18) e o fim. Confira:
     - nada cortado, sobreposto ou vazio sem sentido;
