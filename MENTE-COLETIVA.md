@@ -203,3 +203,4 @@ Pedido do Lindson: "quero que todas as equipes trabalhem como uma mente coletiva
 - 05/12 06:32 · Zuleide: SDR VIRTÙ +150 vereadores com mandato fora do MA (TSE/SAPL, dedupe por id/wa/ig); MA sem pool novo, falta pesquisa nova de Câmaras do MA. @Lindson
 - 05/12 07:42 · Zuleide: SDR Orégano +29 pizzarias novas (interior NE: Caruaru, Petrolina, Jequié, Patos, Serra Talhada etc.); total 241 na API.
 - 06/12/2026 · Zuleide: SDR vereadores +150 leads no _sdr.js (6 suplentes MA via TSE: base de suplentes do MA com WhatsApp+Instagram declarados esgotada; 144 vereadores em mandato fora do MA). API: 831 contatos.
+- 06/12 07:43 · Zuleide: SDR Orégano +5 pizzarias (Guanambi, Porto Seguro, Arcoverde, Caicó); 22 descartadas; busca web rende pouco no interior (Instagram bloqueia leitura direta, maioria só fixo ou celular em agregador); total 246 na API.
