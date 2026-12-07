@@ -13,9 +13,12 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else '/home/user/centrallindsonalmeida/pr
 WA = '5598985621808'
 BASE = '/produtos/landing/vereador/'
 ACC = ID.PARTY
-COR = {'hub': '#F5C518', 'radar': '#FF5A1F', 'mapa': '#4D82FF', 'alerta': '#FFC21A', 'prestacao': '#22D47E'}
-FOTO = {'hub': 'hub', 'radar': 'radar', 'mapa': 'mapa', 'alerta': 'alerta', 'prestacao': 'prestacao'}
-WORD = {'hub': 'CADEIRA', 'radar': 'RADAR', 'mapa': 'MAPA', 'alerta': 'ALERTA', 'prestacao': 'MANDATO'}
+COR = {'hub': '#F5C518', 'radar': '#FF5A1F', 'mapa': '#4D82FF', 'alerta': '#FFC21A', 'prestacao': '#22D47E', 'plano': '#FF3D7F'}
+# 07/12/2026 (Zuleide): 5º produto, Plano de Comunicação do Mandato · 90 dias (magenta, cor nova da linha).
+ID.P.setdefault('plano', dict(nome='Plano do Mandato · 90 dias', a='PLANO', b='DE 90 DIAS'))
+ID.SYMW.setdefault('plano', 96)
+FOTO = {'hub': 'hub', 'radar': 'radar', 'mapa': 'mapa', 'alerta': 'alerta', 'prestacao': 'prestacao', 'plano': 'plano'}
+WORD = {'hub': 'CADEIRA', 'radar': 'RADAR', 'mapa': 'MAPA', 'alerta': 'ALERTA', 'prestacao': 'MANDATO', 'plano': '90 DIAS'}
 IMG = BASE + 'img/'
 
 
@@ -28,6 +31,11 @@ def wa(msg): return f'https://wa.me/{WA}?text=' + urllib.parse.quote(msg)
 
 
 def symsvg(k, h=40, fg='#F1F0ED', seal=False):
+    if k == 'plano':  # 3 marcos do trimestre num traço (família ponto + traço 2 px)
+        a = f'stroke="{fg}" stroke-width="2"'
+        g = f'<line x1="8" y1="32" x2="88" y2="32" {a}/>' + ''.join(f'<circle cx="{x}" cy="32" r="{5 if i < 2 else 0}" fill="{fg}"/>' for i, x in enumerate((8, 48)))
+        g += f'<circle cx="88" cy="32" r="6" fill="{ID.PARTY}"/>'
+        return f'<svg class="sym" viewBox="0 0 96 64" height="{h}" aria-hidden="true">{g}</svg>'
     w = ID.SYMW[k] if hasattr(ID, 'SYMW') else 90
     return (f'<svg class="sym" viewBox="0 0 {w} 64" height="{h}" aria-hidden="true">{ID.sym(k, fg, 0, 0, 1, seal)}</svg>')
 
@@ -95,6 +103,23 @@ PROD = {
     faq=[('Por que ainda não vende?', 'Porque envio de mensagem do mandato tem regra de LGPD e da Justiça Eleitoral. Só abrimos depois do parecer do advogado.'),
          ('Vocês fornecem lista de contatos?', 'Nunca. Só a lista que o próprio gabinete já tem, com consentimento.'),
          ('Quanto vai custar?', 'O valor sai junto com a abertura. Quem está na lista fica sabendo primeiro.')]),
+  'plano': dict(
+    slug='plano-90-dias', ordem='05', etiqueta='Estratégia de comunicação · PDF de 19 páginas',
+    h1='Os próximos <b>90 dias</b> do seu mandato, no papel.',
+    sub='O mandato trabalha todo dia, mas a comunicação vai no improviso. Em 5 dias úteis você recebe o plano dos próximos 90 dias: o que dizer, como e quando, para a sua equipe executar.',
+    dor=['A agenda do gabinete enche a semana. O que comunicar fica para a última hora, e o trabalho real não aparece.',
+         'Sem um plano, cada post é uma decisão nova. A prestação de contas vira lembrança, não rotina.'],
+    rec=['Posicionamento do mandato numa frase que a equipe repete', '4 linhas de conteúdo ligadas às pautas reais do seu mandato',
+         'Calendário de 90 dias, semana a semana', 'Roteiro mensal de prestação de contas, só com ações conferidas',
+         'Uma métrica por mês para saber se a comunicação está chegando', 'PDF de 19 páginas na cor do seu partido'],
+    passos=['Você responde 6 perguntas no WhatsApp sobre o mandato.', 'A gente lê o seu trabalho público (Câmara, notícias, perfil) e monta o plano.',
+            'Em 5 dias úteis você recebe o PDF e 30 minutos de conversa para tirar dúvidas.'],
+    tiers=[('Plano 90 dias', '5 dias úteis', 'a partir de', 'R$ 297', '')],
+    msg='Oi, Lindson! Quero o Plano de 90 dias do mandato.', credito=False,
+    faq=[('Vocês postam por mim?', 'Não. O plano é para a sua equipe executar. Se quiser que a gente execute, isso é a gestão completa, e a conversa é outra.'),
+         ('Isso garante votos ou seguidores?', 'Não. Ninguém pode prometer voto nem crescimento. O plano organiza a comunicação do mandato e a prestação de contas.'),
+         ('Serve para pré-campanha?', 'O plano é de mandato e prestação de contas. Nada nele pede voto. Regras de pré-campanha, sempre com o seu advogado eleitoral.'),
+         ('De onde vêm as ações da prestação de contas?', 'Só do que é público e conferido: site da Câmara, sistema de proposições e notícia publicada. Nada inventado.')]),
 }
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -227,7 +252,7 @@ def prod_page(k):
     d = PROD[k]; p = ID.P[k]
     first = d['tiers'][0][1] if d['tiers'] else ''
     cta_msg = d['msg'].format(p=first)
-    cta_txt = 'Entrar na lista de espera' if not d['tiers'] else {'radar': 'Quero meu Radar', 'mapa': 'Quero o Mapa', 'alerta': 'Receber às segundas'}[k]
+    cta_txt = 'Entrar na lista de espera' if not d['tiers'] else {'radar': 'Quero meu Radar', 'mapa': 'Quero o Mapa', 'alerta': 'Receber às segundas', 'plano': 'Quero o meu plano'}[k]
     big = fig(k, 'Lindson Almeida, estrategista de comunicação de mandato')
     hero = (f'<div class="stage"><div class="hero w"><div><p class="mo">{d["ordem"]} · {e(p["nome"])} · {e(d["etiqueta"])}</p><h1>{d["h1"]}</h1>'
             f'<p class="sub">{e(d["sub"])}</p><div class="cta"><a class="btn" href="{wa(cta_msg)}">{cta_txt}<i>→</i></a>'
@@ -248,10 +273,12 @@ def prod_page(k):
         note = ('O prazo conta a partir da confirmação da cidade e do partido. ' if k in ('radar', 'mapa') else '')
         if d['credito']:
             note += 'Se você fechar a gestão completa do mandato em até 30 dias, o valor pago vira crédito.'
+        if k == 'plano':
+            note += 'O prazo conta a partir das respostas no WhatsApp. Inclui 30 minutos de conversa depois da entrega.'
         if k == 'alerta':
             note += 'Primeira edição na segunda-feira seguinte. O mensal não tem fidelidade.'
-        val = (f'<section class="w" id="valor"><div class="sh"><p class="mo">Prazo e valor</p><h2>{"Você escolhe o prazo." if k != "alerta" else "Você escolhe o plano."}</h2></div>'
-               f'<ul class="tiers">{rows}</ul><p class="note">{e(note)}</p></section>')
+        val = (f'<section class="w" id="valor"><div class="sh"><p class="mo">Prazo e valor</p><h2>{"Um plano, um prazo." if k == "plano" else "Você escolhe o prazo." if k != "alerta" else "Você escolhe o plano."}</h2></div>'
+               f'<ul class="tiers">{rows}</ul><p class="note">{e(note)}' + (' <a href="exemplo-plano-90-dias.pdf" target="_blank" rel="noopener">Ver um exemplo do PDF (vereador fictício) →</a>' if k == 'plano' else '') + '</p></section>')
     else:
         val = (f'<section class="w" id="valor"><div class="sh"><p class="mo">Em validação jurídica</p><h2>Ainda não está à venda.</h2></div>'
                f'<div class="dor"><p>Envio de mensagem do mandato tem regra de LGPD e da Justiça Eleitoral. A gente só abre depois do parecer de advogado eleitoral.</p>'
@@ -266,7 +293,7 @@ def prod_page(k):
 
 def hub():
     rows = ''
-    precos = {'radar': 'a partir de R$ 147 · 72 h', 'mapa': 'a partir de R$ 97 · 48 h', 'alerta': 'a partir de R$ 97/mês', 'prestacao': 'lista de espera'}
+    precos = {'radar': 'a partir de R$ 147 · 72 h', 'mapa': 'a partir de R$ 97 · 48 h', 'alerta': 'a partir de R$ 97/mês', 'prestacao': 'lista de espera', 'plano': 'a partir de R$ 297 · 5 dias úteis'}
     for k, d in PROD.items():
         p = ID.P[k]
         rows += (f'<li style="--c:{COR[k]}"><a href="{d["slug"]}/"><span class="n"><span class="sw"></span>{d["ordem"]}</span><span class="t">{e(p["nome"])}</span>'
@@ -278,7 +305,7 @@ def hub():
     lst = f'<section class="w"><div class="sh"><p class="mo">A linha</p><h2>Comece pelo Radar. Siga no seu ritmo.</h2></div><ol class="list">{rows}</ol></section>'
     cred = ('<section class="w"><div class="sh"><p class="mo">Crédito</p><div class="dor"><p>O que você pagar no Radar ou no Mapa vira crédito na gestão completa do mandato se você fechar em até 30 dias.</p>'
             '<p>O dossiê completo de 26 páginas continua sendo o nosso primeiro presente para vereador: ele não é vendido.</p></div></div></section>')
-    return page('Inteligência do Mandato · por Lindson Almeida', 'Radar da Cadeira, Mapa da Câmara, Alerta da Cidade e Prestação do Mandato.', header() + hero + lst + cred, '')
+    return page('Inteligência do Mandato · por Lindson Almeida', 'Radar da Cadeira, Mapa da Câmara, Alerta da Cidade, Prestação do Mandato e Plano de 90 dias.', header() + hero + lst + cred, '')
 
 
 if __name__ == '__main__':
