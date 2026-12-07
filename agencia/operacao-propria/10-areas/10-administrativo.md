@@ -1,6 +1,6 @@
 # 10 · Administrativo · Orégano Turbo
 
-Situação: **proposta, aguardando o Lindson** (07/12/2026, conta Leandro; Maquiavel na triagem e na conferência). Nota hoje: **2/10 → 4/10 com o achado abaixo**.
+Situação: **APROVADA (Lindson, 07/12/2026)** (07/12/2026, conta Leandro; Maquiavel na triagem e na conferência). Nota hoje: **2/10 → 4/10 com o achado abaixo**.
 
 ## Onde estamos (fatos)
 - **A empresa já existe:** ALKANTARA CONNECTIONS LTDA, CNPJ 65.497.977/0001-01, São Luís/MA (corrigido em 27/11, conta Pedro). É uma LTDA, não MEI. Isso é bom, porque o MEI não serve para agência de marketing (`conteudo/referencias/dinheiro-online/riscos-legais-e-regras.md`).
@@ -20,8 +20,8 @@ Situação: **proposta, aguardando o Lindson** (07/12/2026, conta Leandro; Maqui
 ## Fornecedores (o que a Orégano usa ou vai usar)
 | Fornecedor | Para quê | Custo | Situação |
 |---|---|---|---|
-| Contador | tributação, notas, guias | a cotar | **falta definir** |
-| Advogado | revisar o contrato (área 9) | a cotar | **falta definir** |
+| Contador: **Wizaque** | tributação, notas, guias | — | definido (07/12) |
+| Advogado do Lindson | revisar o contrato e o pedido no INPI | — | definido (07/12) |
 | Hubla | cartão em até 12x | taxa da plataforma | aprovado (05/11) |
 | Meta (anúncios da Orégano) | atrair pizzarias | R$ 30/dia | aprovado (05/11) |
 | Chip/WhatsApp do robô SDR | prospecção | — | outra conta está fazendo o robô |
@@ -47,7 +47,12 @@ Situação: **proposta, aguardando o Lindson** (07/12/2026, conta Leandro; Maqui
 - **Principal:** notas emitidas ÷ pagamentos recebidos no mês. **Meta: 100%.**
 - **Apoio:** guias de imposto pagas em dia (sim/não) e contratos arquivados ÷ clientes ativos (meta 100%).
 
-## Decisões do Lindson (pendentes)
-1. A Orégano fatura pela **Alkantara Connections LTDA** (recomendado) ou por CNPJ novo?
-2. A Alkantara já tem **contador**? Quem é?
-3. Há **conta PJ** da Alkantara? A Hubla e o Pix estão no CNPJ?
+## Decisões do Lindson (07/12/2026)
+1. **Tudo pela Alkantara:** a Orégano Turbo é nome fantasia da ALKANTARA CONNECTIONS LTDA; contrato, nota, Hubla e Pix no CNPJ dela.
+2. **Contador: Wizaque.** Falta ele confirmar: os CNAEs de marketing e publicidade, o regime de tributação (substitui a premissa de 6%), se a Alkantara é ME/EPP (desconto no INPI) e o emissor de nota de São Luís.
+3. **Conta PJ: existe.**
+
+## Próximas ações (sem depender de decisão)
+- Mandar ao Wizaque as 4 perguntas do item 2 (mensagem pronta abaixo).
+
+> Wizaque, bom dia! Vou começar a vender a Orégano Turbo (marketing para pizzarias) pela Alkantara. Pode me confirmar 4 coisas? 1) Os CNAEs da Alkantara cobrem serviço de marketing e publicidade? 2) Qual o regime e a alíquota que vou pagar sobre esse serviço? 3) A Alkantara é ME ou EPP? 4) Por onde emito a nota de serviço em São Luís?

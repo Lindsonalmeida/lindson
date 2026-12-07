@@ -1,6 +1,6 @@
 # 9 · Jurídico · Orégano Turbo
 
-Situação: **proposta, aguardando o Lindson** (07/12/2026, conta Leandro; Maquiavel na triagem e na conferência). Nota hoje: **3/10 → 5/10 com o contrato v2**.
+Situação: **APROVADA (Lindson, 07/12/2026)** (07/12/2026, conta Leandro; Maquiavel na triagem e na conferência). Nota hoje: **3/10 → 5/10 com o contrato v2**.
 
 ## Onde estamos (fatos)
 - **Contrato-modelo v1 (privado) estava ERRADO:** usava o CNPJ antigo (47.826.006, corrigido em 27/11) e uma regra de atraso diferente da aprovada. **Não usar.**
@@ -48,7 +48,10 @@ Situação: **proposta, aguardando o Lindson** (07/12/2026, conta Leandro; Maqui
 - **Principal:** contratos assinados antes do 1º pagamento ÷ clientes. **Meta: 100%.**
 - **Marcos:** contrato revisado por advogado (sim/não, meta até 31/12) e pedido no INPI protocolado (sim/não, meta até 31/12).
 
-## Decisões do Lindson (pendentes)
-1. Tem **advogado** para revisar o contrato? Quem é?
-2. Aprovar o **pedido no INPI** em nome da Alkantara, classe 35?
-3. Os 3 pontos [CONFERIR] vão para o advogado como estão?
+## Decisões do Lindson (07/12/2026)
+1. **Advogado: o do Lindson** revisa o contrato v2. Os 3 pontos [CONFERIR] vão para ele como estão. A versão revisada vira v3 e passa a ser a única usada.
+2. **INPI aprovado:** em nome da Alkantara, classe 35, apresentação nominativa. Passo a passo, custo e fontes em `PEDIDO-INPI.md`. Quem protocola é o advogado ou o Lindson (login gov.br e GRU).
+
+## Próximas ações
+- Enviar ao advogado o `contrato-oregano-turbo-modelo-v2.pdf` (painel → Arquivos) e o `PEDIDO-INPI.md`.
+- **Até 31/12:** contrato revisado (v3) e pedido protocolado.

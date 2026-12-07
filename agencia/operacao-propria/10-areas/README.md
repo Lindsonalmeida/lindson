@@ -5,8 +5,8 @@ Um arquivo por área: processo, responsável, rotina e indicador. Preenchido uma
 | Ordem | Área | Nota hoje | Situação | Arquivo |
 |---|---|---|---|---|
 | 1 | Estratégia e liderança | 6 | **aprovada** (07/12) | [01-estrategia.md](01-estrategia.md) |
-| 2 | Jurídico | 3 | proposta (contrato v2 feito), aguardando o Lindson | [09-juridico.md](09-juridico.md) |
-| 2 | Administrativo | 2 | proposta, aguardando o Lindson | [10-administrativo.md](10-administrativo.md) |
+| 2 | Jurídico | 3 | **aprovada** (07/12); advogado revisa contrato e INPI | [09-juridico.md](09-juridico.md) |
+| 2 | Administrativo | 2 | **aprovada** (07/12); Wizaque confirma 4 itens | [10-administrativo.md](10-administrativo.md) |
 | 3 | Financeiro | 3 | a preencher | [06-financeiro.md](06-financeiro.md) |
 | 4 | Operações e entrega | 5 | a preencher | [04-operacoes.md](04-operacoes.md) |
 | 5 | Sucesso do cliente | 3 | a preencher | [05-sucesso-do-cliente.md](05-sucesso-do-cliente.md) |

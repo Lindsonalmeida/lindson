@@ -71,3 +71,6 @@ O Lindson aprovou as sugestões de `DECISOES-SUGERIDAS.md` com uma condição: *
 25. **Clientes pagantes em 07/12/2026:** nenhum.
 26. **Pizzaria fora de São Luís:** a gravação é feita por um profissional da região (videomaker local, com o nosso roteiro). Quem paga, quanto custa e o padrão de qualidade são definidos em Operações.
 27. **Robô SDR da Orégano (07/12):** do zero, não adaptar o dos políticos. Respostas do Lindson: WhatsApp Web no PC dele; conversa com IA até marcar o diagnóstico (1ª mensagem, follow-ups D+2/D+5/D+10, dúvidas pelos scripts aprovados, aviso quando pedir humano); usa **um chip que já existe** (qual chip: a confirmar). **O robô será feito em outra conta** (Lindson, 07/12); esta sessão não mexe nele.
+28. **Tudo pela Alkantara (07/12):** a Orégano Turbo é nome fantasia da ALKANTARA CONNECTIONS LTDA (CNPJ 65.497.977/0001-01); contrato, nota, Hubla e Pix no CNPJ dela. Contador: **Wizaque**. Conta PJ: existe.
+29. **Advogado do Lindson** revisa o contrato-modelo v2 (`10-areas/09-juridico.md`).
+30. **INPI aprovado:** "Orégano Turbo", titular Alkantara, classe 35, nominativa (`10-areas/PEDIDO-INPI.md`).
