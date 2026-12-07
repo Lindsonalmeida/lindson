@@ -17,6 +17,6 @@ Apoio: Pentagram Moholy-Nagy (paleta mínima), Satalia (grade), Capacity (dados)
 Descartadas: Koto MassiveMusic e Freetrade (gradiente/cara de app), GobernArte (infográfico colorido), FiscalNote (símbolo genérico de SaaS).
 
 ## Notas
-- Nomes e one-liners: os da extensão (revisados por Copy e Brand squads: nomes curtos, concretos, sem promessa de resultado; mantidos).
+- Nomes e one-liners: os da extensão, mantidos. Revisão de Copy e Brand squads AINDA NÃO feita (pendente).
 - Botão = bloco reto creme, sem pílula; sem glow nem colagem.
 - Pendente: foto real do vereador (P&B) no lugar da silhueta; Prestação depende do parecer jurídico.
