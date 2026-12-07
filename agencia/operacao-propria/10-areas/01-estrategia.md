@@ -19,6 +19,45 @@ Cálculo com os preços aprovados: fundadora = Fortaleza a R$ 2.197/mês; demais
 | **B · Aprovada (recomendada)** | **7** (3 fundadoras + 4) | **≈ R$ 16.979** | 3 fundadoras até 31/01, +2 em fev, +2 em mar (a regra "2 por mês" de 05/11) |
 | C · Forte | 10 (3 fundadoras + 7) | ≈ R$ 24.770 | exige sair do "só São Luís" e tráfego desde já |
 
+## Visão e posicionamento (o que já foi aprovado, consolidado)
+- **O que somos:** assessoria de marketing **só para pizzarias**, sem franquia, com o Lindson contratado para prestar o serviço (05/11).
+- **Para quem:** pizzaria com delivery, celular e Instagram, faturamento a partir de R$ 30 mil/mês e disposição de investir R$ 1.000/mês em anúncio (`sdr/PUBLICO-ALVO.md`).
+- **Frase-bandeira:** "Pizza boa não basta. Quem aparece mais vende mais."
+- **Frase de venda:** "Anúncio, Instagram e WhatsApp trabalhando para a sua pizzaria vender mais, com o número na mesa toda segunda."
+- **O que não fazemos:** garantia de resultado, franquia, outro nicho.
+- **Ajuste que o cenário C pede:** o one-liner diz "pizzarias de São Luís". Com clientes no Nordeste, ele passa a ser "pizzarias do Nordeste" quando o Lindson decidir atender fora (decisão 4). A mudança fica para a área de Marketing.
+
+## A conta do cenário C (funil de trás para frente)
+- 30 contatos por dia útil × ~21 dias úteis = **cerca de 630 contatos por mês**.
+- Para fechar 3 por mês, basta **1 contrato a cada 210 contatos (0,5%)**.
+- A taxa real ainda não existe (0 contatos feitos). Ela é medida nas 2 primeiras semanas. Se ficar abaixo de 0,5%, a correção é melhorar a mensagem e o diagnóstico, não baixar a meta.
+- A fila de hoje (247 leads) acaba em cerca de 8 dias úteis. Por isso a busca diária de leads (Zuleide, 07:40) continua.
+
+## Placar de segunda (modelo, 15 min)
+| Bloco | Número da semana | Meta |
+|---|---|---|
+| Clientes pagantes ativos | | 1 (dez) · 4 (jan) · 7 (fev) · 10 (mar) |
+| Receita mensal recorrente | | ≈ R$ 24.770 em 31/03 |
+| Contatos enviados (SDR) | | 150 por semana |
+| Respostas | | medir 2 semanas |
+| Diagnósticos marcados / feitos | | medir 2 semanas |
+| Propostas enviadas | | medir 2 semanas |
+| Contratos fechados | | ritmo do mês |
+| Leads novos na fila | | ≥ 150 por semana |
+| Área da semana (das 10) | | 1 buraco fechado |
+| Decisão do Lindson | | 1 |
+
+O placar vai para o painel na área 8 (Tecnologia e dados). Até lá, ele é preenchido aqui toda segunda, pela conta Leandro.
+
+## Riscos e plano B (Maquiavel)
+| Se… | Então… |
+|---|---|
+| 31/12 com 0 fundadoras | Revisar mensagem e oferta (Hormozi) e passar a fazer o diagnóstico ao vivo por vídeo; a meta não muda |
+| Taxa de contato → contrato abaixo de 0,5% em 2 semanas | Trocar a abordagem (PADRAO-COPY) e priorizar leads com sinal de porte mais forte |
+| Fila de leads seca (Instagram bloqueando a busca) | Nova fonte de leads (Google Maps/iFood), já sinalizada pela Zuleide em 07/12 |
+| Fechar sem CNPJ e contrato revisado | **Não fechar.** A área 2 (CNPJ, nota e contrato) vem antes do 1º contrato |
+| Mais de 10 clientes antes de março | Bom problema: o limite continua 15; a contratação começa no 16º |
+
 ## Meta aprovada: cenário C (07/12/2026)
 **10 clientes pagantes em 31/03/2027, com receita mensal recorrente de cerca de R$ 24.770** (cálculo com o Fortaleza; não é promessa).
 
