@@ -93,3 +93,6 @@ Para suplente (nunca chamar de Vereador): "...quem está entre você e a cadeira
 1. Aprovar P1 como primeiro produto e o preço "a partir de".
 2. Se o P2 vai de bônus ou de bump.
 3. Se o P4 entra (só depois do advogado).
+
+## Decisão do Lindson (07/12/2026, conta Zuleide)
+O dossiê de 26 p. **não é vendido** para vereador/lead: continua grátis como gancho da gestão. Só pode ser cobrado de quem não é lead de vereador (ex.: prefeito, deputado que pede só o documento). Os pagos são a continuação (Radar da Cadeira, Mapa da Câmara).
