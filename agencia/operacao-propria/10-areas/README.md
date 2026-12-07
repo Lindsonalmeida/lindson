@@ -4,7 +4,7 @@ Um arquivo por área: processo, responsável, rotina e indicador. Preenchido uma
 
 | Ordem | Área | Nota hoje | Situação | Arquivo |
 |---|---|---|---|---|
-| 1 | Estratégia e liderança | 6 | a preencher | [01-estrategia.md](01-estrategia.md) |
+| 1 | Estratégia e liderança | 6 | proposta, aguardando o Lindson | [01-estrategia.md](01-estrategia.md) |
 | 2 | Jurídico | 3 | a preencher | [09-juridico.md](09-juridico.md) |
 | 2 | Administrativo | 2 | a preencher | [10-administrativo.md](10-administrativo.md) |
 | 3 | Financeiro | 3 | a preencher | [06-financeiro.md](06-financeiro.md) |
