@@ -64,3 +64,6 @@ O Lindson aprovou as sugestões de `DECISOES-SUGERIDAS.md` com uma condição: *
 3. Página de planos e formulário que filtra.
 4. Relatório de segunda e ouvidoria na Central.
 5. Os 3 primeiros posts do @oreganoturbo.
+
+## 07/12/2026 · Meta do trimestre (conta Leandro)
+23. **Cenário C aprovado:** 10 clientes pagantes até 31/03/2027 (≈ R$ 24.770/mês no Fortaleza). Ritmo: 1 em dez, 4 no total em jan, 7 em fev e 10 em mar. Substitui o "2 por mês" do item 18. Detalhe em `10-areas/01-estrategia.md`.

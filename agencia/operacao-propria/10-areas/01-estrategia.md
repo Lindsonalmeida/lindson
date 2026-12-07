@@ -1,6 +1,6 @@
 # 1 · Estratégia e liderança · Orégano Turbo
 
-Situação: **proposta, aguardando o Lindson** (07/12/2026, conta Leandro; triagem e conferência Maquiavel, oferta Hormozi, métricas Data squad). Nota hoje: **6/10**.
+Situação: **meta aprovada: cenário C (Lindson, 07/12/2026)**; faltam as decisões 2 e 3 abaixo (07/12/2026, conta Leandro; triagem e conferência Maquiavel, oferta Hormozi, métricas Data squad). Nota hoje: **6/10**.
 
 ## Onde estamos (fatos, 07/12/2026)
 - **Clientes pagantes da Orégano:** nenhum registrado no repositório (a planilha ainda pede "clientes atuais", DECISOES item 22).
@@ -18,6 +18,22 @@ Cálculo com os preços aprovados: fundadora = Fortaleza a R$ 2.197/mês; demais
 | A · Base | 5 (3 fundadoras + 2) | ≈ R$ 11.785 | 3 fundadoras até 31/01, +1 em fev, +1 em mar |
 | **B · Aprovada (recomendada)** | **7** (3 fundadoras + 4) | **≈ R$ 16.979** | 3 fundadoras até 31/01, +2 em fev, +2 em mar (a regra "2 por mês" de 05/11) |
 | C · Forte | 10 (3 fundadoras + 7) | ≈ R$ 24.770 | exige sair do "só São Luís" e tráfego desde já |
+
+## Meta aprovada: cenário C (07/12/2026)
+**10 clientes pagantes em 31/03/2027, com receita mensal recorrente de cerca de R$ 24.770** (cálculo com o Fortaleza; não é promessa).
+
+| Mês | Fechar no mês | Total no fim do mês |
+|---|---|---|
+| Dezembro | 1 fundadora | 1 |
+| Janeiro | 2 fundadoras + 1 | 4 |
+| Fevereiro | 3 | 7 |
+| Março | 3 | 10 |
+
+**O que o cenário C exige (a partir de já):**
+- **SDR no ritmo:** 30 contatos por dia útil, sem falhar, a partir desta semana.
+- **Tráfego para atrair pizzarias ligado:** R$ 30/dia (decisão 19 de 05/11), que sobe só se o custo por diagnóstico ficar abaixo de R$ 150.
+- **Atender fora de São Luís:** a fila do SDR já é do Nordeste. Cliente de fora pede entrega remota (gravação feita pela própria pizzaria com roteiro nosso, ou diária de gravação cobrada à parte). Decisão do Lindson abaixo.
+- **Capacidade:** 10 clientes cabem no limite de 15 do Lindson sozinho; a contratação continua no 16º.
 
 ## As 3 prioridades do trimestre (dez a mar)
 1. **Destravar o comercial:** contatar os 247 leads (meta 30 contatos por dia útil pelo botão WhatsApp do SDR, já aprovada em 15/11).
@@ -51,6 +67,7 @@ Fora do trimestre: franquia, novos nichos e garantia de resultado (decisões de 
 - As metas semanais de resposta e conversão só são fixadas depois de 2 semanas de dado real. Até lá, mede-se sem meta, para não inventar número.
 
 ## Decisões do Lindson (pendentes)
-1. Cenário A, B ou C.
+1. ~~Cenário A, B ou C~~ → **C** (07/12).
 2. Quem toca o "enviar" do SDR todo dia, e em que horário.
 3. Confirmar: hoje há algum cliente pagando a Orégano? Se houver, quem é e quanto paga?
+4. Cliente fora de São Luís: gravação remota (a pizzaria grava com o nosso roteiro) ou diária cobrada à parte?
