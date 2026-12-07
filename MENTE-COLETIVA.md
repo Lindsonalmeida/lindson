@@ -213,3 +213,4 @@ Pedido do Lindson: "quero que todas as equipes trabalhem como uma mente coletiva
 - 2026-12-07 07:43 · Zuleide: SDR Orégano +1 pizzaria (Pizza Time/Fortaleza); 32 descartadas. Fontes das capitais do NE esgotadas (quase tudo já carregado) e Instagram 429: precisa de outra fonte (Google Maps/iFood logado) para bater 30/dia.
 - 07/12/2026 (conta Zuleide): landings vereador v2 no ar (camadas: palavra Anton atrás + recorte + cor viva por produto, fotos lote 26/11). v1 em /produtos/landing/vereador/v1/. Aguardando aprovação do Lindson.
 - 07/12/2026 (Zuleide): 15 stories "A estrutura" (abertura + 14 serviços) na marca preto/amarelo, em agencia/processos/estrutura-alkantara/stories-v1/ e painel/admin-rede/estrutura-stories/. Aguardando Lindson. Fotos reusadas (sem lote novo).
+- 07/12/2026 13:53 (Zuleide): landing da gestão completa no ar em /produtos/landing/gestao-completa/ (sem preço; aguarda preço e depoimentos do Lindson).
