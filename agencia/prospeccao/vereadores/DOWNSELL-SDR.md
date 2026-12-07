@@ -44,9 +44,9 @@ Suplente (nunca chamar de Vereador):
 Proibido: prometer voto/reeleição, inventar "ele já está se mexendo", urgência falsa (as 2 vagas por dia do urgente são regra interna, não se fala), mandar preço da gestão.
 
 ## Como plugar em `functions/_sdr_fluxo.js` (quando o Lindson ativar)
-1. Exportar as mensagens: `export const DOWNSELL_POL = { radar: n => ..., radarSup: n => ..., prazos: () => ..., mapa: () => ..., alerta: n => ... }`, usando `ehSup(n)` e `vNome(n)` que já existem.
+1. Exportar as mensagens: `export const DOWNSELL_POL = { radar: n => ..., radarSup: n => ..., prazos: () => ..., mapa: () => ..., alerta: n => ..., alertaSup: n => ... }`, usando `ehSup(n)` e `vNome(n)` que já existem.
 2. Criar o passo `downsell` em `proximo()`: quando `pol(nicho)` e a resposta à proposta da gestão for recusa **fraca** (`intencao === 'parar'` e `!forte`), em vez de encerrar, responder `DOWNSELL_POL.radar` (ou `radarSup` se `ehSup(n)`) e marcar `conv.passo = 'downsell'`. Recusa forte (pare, remova, spam, denunciar) continua encerrando.
 3. No passo `downsell`: `ACEITA` → `prazos` e depois `mapa`; recusa → encerra sem mais mensagem.
-4. Follow-up: 1 único `alerta` em 7 dias; respeitar `MAX_ROBO` (6) e a pausa do time de chips (`agencia/processos/time-sdr-whatsapp.md`).
+4. Follow-up: 1 único `alerta` (ou `alertaSup` se `ehSup(n)`) em 7 dias; respeitar `MAX_ROBO` (6) e a pausa do time de chips (`agencia/processos/time-sdr-whatsapp.md`).
 5. Teste: rodar os testes do robô (`robo-sdr-fonte`) com 4 conversas: eleito sim, suplente sim, recusa fraca, "pare".
 6. Registrar a ativação no `dados/equipes/log.md` e no MENTE-COLETIVA.
