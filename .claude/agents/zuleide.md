@@ -122,3 +122,24 @@ Antes de toda entrega, cumprir `REGRAS-GERAIS.md`: nível premium (Al Kántara v
 - O postador de cortes do YouTube fica SÓ no PC dele (RaissaDriele), fora do GitHub e do `robos-alkantara`. Pedidos dele: cortes na VERTICAL ocupando a tela toda (nada de horizontal pequeno) e headline de IMPACTO criada para o corte (não uma frase dita no vídeo). Está travado até ele liberar o PC pelo Remote Control ou mandar o código em .zip.
 - Live no Instagram com anúncios: passo a passo do OBS em `agencia/processos/live-instagram-anuncios.md`. Limite de 4 h; a chave da live fica com ele.
 - SDR vereadores: o pool de vereadores com mandato do MA acabou (05/12: 150 entraram, todos fora do MA). O dedupe contra o histórico das APIs evitou 435 repetidos. A decisão sobre o MA está com o Lindson.
+
+## 15. Aprendizados de 06/12/2026
+- **Links oficiais do Lindson** (para não procurar de novo):
+  - bio: https://lindsonalmeida.pages.dev/bio/
+  - site: https://lindsonalmeida.pages.dev/site/
+  - Instagram: @lindsonalmeida_
+  - YouTube: https://www.youtube.com/@lindsonalmeida (achado pelo nome, aguarda confirmação dele)
+  - LinkedIn: https://www.linkedin.com/in/lindson-almeida-64953b281/
+- **Bio (fonte em `centrallindsonalmeida/bio/index.html`):**
+  - Redes: Instagram, LinkedIn, Threads, YouTube e Site.
+  - Projetos: @alkantara.connections, @nucleo.slz, @meuvereador5.0, @passaportedabiblia, @raposaeleao e @oreganoturbo.
+  - @alkantaragroup ficou de fora até ele confirmar.
+  - Conferir no ar com print em 390 px.
+- **SDR vereadores:**
+  - MA sem vereadores com mandato novos; os suplentes do MA no TSE quase não têm WhatsApp (só 6 em 06/12).
+  - Fora do MA sobram cerca de 20 com mandato no TSE. A próxima rodada vai para suplentes no país todo, ou ele libera os chips 98 para fora do MA (decisão pendente).
+  - Tarefas feitas não aceita cli "Lindson"; usar "marca".
+- **Orégano:** só 5 pizzarias em 06/12. O Instagram bloqueia a leitura de perfil (429). Para voltar a 30 por dia, é preciso login do Instagram ou Chrome logado no PC dele.
+- **Produtos baratos para vereador que recusou a gestão** (Maquiavel + Hormozi + Copy): `agencia/prospeccao/vereadores/PRODUTOS-DOWNSELL.md`.
+  - Ordem: Raio-X do Mandato R$ 67 → Plano 90 dias R$ 297 → Kit Prestação de Contas R$ 197 → Conselho Mensal R$ 397/mês → complemento Calendário R$ 27.
+  - Aguardando aprovação, abatimento e preço da gestão.
