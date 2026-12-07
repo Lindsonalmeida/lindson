@@ -45,7 +45,7 @@ Vendidos como **inteligência política e estratégia**, nunca como postagem.
 - **Como a máquina produz:** `/api/noticias` com as buscas salvas por cliente → triagem → envio. **Falta:** agendador e modelo de envio (trabalho de Builder).
 - **Preço sugerido:** a partir de R$ 97/mês, sem fidelidade.
 
-### P4 · Canal de Prestação de Contas no WhatsApp (só depois de ajuste jurídico)
+### P4 · Prestação do Mandato (canal de prestação de contas no WhatsApp; antes "Prestação Direta") (só depois de ajuste jurídico)
 - **Ativo exclusivo:** C (robô e chips).
 - **O que entrega:** o robô operando a lista de contatos **que o próprio gabinete já tem, com consentimento**, para enviar a prestação de contas do mandato e registrar respostas no CRM.
 - **Preço sugerido:** a partir de R$ 197/mês.
@@ -60,18 +60,23 @@ Vendidos como **inteligência política e estratégia**, nunca como postagem.
 - **Probabilidade percebida:** dado oficial do TSE, com a fonte em cada página.
 - **Tempo:** 72 h.
 - **Esforço dele:** zero; só confirma a cidade e o partido.
-- **Pilha:** Radar (P1) + Mapa da Câmara (P2) de bônus no 1º lote + 1º mês do Alerta (P3) de bônus se fechar em 7 dias [SUGESTÃO, decisão do Lindson].
+- **Pilha (revisada 07/12):** Radar (P1) + Mapa (P2) como bump. Sem bônus com prazo de 7 dias (urgência inventada, cortado). [SUGESTÃO, decisão do Lindson]
+- **Preço por prazo (Radar):** 72 h a partir de R$ 147; 24 h com acréscimo (valor a definir pelo Lindson). Urgência real: o vereador paga pela pressa dele.
+- **Escada do Alerta:** mensal a partir de R$ 97/mês → anual = 10 mensalidades → nível com 1 conversa mensal de 30 min com o Lindson (valor a definir).
+- **Crédito de upgrade:** o valor do Radar ou do Mapa vira crédito na gestão completa se fechar em 30 dias (não no dossiê: o dossiê é grátis para vereador, decisão de 07/12).
 - **Garantia:** 7 dias do CDC; nada de promessa de voto ou de reeleição.
 - **Escada:** P1 → P3 (recorrente) → gestão estratégica do mandato. O valor do P1 abatendo na gestão só se o Lindson aprovar.
 
 ## 3. Copy (PADRAO-COPY: Conexão → Dor → Desejo → Pergunta)
 Para quem disse "não" à gestão:
 > Vereador, tudo bem? Respeito a decisão sobre a gestão.
-> Uma coisa que pouca gente olha: tem suplente da sua própria chapa a poucos votos de você, e ele já está se mexendo para 2028.
-> Montei, com o resultado oficial do TSE, quem são os 3 mais próximos da sua cadeira e quanto falta para cada um.
-> Quer que eu te mande?
+> Pouca gente olha isso: na sua própria chapa tem suplente a poucos votos da sua vaga.
+> Com o resultado oficial do TSE, eu te mostro quem são os 3 mais perto e quanto falta para cada um.
+> Posso te mandar como fica?
 
-Para suplente (nunca chamar de Vereador): "...quem está entre você e a cadeira, e quanto falta para cada um."
+*(Revisão 07/12: tirado "ele já está se mexendo" (fato não confirmado) e "Montei" (o material ainda não existe para aquele lead). Só enviar depois de conferir no JSON do TSE que a distância é pequena de verdade.)*
+
+Para suplente (nunca chamar de Vereador): "...com o resultado oficial do TSE, eu te mostro quem está entre você e a vaga, e quanto falta para cada um. Posso te mandar como fica?"
 
 ## 4. Regras respeitadas
 - Nada de posts/stories/Instagram como oferta (reprovado 24/11).

@@ -270,7 +270,7 @@ Ficha 1 — Radar da Cadeira
 
 Nome final: Radar da Cadeira · alternativas: Conta da Cadeira, Linha de Corte.
 
-One-liner: Você não sabe quantos votos te separam do suplente — em 72 h recebe a conta da sua chapa, com dado oficial do TSE.
+One-liner: Tem suplente da sua chapa de olho na sua vaga. Em 72 h você recebe a conta pronta, com dado oficial do TSE, e sabe quem acompanhar até 2028. [revisado 07/12]
 
 Logo: conceito — um ponto (a cadeira) sobre uma linha horizontal (a linha de corte do quociente), com um arco de 90° saindo do ponto como varredura de radar. Símbolo à esquerda; à direita "RADAR" em Anton e "DA CADEIRA" em Plex Mono, espaçado, na altura da linha. Escuro: creme #F1F0ED sobre #111214, ponto na cor do partido. Claro: #15161A sobre #F1F0ED, ponto na cor do partido.
 
@@ -285,7 +285,7 @@ Ficha 2 — Mapa da Câmara
 
 Nome final: Mapa da Câmara · alternativas: Fila da Câmara, Retrato da Casa.
 
-One-liner: Você não vê a Câmara inteira de uma vez — em 48 h recebe quem está em cada cadeira, quem está mais frágil e o seu lugar na fila.
+One-liner: Ninguém te mostra a Câmara inteira de uma vez. Em 48 h você recebe quem está em cada cadeira, quem está mais frágil e o seu lugar na fila, para decidir com quem conversar. [revisado 07/12]
 
 Logo: conceito — grade de pontos 3×7 (as cadeiras), um ponto vazado (a cadeira em disputa). Ao lado, "MAPA" em Anton e "DA CÂMARA" em Plex Mono. Escuro: pontos creme, vazado com contorno na cor do partido. Claro: pontos #15161A sobre creme.
 
@@ -300,7 +300,7 @@ Ficha 3 — Alerta da Cidade
 
 Nome final: Alerta da Cidade · alternativas: Leitura de Segunda, Semana da Cidade.
 
-One-liner: Você perde o que saiu sobre você e os rivais na semana — toda segunda, no WhatsApp, o resumo com 1 linha do que fazer.
+One-liner: O que sai sobre você e os rivais se perde na semana. Toda segunda, no seu WhatsApp, chega o resumo com uma linha do que fazer, e você entra na sessão já informado. [revisado 07/12]
 
 Logo: conceito — 7 pontos em linha (a semana), o primeiro cheio na cor do partido (a segunda-feira), os outros vazados. "ALERTA" em Anton, "DA CIDADE" em Plex Mono. Escuro e claro como os demais.
 
@@ -313,13 +313,13 @@ Card de oferta: título "O que falaram da sua cidade esta semana" · recebe: (1)
 Prompt Gemini: "Fotografia editorial de natureza-morta, mesa de madeira escura com um jornal local dobrado e uma xícara de café preto sob a primeira luz da manhã de segunda-feira entrando por uma janela, tons quentes e sombras longas, foco raso, sem pessoas, sem texto legível no jornal, sem telas, sem celulares."
 Ficha 4 — Prestação de Contas no WhatsApp
 
-Nome final: Prestação Direta · alternativas: Mandato em Dia, Contas na Mão.
+Nome final: Prestação do Mandato (revisão Brand 07/12; antes "Prestação Direta") · alternativas: Mandato em Dia, Contas na Mão.
 
-One-liner: O que você faz no mandato não chega a quem votou — o robô envia sua prestação de contas para a lista que já te autorizou e registra cada resposta.
+One-liner: O que você faz no mandato não chega a quem quer acompanhar. Todo mês, a prestação de contas vai pelo WhatsApp só para quem autorizou, e cada resposta fica registrada. [revisado 07/12; Conferir advogado]
 
 Logo: conceito — uma folha com o canto dobrado (o relatório) e um traço horizontal que sai dela e termina num ponto (a entrega). "PRESTAÇÃO" em Anton, "DIRETA" em Plex Mono. Escuro e claro como os demais; ponto final na cor do partido.
 
-Tela principal 1600×900: rótulo Plex Mono "PRESTAÇÃO DIRETA · [MÊS] · [N] CONTATOS COM CONSENTIMENTO". Colunas 1–6: número herói = respostas recebidas ("38%") em Anton 300 px, legenda "responderam a prestação de contas". Colunas 8–12: foto do vereador P&B, altura total, sangrando à direita. Assinatura no padrão.
+Tela principal 1600×900: rótulo Plex Mono "PRESTAÇÃO DO MANDATO · [MÊS] · [N] CONTATOS COM CONSENTIMENTO". Colunas 1–6: número herói = respostas recebidas ("38%") em Anton 300 px, legenda "responderam a prestação de contas". Colunas 8–12: foto do vereador P&B, altura total, sangrando à direita. Assinatura no padrão.
 
 Card de oferta: título "Sua prestação de contas no WhatsApp de quem quer receber" · recebe: (1) envio mensal para a lista do gabinete, só com consentimento; (2) registro de cada resposta; (3) relatório de quem respondeu e o quê · prazo: ativo em 7 dias · "a partir de R$ X/mês" · botão: Ativar a Prestação · [Conferir advogado].
 
@@ -389,3 +389,7 @@ Koto — https://www.creativeboom.com/news/massivemusic-reveals-new-identity-by-
 
 FiscalNote — https://fiscalnote.com/blog/updated-fiscalnote-brand","complete":true},"frame":{"slug":"711f3dff-c97b-4ae8-91a8-0ffb4d8100ef","url":"https://claude.ai/artifact/EyC1tpfF2nqpbmRtLhgcyU","artifactUrl":"https://claude.ai/artifact/EyC1tpfF2nqpbmRtLhgcyU"}}
 
+
+
+## Revisão 07/12/2026 (conta Zuleide)
+Cards e one-liners revisados por Copy, Brand, StoryBrand, Hormozi, jurídico e Maquiavel: ver `../identidade/REVISOES-2026-12-07.md` (o texto final dos cards está em `../identidade/gerar.py`, `CARDS`).

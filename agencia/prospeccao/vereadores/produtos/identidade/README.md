@@ -8,7 +8,7 @@ Gerar de novo: `python3 gerar.py && node render.js` (SVG com fontes embutidas em
 - `logo-{radar,mapa,alerta,prestacao}-{escuro,claro}.svg/.png`: 8 logos.
 - `selo-{radar,mapa,alerta,prestacao}-{escuro,claro}.svg/.png`: selos.
 - `capa-{radar,mapa,alerta,prestacao}.svg/.png`: capas/telas 1600×900 (números e manchetes marcados "de exemplo"; foto = silhueta cinza "foto do vereador").
-- `card-{radar,mapa,alerta,prestacao}.svg/.png`: cards de oferta WhatsApp 1080×1350 (R$ 147 · R$ 97 · R$ 97/mês · R$ 197/mês + "em validação jurídica").
+- `card-{radar,mapa,alerta,prestacao}.svg/.png`: cards de oferta WhatsApp 1080×1350 (a partir de R$ 147 · R$ 97 · R$ 97/mês · R$ 197/mês; Prestação com "em validação jurídica" e lista de espera).
 - `fontes/`: Anton, Archivo (+ itálico), IBM Plex Mono (OFL).
 
 ## Referências (TEMPLATE)
@@ -17,6 +17,6 @@ Apoio: Pentagram Moholy-Nagy (paleta mínima), Satalia (grade), Capacity (dados)
 Descartadas: Koto MassiveMusic e Freetrade (gradiente/cara de app), GobernArte (infográfico colorido), FiscalNote (símbolo genérico de SaaS).
 
 ## Notas
-- Nomes e one-liners: os da extensão, mantidos. Revisão de Copy e Brand squads AINDA NÃO feita (pendente).
+- Revisões feitas em 07/12/2026 (Copy, Brand, StoryBrand, Hormozi, jurídico, Maquiavel, QA de design): ver [REVISOES-2026-12-07.md](REVISOES-2026-12-07.md). "Prestação Direta" virou "Prestação do Mandato".
 - Botão = bloco reto creme, sem pílula; sem glow nem colagem.
 - Pendente: foto real do vereador (P&B) no lugar da silhueta; Prestação depende do parecer jurídico.

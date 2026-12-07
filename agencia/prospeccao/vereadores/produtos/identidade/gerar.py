@@ -105,7 +105,7 @@ P = {
     'radar': dict(nome='Radar da Cadeira', a='RADAR', b='DA CADEIRA'),
     'mapa': dict(nome='Mapa da Câmara', a='MAPA', b='DA CÂMARA'),
     'alerta': dict(nome='Alerta da Cidade', a='ALERTA', b='DA CIDADE'),
-    'prestacao': dict(nome='Prestação Direta', a='PRESTAÇÃO', b='DIRETA'),
+    'prestacao': dict(nome='Prestação do Mandato', a='PRESTAÇÃO', b='DO MANDATO'),
 }
 
 def lockup(k, fg, sub, x, y, s=1.0):
@@ -222,7 +222,7 @@ def cover_alerta():
     return b
 
 def cover_prestacao():
-    b = label(96, 78, 'PRESTAÇÃO DIRETA · NOV · 1.240 CONTATOS COM CONSENTIMENTO')
+    b = label(96, 78, 'PRESTAÇÃO DO MANDATO · NOV · 1.240 CONTATOS COM CONSENTIMENTO')
     b += exemplo(96, 236)
     b += T(90, 560, '38%', 'Anton', 300, CREAM)
     b += f'<rect x="96" y="604" width="480" height="2" fill="#3A3E45"/>'
@@ -237,21 +237,23 @@ COVERS = {'radar': cover_radar, 'mapa': cover_mapa, 'alerta': cover_alerta, 'pre
 # ---------- cards de oferta 1080x1350 ----------
 CARDS = {
     'radar': dict(t='Quantos votos separam você do suplente?',
-                  i=['A conta do quociente da sua chapa em 2024', 'A distância em votos para cada suplente',
-                     'Quem são os 3 mais próximos, com dado público'],
-                  prazo='72 h', preco='R$ 147', per='', btn='Quero meu Radar'),
+                  i=['A conta da sua chapa em 2024, com dado oficial do TSE', 'Quantos votos faltam para cada suplente',
+                     'Os 3 nomes mais perto da sua vaga, só com informação pública'],
+                  prazo='72 h (24 h com acréscimo)', preco='R$ 147', per='', btn='Quero meu Radar',
+                  nota='VALOR VIRA CRÉDITO NA GESTÃO EM 30 DIAS'),
     'mapa': dict(t='Onde você está na fila da Câmara?',
                  i=['Todos os eleitos e suplentes da sua Câmara', 'Quem tem a cadeira mais frágil',
-                    'A sua posição nessa fila'],
-                 prazo='48 h', preco='R$ 97', per='', btn='Quero o Mapa'),
-    'alerta': dict(t='O que falaram da sua cidade esta semana',
-                   i=['Toda segunda, as notícias sobre a cidade, a Câmara, você e os rivais',
-                      '1 linha de leitura estratégica', 'Painel simples para consultar'],
+                    'Em que lugar você está nessa fila'],
+                 prazo='48 h', preco='R$ 97', per='', btn='Quero o Mapa',
+                 nota='VALOR VIRA CRÉDITO NA GESTÃO EM 30 DIAS'),
+    'alerta': dict(t='O que falaram de você esta semana?',
+                   i=['Toda segunda, o que saiu sobre você, os rivais e a Câmara',
+                      'Uma linha dizendo o que fazer com isso', 'Tudo guardado num painel só seu'],
                    prazo='1ª edição na próxima segunda', preco='R$ 97', per='/mês', btn='Receber às segundas'),
-    'prestacao': dict(t='Sua prestação de contas no WhatsApp de quem quer receber',
-                      i=['Envio mensal para a lista do gabinete, só com consentimento',
-                         'Registro de cada resposta', 'Relatório de quem respondeu e o quê'],
-                      prazo='Ativo em 7 dias', preco='R$ 197', per='/mês', btn='Ativar a Prestação',
+    'prestacao': dict(t='Seu mandato chegando a quem pediu para receber',
+                      i=['Envio mensal só para quem autorizou o gabinete',
+                         'Cada resposta registrada', 'Relatório do mês: quem respondeu e o quê'],
+                      prazo='Depois do parecer jurídico', preco='R$ 197', per='/mês', btn='Entrar na lista de espera',
                       nota='EM VALIDAÇÃO JURÍDICA'),
 }
 
@@ -275,7 +277,7 @@ def card(k):
     y += 60
     half = X + W / 2 + 16
     b += T(X, y, 'PRAZO', 'Plex', 16, GREY, ls=3)
-    b += T(half, y, 'INVESTIMENTO', 'Plex', 16, GREY, ls=3)
+    b += T(half, y, 'VALOR', 'Plex', 16, GREY, ls=3)
     pz = wrap(c['prazo'], 'Archivo', 34, W / 2 - 40)
     for j, ln in enumerate(pz):
         b += T(X, y + 52 + j * 42, ln, 'Archivo', 34, CREAM, weight=600)
