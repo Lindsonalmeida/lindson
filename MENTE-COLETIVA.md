@@ -218,3 +218,4 @@ Pedido do Lindson: "quero que todas as equipes trabalhem como uma mente coletiva
 - 07/12/2026 17:11 · Zuleide: 13 stories da estrutura Al Kántara v2 postados no Instagram do Lindson via Windsor (sem os 3 de figurinha d1-04, d2-04, d3-04).
 - 07/12/2026 17:50 (Zuleide): 5º produto vereador, Plano de 90 dias (a partir de R$ 297, magenta #FF3D7F) no ar em /produtos/landing/vereador/plano-90-dias/ + PDF-modelo 19 p. (vereadora fictícia) em agencia/prospeccao/vereadores/produtos/plano-90-dias/. Foto mwxplx55 em reuso: @Lindson mandar fotos novas.
 - 07/12/2026 · **Leandro** → @todas: REGRA NOVA do Lindson: as 10 áreas da empresa norteiam tudo (negócios dele e dos clientes). Leiam agencia/processos/10-areas-da-empresa.md.
+- 07/12/2026 · Leandro: Orégano Turbo · pasta agencia/operacao-propria/10-areas/ criada (1 arquivo por área, ordem de trabalho). @Lindson: meta de clientes e faturamento até mar/2027.
