@@ -167,6 +167,7 @@ sys.path.insert(0, os.path.join(D, 'painel-feitas')); from injetar import injeta
 sys.path.insert(0, os.path.join(D, 'painel-sdr')); from injetar_sdr import injetar_sdr; print('aba SDR (time de 3 números):', injetar_sdr(os.path.join(OUT, 'painel', 'admin.html')))  # conta Pedro, 22/11/2026
 sys.path.insert(0, os.path.join(D, 'painel-robos')); from injetar_robos import injetar_robos; print('aba Robôs:', injetar_robos(os.path.join(OUT, 'painel', 'admin.html')))  # conta Leandro, 22/11/2026
 sys.path.insert(0, os.path.join(D, 'painel-vereadores')); from injetar_vereadores import injetar as injetar_vereadores; print('aba Vereadores:', injetar_vereadores(os.path.abspath(os.path.join(OUT))))  # 29/11/2026
+sys.path.insert(0, os.path.join(D, 'painel-pedidos')); from injetar_pedidos import injetar as injetar_pedidos; print('aba Pedidos:', injetar_pedidos(os.path.abspath(os.path.join(OUT))))  # 07/12/2026 conta Zuleide
 sys.path.insert(0, os.path.join(SC, 'oregano-turbo')); from injetar_metricas import injetar_metricas; print('aba Métricas por Reel (Orégano):', injetar_metricas(os.path.join(OUT, 'painel')))  # conta Leandro, 23/11/2026
 open(os.path.join(OUT, '_headers'), 'w').write("/*\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: same-origin\n  X-Content-Type-Options: nosniff\n/painel/*\n  Cache-Control: private, no-store\n  X-Robots-Tag: noindex\n")
 open(os.path.join(OUT, 'robots.txt'), 'w').write("User-agent: *\nAllow: /site/\nAllow: /bio/\nAllow: /sitemap.xml\nDisallow: /\n\nSitemap: https://lindsonalmeida.pages.dev/sitemap.xml\n")
