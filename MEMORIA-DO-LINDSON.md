@@ -245,6 +245,7 @@ Compilado em 03/11/2026 pela conta Lindson, a partir da conversa completa (22/10
 - **25/11 (conta Zuleide) · Dossiê sem foto na capa REPROVADO:** "todos precisam vir com a foto na capa". Capa só com números não vale; foto em alta (≥1000 px) é obrigatória antes do PDF.
 
 ## 4. REPROVADO: nunca repetir
+- **07/12/2026 (conta Zuleide) · REPROVADO:** produtos de entrada genéricos (consultoria, plano, kit, calendário) = supérfluo; só produtos que dependam de ativos exclusivos (v1 em `agencia/prospeccao/vereadores/PRODUTOS-DOWNSELL.md`; vale a v2).
 - **SF vídeos v1 (25/11, conta Zuleide) REPROVADOS:** "sem coerência e com os mesmos efeitos, não dá pra entender nada; tem horas que a voz de quem tá gravando sai". Regra: vídeo de serviço conta a história NA ORDEM em que aconteceu (começo, meio, fim), cada vídeo com edição própria, e só a voz de quem faz o trabalho (cortar/mutar a voz de quem filma).
 
 - **24/11/2026 (conta Leandro) · REPROVADO, mensagens do SDR para vereador (v3):** "ficaram muito supérfluas, fico parecendo um simples social media; quero vender comunicação e estratégia; eles precisam entender que precisam de mim". Nunca oferecer posts/stories/Instagram como oferta principal a político. Vale a v4 "estrategista" (diagnóstico, posicionamento, narrativa, plano até 2028) em `agencia/prospeccao/vereadores/MENSAGENS.md`.

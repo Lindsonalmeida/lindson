@@ -1,0 +1,95 @@
+# Produtos de entrada para vereador · v2 (só o que só o Lindson tem)
+
+Conta Zuleide, 07/12/2026. **Rascunho para o Lindson aprovar.** Preços são sugestão.
+v1 reprovada em 07/12 ("não quero nada superfluxo, quero coisas que só eu tenha").
+- **Causa raiz:** a v1 vendia serviço de agência que qualquer social media copia (raio-x, plano, kit, conselho, calendário).
+- **Regra da v2:** cada produto só existe porque roda numa máquina ou base que é nossa.
+
+## 0. Inventário dos ativos exclusivos (conferido no repositório em 07/12)
+
+| Ativo | O que existe e funciona hoje | Onde | Prova |
+|---|---|---|---|
+| **A. Motor do dossiê político (26 p.)** | Padrão Messias, cor do partido, foto na capa, prompt oficial, regras e auditoria de qualidade. Cerca de 124 pastas de cliente/lead; **37 já têm o resultado oficial do TSE baixado** (74 arquivos `r_<uf>_0011/0013.json`) | `agencia/processos/dossie-politico/` (REGRAS, PROMPT-ESTRUTURA-COMPLETA, QUALIDADE); privado `dados/clientes-arquivos/<vereador>/` (`gerar.py`, `builder.py`, `dossie.html`, PDF) | forte |
+| **B. Base do TSE já processada** | JSON oficial de resultado por município: cada candidato com votos, % e situação (Eleito / Suplente / Não eleito), coligação/federação e quociente | privado `dados/clientes-arquivos/*/material/tse/` | forte **no nível do município**. **Não há** votação por zona nem por seção no repositório (busca feita) |
+| **C. Robô SDR de WhatsApp (time de chips)** | Fluxo de vereador com mensagens aprovadas, trata suplente sem chamar de "Vereador", cadência e pausa | privado `functions/_sdr.js`, `_sdr_fluxo.js`, `_sdr_ia_pol.js`; `robos-alkantara/robo-sdr-fonte/`, `almeida-sdr4/`, `painel-robos/`; processo `agencia/processos/time-sdr-whatsapp.md` | forte (já roda na prospecção do Lindson) |
+| **D. Índice de vereadores da Central** | Lista de vereadores contatados e casados com o dossiê | privado `functions/_vereadores_idx.js`, painel `admin-vereadores.js`, `site/painel-vereadores/` | forte |
+| **E. Monitor de notícias** | `/api/noticias?q=`: Google Notícias + Bing, últimos 30 dias, cache 3 h no KV, só para quem está logado | privado `functions/api/noticias.js` | forte (técnico); ainda não gera alerta automático por cidade |
+| **F. Painel/CRM da Central** | Painéis por cliente com CRM, Aprovações, Biblioteca | privado `painel/`, `functions/` | forte |
+| **G. Pipeline de voz e Reels** | Voz clonada (Dublê), `short2.py` | repo lindson | existe, mas **vídeo para político puxa para "social media" (reprovado 24/11)**: fora desta escada |
+
+**Não provado (não vender antes de conferir):** mapa por zona/seção eleitoral; benchmark automático de todos os vereadores de uma Câmara (o dossiê compara alguns, não há ranking pronto); contatos de eleitor (não temos e não devemos ter).
+
+## 1. A escada v2 (3 produtos + 1 recorrente)
+Vendidos como **inteligência política e estratégia**, nunca como postagem.
+
+### P1 · Radar da Cadeira (vender primeiro)
+- **Ativo exclusivo:** B + A. O resultado oficial do TSE já baixado e o motor do dossiê, que hoje fazemos só sobre ele, apontados para **os suplentes da mesma chapa e os primeiros não eleitos** que disputam a vaga dele em 2028.
+- **O que entrega:** PDF de 8 a 10 p. na cor do partido: a conta do quociente da chapa dele em 2024, distância em votos para cada suplente, quem são os 3 mais próximos (o que é público: votos, partido, cargos, presença pública e notícias dos últimos 30 dias), e 3 leituras estratégicas para o mandato.
+- **Prazo:** 72 h.
+- **Como a máquina produz:** lê `r_<uf>_0013.json` da cidade, ordena a chapa, roda o gerador do dossiê em modo curto para cada rival, puxa `/api/noticias`. Revisão humana com as REGRAS-DO-DOSSIE (homônimo não confirmado nunca atribuído; nenhum número inventado).
+- **Preço sugerido:** a partir de R$ 147 (SUGESTÃO; nenhum número de mercado usado).
+- **Por que só ele tem:** o dado é público, mas a base já processada, o motor de 26 p. e a régua de qualidade são nossos. Ninguém em São Luís vende isso pronto em 72 h [Interpretação nossa, não pesquisado].
+
+### P2 · Mapa da Câmara
+- **Ativo exclusivo:** B + D + A.
+- **O que entrega:** quadro de todos os eleitos da Câmara dele (votos 2024, partido, % da chapa, suplência de cada partido), quem tem a cadeira mais frágil e onde ele está nessa fila. PDF 4 a 6 p.
+- **Prazo:** 48 h.
+- **Como a máquina produz:** o mesmo JSON do TSE já traz todos os candidatos do município; só falta o script de tabela.
+- **Preço sugerido:** a partir de R$ 97. Funciona como bump do P1.
+- **Lacuna:** o ranking de **comunicação** (redes de cada vereador) não está automatizado; não vender essa parte até existir.
+
+### P3 · Alerta da Cidade (recorrente)
+- **Ativo exclusivo:** E + F.
+- **O que entrega:** toda segunda-feira, no WhatsApp do vereador, as notícias da semana sobre a cidade, a Câmara, ele e os rivais do P1, com 1 linha de leitura estratégica. Acesso a um painel simples na Central.
+- **Prazo:** 1ª edição em 7 dias; depois semanal.
+- **Como a máquina produz:** `/api/noticias` com as buscas salvas por cliente → triagem → envio. **Falta:** agendador e modelo de envio (trabalho de Builder).
+- **Preço sugerido:** a partir de R$ 97/mês, sem fidelidade.
+
+### P4 · Canal de Prestação de Contas no WhatsApp (só depois de ajuste jurídico)
+- **Ativo exclusivo:** C (robô e chips).
+- **O que entrega:** o robô operando a lista de contatos **que o próprio gabinete já tem, com consentimento**, para enviar a prestação de contas do mandato e registrar respostas no CRM.
+- **Preço sugerido:** a partir de R$ 197/mês.
+- **[Conferir] com advogado eleitoral antes de vender:**
+  - LGPD: base legal e consentimento da lista é do vereador.
+  - Lei 9.504/97 e resoluções do TSE sobre disparo em massa e propaganda antecipada.
+  - Regras do WhatsApp sobre envio automatizado (risco de banir os chips).
+- **Nunca:** comprar ou montar lista de eleitores; usar dado de eleitor de qualquer base nossa.
+
+## 2. Oferta Hormozi (P1 como porta de entrada)
+- **Sonho:** saber, antes de 2028, quem quer a cadeira dele e quanto falta para cada um.
+- **Probabilidade percebida:** dado oficial do TSE, com a fonte em cada página.
+- **Tempo:** 72 h.
+- **Esforço dele:** zero; só confirma a cidade e o partido.
+- **Pilha:** Radar (P1) + Mapa da Câmara (P2) de bônus no 1º lote + 1º mês do Alerta (P3) de bônus se fechar em 7 dias [SUGESTÃO, decisão do Lindson].
+- **Garantia:** 7 dias do CDC; nada de promessa de voto ou de reeleição.
+- **Escada:** P1 → P3 (recorrente) → gestão estratégica do mandato. O valor do P1 abatendo na gestão só se o Lindson aprovar.
+
+## 3. Copy (PADRAO-COPY: Conexão → Dor → Desejo → Pergunta)
+Para quem disse "não" à gestão:
+> Vereador, tudo bem? Respeito a decisão sobre a gestão.
+> Uma coisa que pouca gente olha: tem suplente da sua própria chapa a poucos votos de você, e ele já está se mexendo para 2028.
+> Montei, com o resultado oficial do TSE, quem são os 3 mais próximos da sua cadeira e quanto falta para cada um.
+> Quer que eu te mande?
+
+Para suplente (nunca chamar de Vereador): "...quem está entre você e a cadeira, e quanto falta para cada um."
+
+## 4. Regras respeitadas
+- Nada de posts/stories/Instagram como oferta (reprovado 24/11).
+- Nenhum item da v1 reaproveitado.
+- Sem promessa de voto ou de resultado.
+- Sem número inventado.
+- Dado de pessoa só público e de agente político.
+- Nada de eleitor.
+- Lei sempre [Conferir].
+
+## 5. Agentes e frameworks usados
+- **Maquiavel:** triagem e revisão, armas próprias (*Príncipe* XII–XIII); "quem fica neutro…" usado como gancho para tirar o vereador da inércia.
+- **Hormozi Offers:** equação de valor, pilha, escada.
+- **Copy squad:** PADRAO-COPY.
+- **Data squad:** métrica = distância em votos para o 1º suplente.
+- **Builder:** lacunas de automação do P2 e do P3.
+
+## 6. O que o Lindson decide
+1. Aprovar P1 como primeiro produto e o preço "a partir de".
+2. Se o P2 vai de bônus ou de bump.
+3. Se o P4 entra (só depois do advogado).

@@ -1,3 +1,5 @@
+> **REPROVADO 07/12: genérico; ver v2** (`PRODUTOS-DOWNSELL-v2.md`). Lindson: "não quero nada superfluxo, quero coisas que só eu tenha".
+
 # Produtos de entrada para o vereador que disse "não" à gestão
 
 Conta Zuleide, 07/12/2026. Pedido do Lindson: "eu preciso criar produtos baratos, para vender pros vereadores que não contratarem a nossa gestão." **Rascunho para o Lindson aprovar** (preços são sugestão).
