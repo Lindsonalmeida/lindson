@@ -46,6 +46,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0A
  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
 .vig{position:absolute;inset:0;z-index:19;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(0,0,0,.55) 100%)}
 .lbl{position:absolute;top:262px;left:72px;right:72px;z-index:12;display:flex;justify-content:space-between}
+.lbl.k{color:#0A0A0A;font-weight:700;opacity:1}
 .stk{position:absolute;z-index:14;border:2px dashed rgba(255,255,255,.55);border-radius:34px;padding:30px 34px}
 .stk.dk{border-color:rgba(10,10,10,.5)}
 .opt{margin-top:18px;border-radius:18px;padding:18px 24px;font-weight:700;font-size:34px}
@@ -59,13 +60,14 @@ def page(nome, corpo, lbl, dia, bg=''):
 
 AMB = 'background:radial-gradient(circle at 78% 30%,rgba(245,170,40,.38),transparent 42%),radial-gradient(circle at 20% 80%,rgba(120,80,10,.25),transparent 50%),linear-gradient(180deg,#141210,#070707);'
 YEL = 'yellowbg;background:radial-gradient(circle at 50% 22%,#FFE680 0%,#F5C518 45%,#D9A40A 100%);'
+SCR = '<div class="a" style="left:0;right:0;top:1120px;bottom:0;z-index:8;background:linear-gradient(180deg,transparent,rgba(7,7,7,.93) 150px,#070707 260px)"></div>'
 BASE = '<div class="a" style="left:0;right:0;bottom:0;height:520px;z-index:8;background:linear-gradient(180deg,transparent,rgba(7,7,7,.92) 55%,#070707)"></div>'
 
 # ---------------- DIA 1 · A ESTRUTURA (terno) ----------------
 page('d1-01', f'''
 <div class="a big gold" style="font-size:760px;left:-30px;top:250px;z-index:2">22H</div>
 {person('c08', 1460, left=230, top=470)}
-{BASE}
+{SCR}
 <div class="a h" style="left:72px;right:72px;top:1300px;z-index:10;font-size:84px">Você ainda tá<br>respondendo cliente.<br><span class="y">Sozinho.</span></div>
 ''', 'Al Kántara · a estrutura', '01/05', AMB)
 
@@ -113,19 +115,19 @@ page('d1-04', f'''
 ''', 'Me responde', '04/05', 'yellowbg;background:#0A0A0A;')
 
 page('d1-05', f'''
-<div class="a big gold" style="font-size:330px;left:40px;top:330px;z-index:2">AMANHÃ</div>
+<div class="a big gold" style="font-size:290px;left:50px;top:330px;z-index:2">AMANHÃ</div>
 {person('c11', 1500, right=-120, top=420, flip=True, rim='r')}
-{BASE}
+{SCR}
 <div class="a h" style="left:72px;top:1280px;z-index:10;font-size:78px;width:900px">Amanhã eu te mostro<br>por onde o <span class="y">cliente chega.</span></div>
 <div class="a mono y" style="left:72px;top:1575px;z-index:10">→ dia 2 · atração</div>
 ''', 'Fica por aqui', '05/05', 'background:radial-gradient(circle at 70% 35%,rgba(245,170,40,.32),transparent 45%),linear-gradient(160deg,#18140c,#060606);')
 
 # ---------------- DIA 2 · ATRAÇÃO (camisa preta) ----------------
 page('d2-01', f'''
-<div class="a big gold" style="font-size:340px;left:50px;top:300px;z-index:2">ACHOU?</div>
-{person('mwxplqpjo1mmex', 1500, left=-20, top=470)}
-{BASE}
-<div class="a h" style="left:72px;right:72px;top:1310px;z-index:10;font-size:84px">Ele procurou no Google.<br><span class="y">Achou seu concorrente.</span></div>
+<div class="a big gold" style="font-size:330px;left:40px;top:300px;z-index:2">PERDEU</div>
+{person('mwxplqpjo1mmex', 1000, left=100, top=420)}
+{SCR}
+<div class="a h" style="left:72px;right:72px;top:1310px;z-index:10;font-size:86px">Você perdeu um cliente hoje.<br><span class="y">E nem ficou sabendo.</span></div>
 ''', 'Atração', '01/05', 'background:radial-gradient(circle at 50% 35%,#3a3322,#0A0A0A 65%);')
 
 linhas = [('Instagram','01'),('TikTok','02'),('YouTube','03'),('Live','04')]
@@ -133,7 +135,7 @@ blocos = ''.join(f'<div style="display:flex;align-items:baseline;gap:22px;margin
 page('d2-02', f'''
 <div class="a" style="left:0;top:0;bottom:0;width:430px;{YEL.replace('yellowbg;','')}z-index:1"></div>
 {person('mwxplrm8r6usxl', 1640, left=-230, top=280, rim='r')}
-<div class="a" style="left:470px;top:360px;z-index:10">{blocos}</div>
+<div class="a" style="left:470px;top:360px;z-index:10">{blocos}</div><style>.lbl span:last-child{{color:#F5C518}}</style>
 <div class="a" style="left:470px;top:1240px;width:90px;height:4px;background:#F5C518;z-index:10"></div>
 <div class="a t" style="left:470px;top:1270px;width:540px;z-index:10;font-size:40px">Live todo dia. É assim que gente nova te conhece <b class="y">antes</b> de precisar de você.</div>
 ''', 'Ser visto', '02/05', 'yellowbg;background:linear-gradient(90deg,#0A0A0A,#151310);')
@@ -147,7 +149,7 @@ page('d2-03', f'''
 ''', 'Ser achado', '03/05', 'background:radial-gradient(circle at 15% 25%,rgba(245,197,24,.18),transparent 45%),#0A0A0A;')
 
 page('d2-04', f'''
-<div class="a big ink" style="font-size:1400px;right:-40px;top:160px;z-index:2">?</div>
+<div class="a big ink" style="font-size:1250px;right:-40px;top:330px;z-index:2">?</div>
 {person('mwxpltya8vh7g2', 1180, right=-260, top=740, rim='r', flip=True)}
 <div class="stk dk" style="left:72px;width:640px;top:420px;background:rgba(255,255,255,.16)">
  <div class="mono k" style="font-size:22px">Figurinha · quiz</div>
@@ -170,7 +172,7 @@ page('d2-05', f'''
 page('d3-01', f'''
 <div class="a big gold" style="font-size:760px;right:-40px;top:250px;z-index:2">23H</div>
 {person('c12', 1520, left=20, top=420, rim='r')}
-{BASE}
+{SCR}
 <div class="a h" style="left:72px;right:72px;top:1300px;z-index:10;font-size:80px">Ele chamou às 23h.<br>Ninguém respondeu.<br><span class="y">Fechou com outro.</span></div>
 ''', 'Conversão', '01/06', 'background:radial-gradient(circle at 25% 30%,rgba(245,170,40,.34),transparent 45%),linear-gradient(180deg,#121110,#060606);')
 
@@ -214,7 +216,7 @@ page('d3-06', f'''
 <div class="a big ink" style="font-size:330px;left:40px;top:280px;z-index:2">ESTRU</div>
 <div class="a big ink" style="font-size:330px;left:40px;top:580px;z-index:2">TURA</div>
 {person('c15', 1440, right=-80, top=480, flip=True, rim='r')}
-<div class="a" style="left:0;right:0;bottom:0;height:560px;z-index:8;background:linear-gradient(180deg,transparent,rgba(10,10,10,.92) 55%,#0A0A0A)"></div>
+{SCR}
 <div class="a h" style="left:72px;top:1330px;z-index:10;font-size:76px;width:900px">Quer isso no seu negócio?<br>Me manda <span class="y">ESTRUTURA</span><br>no direct.</div>
 ''', 'Me chama', '06/06', YEL)
 print('ok')
