@@ -101,3 +101,31 @@ Para suplente (nunca chamar de Vereador): "...com o resultado oficial do TSE, eu
 
 ## Decisão do Lindson (07/12/2026, conta Zuleide)
 O dossiê de 26 p. **não é vendido** para vereador/lead: continua grátis como gancho da gestão. Só pode ser cobrado de quem não é lead de vereador (ex.: prefeito, deputado que pede só o documento). Os pagos são a continuação (Radar da Cadeira, Mapa da Câmara).
+
+## Implementado (07/12/2026, conta Zuleide) · "implemente tudo que você trouxe na pesquisa"
+**Landings no ar** (fonte: `produtos/landing/gerar_landing.py`; saída na Central em `produtos/landing/vereador/`):
+- Linha: https://lindsonalmeida.pages.dev/produtos/landing/vereador/
+- Radar da Cadeira: https://lindsonalmeida.pages.dev/produtos/landing/vereador/radar-da-cadeira/
+- Mapa da Câmara: https://lindsonalmeida.pages.dev/produtos/landing/vereador/mapa-da-camara/
+- Alerta da Cidade: https://lindsonalmeida.pages.dev/produtos/landing/vereador/alerta-da-cidade/
+- Prestação do Mandato (lista de espera): https://lindsonalmeida.pages.dev/produtos/landing/vereador/prestacao-do-mandato/
+Botão = WhatsApp 5598985621808 com mensagem pronta por produto e prazo ("Oi, Lindson! Quero o Radar da Cadeira (72 h)."). Sem checkout: nenhum link de pagamento inventado.
+
+**1. Preço por prazo (prioridade)**
+| Produto | Normal | Prioridade | Urgente |
+|---|---|---|---|
+| Radar da Cadeira | 72 h a partir de R$ 147 | 48 h R$ 197 | 24 h R$ 247 |
+| Mapa da Câmara | 48 h a partir de R$ 97 | — | 24 h R$ 147 |
+**Regra interna (não mostrar como escassez):** no máximo 2 pedidos urgentes (24 h) por dia. O 3º pedido urgente do dia recebe a opção de 48 h.
+
+**2. Escada do Alerta da Cidade:** Mensal a partir de R$ 97/mês (sem fidelidade) → Anual R$ 970 (10 mensalidades) → Alerta + Conversa (30 min/mês com o Lindson) **sob consulta**. **[PENDENTE: preço do Alerta + Conversa, decisão do Lindson.]**
+
+**3. Crédito de upgrade:** o valor pago no Radar ou no Mapa vira crédito na gestão completa se fechar em até 30 dias. O dossiê de 26 p. continua grátis para vereador e não é vendido. **[PENDENTE: preço da gestão.]**
+
+**4. Prestação do Mandato:** só lista de espera, "em validação jurídica"; nenhum preço comprável na página nem no card. **[PENDENTE: parecer do advogado eleitoral.]**
+
+**5. Cards de oferta** (`produtos/identidade/card-*.png`) regenerados com as faixas de prazo e a escada do Alerta; Prestação sem preço ("Sem venda por enquanto").
+
+**6. Downsell no robô:** mensagens prontas em `DOWNSELL-SDR.md`, com o passo a passo para plugar em `functions/_sdr_fluxo.js`. **Não ativado** (espera o Lindson).
+
+**Pendentes do Lindson:** preço do Alerta + Conversa; preço da gestão; advogado eleitoral (Prestação e repasse do Alerta); links de pagamento (checkout); ativar o downsell no robô; aprovar os preços sugeridos.

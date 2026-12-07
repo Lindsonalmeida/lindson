@@ -20,3 +20,7 @@ Descartadas: Koto MassiveMusic e Freetrade (gradiente/cara de app), GobernArte (
 - Revisões feitas em 07/12/2026 (Copy, Brand, StoryBrand, Hormozi, jurídico, Maquiavel, QA de design): ver [REVISOES-2026-12-07.md](REVISOES-2026-12-07.md). "Prestação Direta" virou "Prestação do Mandato".
 - Botão = bloco reto creme, sem pílula; sem glow nem colagem.
 - Pendente: foto real do vereador (P&B) no lugar da silhueta; Prestação depende do parecer jurídico.
+
+## Landings (07/12/2026, conta Zuleide)
+Linha: https://lindsonalmeida.pages.dev/produtos/landing/vereador/ · Radar: https://lindsonalmeida.pages.dev/produtos/landing/vereador/radar-da-cadeira/ · Mapa: https://lindsonalmeida.pages.dev/produtos/landing/vereador/mapa-da-camara/ · Alerta: https://lindsonalmeida.pages.dev/produtos/landing/vereador/alerta-da-cidade/ · Prestação (lista de espera): https://lindsonalmeida.pages.dev/produtos/landing/vereador/prestacao-do-mandato/
+Fonte: `../landing/gerar_landing.py` (gera direto em CentralLindsonALmeida/produtos/landing/vereador/). Cards agora com faixas de prazo (Radar 72/48/24 h; Mapa 48/24 h) e escada do Alerta (mensal, anual, + conversa sob consulta).

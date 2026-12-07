@@ -239,21 +239,25 @@ CARDS = {
     'radar': dict(t='Quantos votos separam você do suplente?',
                   i=['A conta da sua chapa em 2024, com dado oficial do TSE', 'Quantos votos faltam para cada suplente',
                      'Os 3 nomes mais perto da sua vaga, só com informação pública'],
-                  prazo='72 h (24 h com acréscimo)', preco='R$ 147', per='', btn='Quero meu Radar',
+                  prazo='72 h', preco='R$ 147', per='', btn='Quero meu Radar',
+                  tiers=[('Normal · 72 h', 'a partir de', 'R$ 147', ''), ('Prioridade · 48 h', '', 'R$ 197', ''), ('Urgente · 24 h', '', 'R$ 247', '')],
                   nota='VALOR VIRA CRÉDITO NA GESTÃO EM 30 DIAS'),
     'mapa': dict(t='Onde você está na fila da Câmara?',
                  i=['Todos os eleitos e suplentes da sua Câmara', 'Quem tem a cadeira mais frágil',
                     'Em que lugar você está nessa fila'],
                  prazo='48 h', preco='R$ 97', per='', btn='Quero o Mapa',
+                 tiers=[('Normal · 48 h', 'a partir de', 'R$ 97', ''), ('Urgente · 24 h', '', 'R$ 147', '')],
                  nota='VALOR VIRA CRÉDITO NA GESTÃO EM 30 DIAS'),
     'alerta': dict(t='O que falaram de você esta semana?',
                    i=['Toda segunda, o que saiu sobre você, os rivais e a Câmara',
                       'Uma linha dizendo o que fazer com isso', 'Tudo guardado num painel só seu'],
-                   prazo='1ª edição na próxima segunda', preco='R$ 97', per='/mês', btn='Receber às segundas'),
+                   prazo='1ª edição na próxima segunda', preco='R$ 97', per='/mês', btn='Receber às segundas',
+                   tiers=[('Mensal', 'a partir de', 'R$ 97', '/mês'), ('Anual · 10 mensalidades', '', 'R$ 970', '/ano'), ('Alerta + Conversa · 30 min/mês', '', 'sob consulta', '')],
+                   nota='1ª EDIÇÃO NA PRÓXIMA SEGUNDA'),
     'prestacao': dict(t='Seu mandato chegando a quem pediu para receber',
                       i=['Envio mensal só para quem autorizou o gabinete',
                          'Cada resposta registrada', 'Relatório do mês: quem respondeu e o quê'],
-                      prazo='Depois do parecer jurídico', preco='R$ 197', per='/mês', btn='Entrar na lista de espera',
+                      prazo='Depois do parecer jurídico', preco='', per='/mês', btn='Entrar na lista de espera',
                       nota='EM VALIDAÇÃO JURÍDICA'),
 }
 
@@ -276,17 +280,40 @@ def card(k):
     b += f'<rect x="{X}" y="{y}" width="{W}" height="1" fill="#3A3E45"/>'
     y += 60
     half = X + W / 2 + 16
-    b += T(X, y, 'PRAZO', 'Plex', 16, GREY, ls=3)
-    b += T(half, y, 'VALOR', 'Plex', 16, GREY, ls=3)
-    pz = wrap(c['prazo'], 'Archivo', 34, W / 2 - 40)
-    for j, ln in enumerate(pz):
-        b += T(X, y + 52 + j * 42, ln, 'Archivo', 34, CREAM, weight=600)
-    b += T(half, y + 56, 'a partir de', 'Archivo', 24, GREY)
-    pw = width('a partir de ', 'Archivo', 24)
-    b += T(half + pw, y + 56, c['preco'], 'Anton', 56, CREAM, ls=1)
-    if c['per']:
-        b += T(half + pw + width(c['preco'], 'Anton', 56, 1) + 6, y + 56, c['per'], 'Archivo', 26, CREAM)
-    assert y + 56 + 40 < 1350 - 232, (k, y)
+    if c.get('tiers'):
+        y -= 12
+        b += T(X, y, 'PRAZO E VALOR', 'Plex', 16, GREY, ls=3)
+        y += 4
+        for n, (lab, pre, val, per) in enumerate(c['tiers']):
+            y += 84
+            b += T(X, y, lab, 'Archivo', 32, CREAM, weight=600)
+            if n == 0:
+                b += f'<circle cx="{X-30}" cy="{y-11}" r="6" fill="{PARTY}"/>'
+            big = val.startswith('R$')
+            vw = width(val, 'Anton', 42, 1) if big else width(val, 'Archivo', 30)
+            pw2 = width(per, 'Archivo', 24) + 4 if per else 0
+            xr = X + W - pw2 - vw
+            if big: b += T(xr, y, val, 'Anton', 42, CREAM, ls=1)
+            else: b += T(xr, y, val, 'Archivo', 30, GREY)
+            if per: b += T(X + W - pw2 + 4, y, per, 'Archivo', 24, CREAM)
+            if pre: b += T(xr - 12, y, pre, 'Archivo', 22, GREY, anchor='end')
+            b += f'<rect x="{X}" y="{y+28}" width="{W}" height="1" fill="#3A3E45"/>'
+        assert y + 40 < 1350 - 232, (k, y)
+    else:
+        b += T(X, y, 'PRAZO', 'Plex', 16, GREY, ls=3)
+        b += T(half, y, 'VALOR', 'Plex', 16, GREY, ls=3)
+        pz = wrap(c['prazo'], 'Archivo', 34, W / 2 - 40)
+        for jj, ln in enumerate(pz):
+            b += T(X, y + 52 + jj * 42, ln, 'Archivo', 34, CREAM, weight=600)
+        if c['preco']:
+            b += T(half, y + 56, 'a partir de', 'Archivo', 24, GREY)
+            pw = width('a partir de ', 'Archivo', 24)
+            b += T(half + pw, y + 56, c['preco'], 'Anton', 56, CREAM, ls=1)
+            if c['per']:
+                b += T(half + pw + width(c['preco'], 'Anton', 56, 1) + 6, y + 56, c['per'], 'Archivo', 26, CREAM)
+        else:
+            b += T(half, y + 52, 'Sem venda por enquanto', 'Archivo', 30, CREAM)
+        assert y + 56 + 40 < 1350 - 232, (k, y)
     # botao (bloco reto, sem pilula)
     by = 1350 - 96 - 96 - 40
     b += f'<rect x="{X}" y="{by}" width="{W}" height="96" fill="{CREAM}"/>'
