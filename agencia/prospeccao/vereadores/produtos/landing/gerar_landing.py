@@ -2,6 +2,8 @@
 # Fonte aqui (repo lindson); saida em CentralLindsonALmeida/produtos/landing/vereador/ (rota publica /produtos/landing/*).
 # Identidade: ../identidade (grafite/creme, Anton/Archivo/Plex Mono, cor do partido como 1 detalhe, "por Lindson Almeida").
 # Referencias: Eurasia Group Top Risks (lista numerada), Pentagram Coqual (numero heroi), The Economist 2018 (1 cor so).
+# v2 (07/12/2026, conta Zuleide): camadas (forma viva + palavra Anton gigante atras + recorte do Lindson na frente + degrade + grao),
+# cor viva por produto, fotos de estudio do lote 26/11. v1 salva em .../vereador/v1/. Ver TEMPLATE.md.
 # Uso: python3 gerar_landing.py [pasta_saida]
 import html, os, sys, urllib.parse
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'identidade'))
@@ -11,6 +13,10 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else '/home/user/centrallindsonalmeida/pr
 WA = '5598985621808'
 BASE = '/produtos/landing/vereador/'
 ACC = ID.PARTY
+COR = {'hub': '#F5C518', 'radar': '#FF5A1F', 'mapa': '#4D82FF', 'alerta': '#FFC21A', 'prestacao': '#22D47E'}
+FOTO = {'hub': 'hub', 'radar': 'radar', 'mapa': 'mapa', 'alerta': 'alerta', 'prestacao': 'prestacao'}
+WORD = {'hub': 'CADEIRA', 'radar': 'RADAR', 'mapa': 'MAPA', 'alerta': 'ALERTA', 'prestacao': 'MANDATO'}
+IMG = BASE + 'img/'
 
 
 def e(s):
@@ -157,18 +163,55 @@ footer p{font-family:var(--mo);font-size:12px;letter-spacing:.06em;color:var(--g
 .list a:hover .t{color:#fff}.list a:hover .n{color:var(--acc)}
 @media(min-width:960px){.list a{grid-template-columns:80px 7fr 4fr 3fr}.list .d,.list .p{grid-column:auto}.list .p{text-align:right}}
 @media(prefers-reduced-motion:no-preference){.hero>*{animation:up .8s cubic-bezier(.2,.8,.2,1) both}.hero>*:nth-child(2){animation-delay:.12s}@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}}
+
+.hero h1 b{color:var(--ink);background:var(--acc);box-shadow:none;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.btn{background:var(--acc);color:var(--ink)}.btn:hover{background:#fff}
+.steps li b,.tiers .pr strong,.rows li span{color:var(--acc)}
+.tiers li.first::before{background:var(--acc)}
+.stage{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(120%% 80%% at 78%% 30%%,color-mix(in srgb,var(--acc) 26%%,transparent),transparent 60%%),linear-gradient(180deg,#16171A 0%%,#111214 100%%)}
+.stage::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%%3E%%3Cfilter id='n'%%3E%%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%%3E%%3C/filter%%3E%%3Crect width='100%%25' height='100%%25' filter='url(%%23n)'/%%3E%%3C/svg%%3E")}
+.stage .hero{position:relative;z-index:4;background:none}
+.fig{position:relative;height:min(118vw,560px);margin:0 calc(-1*var(--gut));overflow:hidden}
+.fig .wd{position:absolute;left:50%%;top:6%%;transform:translateX(-50%%);font-family:var(--an);font-size:clamp(120px,34vw,360px);line-height:.85;color:transparent;-webkit-text-stroke:0;color:color-mix(in srgb,var(--acc) 88%%,#000);white-space:nowrap;letter-spacing:-.01em;z-index:1;will-change:transform}
+.fig .sh2{position:absolute;z-index:2;right:-12%%;bottom:-18%%;width:92%%;aspect-ratio:1;border-radius:50%%;background:var(--acc);opacity:.95;will-change:transform}
+.fig .sh3{position:absolute;z-index:2;left:6%%;top:30%%;width:38%%;aspect-ratio:1;border-radius:50%%;border:2px solid var(--acc);opacity:.7}
+.fig img{position:absolute;z-index:3;bottom:0;left:50%%;transform:translateX(-50%%);height:96%%;width:auto;max-width:none;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45));will-change:transform}
+.fig::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%%;z-index:4;background:linear-gradient(180deg,transparent,#111214 92%%)}
+.fig .tag{position:absolute;z-index:5;left:var(--gut);bottom:22px;font-family:var(--mo);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cr)}
+.fig .tag i{display:inline-block;width:8px;height:8px;border-radius:50%%;background:var(--acc);margin-right:10px;font-style:normal}
+@media(min-width:960px){.stage .hero{position:static}.stage{min-height:min(860px,100vh)}.stage .hero{grid-template-columns:6fr 6fr;align-items:center;min-height:min(780px,92vh);padding-top:40px;padding-bottom:40px}
+.fig{position:absolute;right:0;top:0;bottom:0;width:56%%;height:auto;margin:0}.fig img{height:94%%;left:56%%}.fig .wd{top:8%%;left:52%%;font-size:clamp(200px,22vw,380px)}.fig .sh2{width:78%%;right:-14%%;bottom:-24%%}
+.stage .hero>div:first-child{position:relative;z-index:6}.fig .wd.lg{font-size:clamp(150px,14.5vw,250px)}}
+.fig .wd.lg{font-size:clamp(96px,24vw,250px)}
+.list a:hover .t{color:var(--c)}.list .n{color:var(--c)}.list .t{color:var(--cr)}
+.list .sw{display:inline-block;width:10px;height:10px;border-radius:50%%;background:var(--c);margin-right:12px;vertical-align:middle}
+.fin h2 span{color:var(--acc)}
+.list .ph{display:none}
+@media(min-width:960px){.list a{grid-template-columns:80px 7fr 4fr 3fr}}
 """ % ACC
+
+JS = ('<script>(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var f=document.querySelector(".fig");if(!f)return;'
+      'var w=f.querySelector(".wd"),s=f.querySelector(".sh2"),i=f.querySelector("img"),t=0;function u(){t=0;var y=Math.min(scrollY,900);'
+      'if(w)w.style.transform="translate(-50%,"+(y*.35)+"px)";if(s)s.style.transform="translateY("+(y*.18)+"px)";if(i)i.style.transform="translate(-50%,"+(y*-.06)+"px)"}'
+      'addEventListener("scroll",function(){if(!t){t=1;requestAnimationFrame(u)}},{passive:true})})();</script>')
+
+
+def fig(k, alt):
+    return (f'<div class="fig" aria-hidden="false"><span class="wd{" lg" if len(WORD[k]) > 6 else ""}" aria-hidden="true">{WORD[k]}</span><span class="sh2" aria-hidden="true"></span>'
+            f'<span class="sh3" aria-hidden="true"></span><img src="{IMG}{FOTO[k]}.webp" alt="{e(alt)}" width="1000" height="1300" fetchpriority="high">'
+            f'<p class="tag"><i></i>por Lindson Almeida</p></div>')
+
 
 FOOT = ('<footer class="w"><p>Dados eleitorais: resultado oficial público do TSE (eleições municipais 2024). Notícias: só o que foi publicado. '
         'Nenhum dado de eleitor. Nenhum produto promete voto, eleição ou reeleição. Garantia de 7 dias (Código de Defesa do Consumidor).</p>'
         '<p>por Lindson Almeida · São Luís - MA</p></footer>')
 
 
-def page(title, desc, body, path):
+def page(title, desc, body, path, acc='#F5C518'):
     return (f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta property="og:title" content="{e(title)}">'
             f'<meta property="og:description" content="{e(desc)}"><meta name="theme-color" content="#111214">{FONTS}<style>{CSS}</style></head>'
-            f'<body>{body}{FOOT}</body></html>')
+            f'<body style="--acc:{acc}">{body}{FOOT}{JS}</body></html>')
 
 
 def header(k=None):
@@ -185,10 +228,10 @@ def prod_page(k):
     first = d['tiers'][0][1] if d['tiers'] else ''
     cta_msg = d['msg'].format(p=first)
     cta_txt = 'Entrar na lista de espera' if not d['tiers'] else {'radar': 'Quero meu Radar', 'mapa': 'Quero o Mapa', 'alerta': 'Receber às segundas'}[k]
-    big = f'<div class="big">{symsvg(k, 300, "#F1F0ED")}</div>'
-    hero = (f'<div class="hero w"><div><p class="mo">{d["ordem"]} · {e(p["nome"])} · {e(d["etiqueta"])}</p><h1>{d["h1"]}</h1>'
+    big = fig(k, 'Lindson Almeida, estrategista de comunicação de mandato')
+    hero = (f'<div class="stage"><div class="hero w"><div><p class="mo">{d["ordem"]} · {e(p["nome"])} · {e(d["etiqueta"])}</p><h1>{d["h1"]}</h1>'
             f'<p class="sub">{e(d["sub"])}</p><div class="cta"><a class="btn" href="{wa(cta_msg)}">{cta_txt}<i>→</i></a>'
-            f'<a class="ln" href="#valor">{"Ver prazos e valores" if d["tiers"] else "Por que lista de espera"}</a></div></div>{big}</div>')
+            f'<a class="ln" href="#valor">{"Ver prazos e valores" if d["tiers"] else "Por que lista de espera"}</a></div></div>{big}</div></div>')
     dor = (f'<section class="w"><div class="sh"><p class="mo">O problema</p><div class="dor">' + ''.join(f'<p>{e(x)}</p>' for x in d['dor']) + '</div></div></section>')
     rec = (f'<section class="w"><div class="sh"><p class="mo">Você recebe</p><ol class="rows">' +
            ''.join(f'<li><span>{i+1:02d}</span>{e(x)}</li>' for i, x in enumerate(d['rec'])) + '</ol></div></section>')
@@ -215,10 +258,10 @@ def prod_page(k):
                f'<p>Na lista de espera você não paga nada e fica sabendo primeiro.</p></div></section>')
     faq = ('<section class="w faq"><div class="sh"><p class="mo">Perguntas</p><div>' +
            ''.join(f'<details><summary>{e(q)}</summary><div class="a">{e(a)}</div></details>' for q, a in d['faq']) + '</div></div></section>')
-    fin = (f'<section class="w fin"><p class="mo" style="margin-bottom:24px">{e(p["nome"])}</p><h2>{e(p["a"])}<br>{e(p["b"])}</h2>'
+    fin = (f'<section class="w fin"><p class="mo" style="margin-bottom:24px">{e(p["nome"])}</p><h2>{e(p["a"])}<br><span>{e(p["b"])}</span></h2>'
            f'<div class="cta"><a class="btn" href="{wa(cta_msg)}">{cta_txt}<i>→</i></a><a class="ln" href="{BASE}">Ver a linha inteira</a></div></section>')
     body = header(k) + hero + dor + rec + steps + val + faq + fin
-    return page(f'{p["nome"]} · por Lindson Almeida', d['sub'], body, d['slug'])
+    return page(f'{p["nome"]} · por Lindson Almeida', d['sub'], body, d['slug'], COR[k])
 
 
 def hub():
@@ -226,12 +269,12 @@ def hub():
     precos = {'radar': 'a partir de R$ 147 · 72 h', 'mapa': 'a partir de R$ 97 · 48 h', 'alerta': 'a partir de R$ 97/mês', 'prestacao': 'lista de espera'}
     for k, d in PROD.items():
         p = ID.P[k]
-        rows += (f'<li><a href="{d["slug"]}/"><span class="n">{d["ordem"]}</span><span class="t">{e(p["nome"])}</span>'
+        rows += (f'<li style="--c:{COR[k]}"><a href="{d["slug"]}/"><span class="n"><span class="sw"></span>{d["ordem"]}</span><span class="t">{e(p["nome"])}</span>'
                  f'<span class="d">{e(d["sub"].split(". ")[0])}.</span><span class="p">{e(precos[k])} →</span></a></li>')
-    hero = ('<div class="hero w" style="grid-template-columns:1fr"><div><p class="mo">Para vereadores e suplentes · dado oficial do TSE</p>'
+    hero = ('<div class="stage"><div class="hero w"><div><p class="mo">Para vereadores e suplentes · dado oficial do TSE</p>'
             '<h1 style="max-width:15ch">Saiba quem quer a sua <b>cadeira</b> antes de 2028.</h1>'
             '<p class="sub">Quatro produtos de inteligência do mandato, feitos sobre o resultado oficial do TSE e o que sai na imprensa. Sem post, sem promessa de voto.</p>'
-            f'<div class="cta"><a class="btn" href="radar-da-cadeira/">Começar pelo Radar<i>→</i></a><a class="ln" href="{wa("Oi, Lindson! Quero saber qual produto serve para o meu mandato.")}">Perguntar no WhatsApp</a></div></div></div>')
+            f'<div class="cta"><a class="btn" href="radar-da-cadeira/">Começar pelo Radar<i>→</i></a><a class="ln" href="{wa("Oi, Lindson! Quero saber qual produto serve para o meu mandato.")}">Perguntar no WhatsApp</a></div></div>' + fig('hub', 'Lindson Almeida, estrategista de comunicação de mandato') + '</div></div>')
     lst = f'<section class="w"><div class="sh"><p class="mo">A linha</p><h2>Comece pelo Radar. Siga no seu ritmo.</h2></div><ol class="list">{rows}</ol></section>'
     cred = ('<section class="w"><div class="sh"><p class="mo">Crédito</p><div class="dor"><p>O que você pagar no Radar ou no Mapa vira crédito na gestão completa do mandato se você fechar em até 30 dias.</p>'
             '<p>O dossiê completo de 26 páginas continua sendo o nosso primeiro presente para vereador: ele não é vendido.</p></div></div></section>')

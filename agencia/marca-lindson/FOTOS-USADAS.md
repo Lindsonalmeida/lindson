@@ -40,3 +40,4 @@ Variações (05/11, conta Pedro): o Lindson liberou "pode criar variações com 
 | mwxplx55aslk5b (recorte BiRefNet, busto) e mwxpm0m2c0dgkr (recorte, mão no queixo) — lote 26/11 | Carrossel CEO 1.2 "O violinista no metrô": capa e CTA, `autoridade-ceo-v1/carrosseis/c12-violinista/` | 26/11/2026 | Leandro |
 | Lote 26/11 enviado na conversa: em pé (capa) e sentado mãos no joelho (CTA) | Carrossel CEO 1.2 violinista **v4** (A+B), `autoridade-ceo-v1/carrosseis/c12-violinista/v4/` | 26/11/2026 | Pedro |
 | Lote 26/11 (conversa): sentado camisa preta (capa) e sentado mãos juntas (CTA) | Carrossel CEO 1.3 chamariz, `autoridade-ceo-v1/carrosseis/c13-chamariz/` | 26/11/2026 | Pedro |
+| mwxplswbmn63e4, mwxplqpjo1mmex, mwxplrm8r6usxl, mwxplppopl5egt, mwxpltya8vh7g2 (lote 26/11, recorte2.py BiRefNet) | Landings vereador v2: vitrine, Radar, Mapa, Alerta, Prestação (1 foto por página). Lote 26/11 agora todo usado: pedir fotos novas | 07/12/2026 | Zuleide |
