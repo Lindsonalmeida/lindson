@@ -16,6 +16,7 @@ Compilado em 03/11/2026 pela conta Lindson, a partir da conversa completa (22/10
 
 ## RESUMO CONSOLIDADO (leia primeiro) — atualizado 15/11/2026, conta Zuleide
 
+- **07/12/2026 (Leandro) · APROVADO/REGRA:** "essas 10 áreas devem nortear tudo… essa é a estrutura de uma empresa forte". As 10 áreas (Estratégia, Marketing, Vendas, Operações, Sucesso do cliente, Financeiro, Pessoas, Tecnologia e dados, Jurídico, Administrativo) estruturam todos os negócios dele e dos clientes: agencia/processos/10-areas-da-empresa.md.
 > **26/11/2026 (conta Leandro) · REPROVADO:** carrossel 1.2 v3 (preto e amarelo, Instrument Serif, limpo): "não gostei". 3ª reprovação seguida da mesma peça → regra das 2 reprovações: parar e pedir ao Lindson que escolha a referência (artes v2, carrossel da bio ou capas Economist) antes da v4.
 
 > **26/11/2026 (conta Leandro) · REPROVADO + DECISÃO DE IDENTIDADE:** carrossel 1.2 v1 no estilo Provedor (faixas, Anton pesado, recorte com rim light): "péssimo essa composição. não é essa identidade". v2 na paleta Al Kántara (creme/latão) também não: "identidade premium, marca de luxo, limpa e bonita… mas use a minha identidade… preto e amarelo". **Decidido: conteúdo de CEO = identidade dele PRETO E AMARELO (#0A0A0A + #F5C518, assinatura "lindson almeida•" em Manrope 800) com composição de marca de luxo limpa: Instrument Serif grande, JetBrains Mono nos rótulos, foto cinematográfica inteira sem recorte, xadrez preto/amarelo entre telas, sem faixas, sem selos, sem colagem.** v3 em `autoridade-ceo-v1/carrosseis/c12-violinista/v3/`, aguardando.
