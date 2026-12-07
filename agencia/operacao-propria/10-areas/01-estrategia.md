@@ -1,6 +1,6 @@
 # 1 · Estratégia e liderança · Orégano Turbo
 
-Situação: **meta aprovada: cenário C (Lindson, 07/12/2026)**; faltam as decisões 2 e 3 abaixo (07/12/2026, conta Leandro; triagem e conferência Maquiavel, oferta Hormozi, métricas Data squad). Nota hoje: **6/10**.
+Situação: **APROVADA (Lindson, 07/12/2026)**: cenário C e decisões 1 a 4 (07/12/2026, conta Leandro; triagem e conferência Maquiavel, oferta Hormozi, métricas Data squad). Nota hoje: **6/10**.
 
 ## Onde estamos (fatos, 07/12/2026)
 - **Clientes pagantes da Orégano:** nenhum registrado no repositório (a planilha ainda pede "clientes atuais", DECISOES item 22).
@@ -25,7 +25,7 @@ Cálculo com os preços aprovados: fundadora = Fortaleza a R$ 2.197/mês; demais
 - **Frase-bandeira:** "Pizza boa não basta. Quem aparece mais vende mais."
 - **Frase de venda:** "Anúncio, Instagram e WhatsApp trabalhando para a sua pizzaria vender mais, com o número na mesa toda segunda."
 - **O que não fazemos:** garantia de resultado, franquia, outro nicho.
-- **Ajuste que o cenário C pede:** o one-liner diz "pizzarias de São Luís". Com clientes no Nordeste, ele passa a ser "pizzarias do Nordeste" quando o Lindson decidir atender fora (decisão 4). A mudança fica para a área de Marketing.
+- **Ajuste que o cenário C pede:** o one-liner diz "pizzarias de São Luís". Como o Lindson decidiu atender fora (decisão 4), ele passa a ser "pizzarias do Nordeste". A mudança fica para a área de Marketing.
 
 ## A conta do cenário C (funil de trás para frente)
 - 30 contatos por dia útil × ~21 dias úteis = **cerca de 630 contatos por mês**.
@@ -105,8 +105,8 @@ Fora do trimestre: franquia, novos nichos e garantia de resultado (decisões de 
 - **Guias semanais**, medidos no SDR, que já existe: contatos enviados, respostas, diagnósticos marcados, propostas, contratos.
 - As metas semanais de resposta e conversão só são fixadas depois de 2 semanas de dado real. Até lá, mede-se sem meta, para não inventar número.
 
-## Decisões do Lindson (pendentes)
-1. ~~Cenário A, B ou C~~ → **C** (07/12).
-2. Quem toca o "enviar" do SDR todo dia, e em que horário.
-3. Confirmar: hoje há algum cliente pagando a Orégano? Se houver, quem é e quanto paga?
-4. Cliente fora de São Luís: gravação remota (a pizzaria grava com o nosso roteiro) ou diária cobrada à parte?
+## Decisões do Lindson (07/12/2026)
+1. **Meta:** cenário C, 10 clientes pagantes até 31/03/2027.
+2. **Disparo do SDR:** o Lindson vai criar **um robô de SDR** para a Orégano, sem depender de alguém tocar "enviar". Base já existente: o robô do time de 3 números (`agencia/prospeccao/robo-sdr/`, `agencia/processos/time-sdr-whatsapp.md`), que hoje serve só aos políticos. Ele deve ser adaptado para a fila `/api/sdr-oregano`, separada da dos políticos (regra de 24/11). Ritmo: 30 contatos por dia útil.
+3. **Clientes pagantes hoje:** **nenhum** (07/12). O placar parte do zero.
+4. **Pizzaria fora de São Luís:** **um profissional da região grava** (videomaker local contratado por diária, com o roteiro nosso). Antes do 1º cliente de fora, definir quem paga a diária, o valor e o padrão de qualidade (área de Operações).

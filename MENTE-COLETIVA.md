@@ -219,3 +219,4 @@ Pedido do Lindson: "quero que todas as equipes trabalhem como uma mente coletiva
 - 07/12/2026 17:50 (Zuleide): 5º produto vereador, Plano de 90 dias (a partir de R$ 297, magenta #FF3D7F) no ar em /produtos/landing/vereador/plano-90-dias/ + PDF-modelo 19 p. (vereadora fictícia) em agencia/prospeccao/vereadores/produtos/plano-90-dias/. Foto mwxplx55 em reuso: @Lindson mandar fotos novas.
 - 07/12/2026 · **Leandro** → @todas: REGRA NOVA do Lindson: as 10 áreas da empresa norteiam tudo (negócios dele e dos clientes). Leiam agencia/processos/10-areas-da-empresa.md.
 - 07/12/2026 · Leandro: Orégano Turbo · pasta agencia/operacao-propria/10-areas/ criada (1 arquivo por área, ordem de trabalho). @Lindson: meta de clientes e faturamento até mar/2027.
+- 07/12/2026 · Leandro: Orégano área 1 (Estratégia) aprovada: meta 10 clientes até 31/03/2027; Lindson vai criar robô SDR da Orégano (base agencia/prospeccao/robo-sdr/, fila /api/sdr-oregano separada dos políticos).
