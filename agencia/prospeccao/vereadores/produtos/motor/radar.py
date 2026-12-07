@@ -20,7 +20,7 @@ cargo = 'vereador' if me['eleito'] else 'suplente'
 if me['eleito']:
     sup = ch['suplentes']; alvo = sup[0] if sup else None
     hero = me['votos'] - alvo['votos'] if alvo else None
-    hero_txt = f"votos entre você e o 1º suplente da sua chapa ({alvo['nome']})" if alvo else 'sua chapa não teve suplente'
+    hero_txt = f"votos entre você e a 1ª suplência da sua chapa ({alvo['nome'].title()})" if alvo else 'sua chapa não teve suplente'
     rivais = sorted(sup, key=lambda z: abs(me['votos'] - z['votos']))[:3]
 else:
     ult = ch['eleitos'][-1] if ch['eleitos'] else None
