@@ -19,16 +19,27 @@ Antes de enviar a 1ª mensagem, conferir no JSON do TSE (`r_<uf>_0013.json` da c
 > Com o resultado oficial do TSE, eu te mostro quem está entre você e a vaga, e quanto falta para cada um.
 > Posso te mandar como fica?
 
-**D2 · Se disse sim (link e prazos, sem pressão):**
-> Fica assim: em 72 h você recebe o Radar da Cadeira, a partir de R$ 147. Se precisar antes, tem 48 h e 24 h.
+**D2 · Se disse sim (prazo, sem pressão) · revisadas 07/12 (Maquiavel + Copy):**
+> Combinado! O Radar da Cadeira fica pronto em 3 dias, a partir de R$ 147.
+> Se precisar antes, também faço em 2 dias ou em 1 dia.
 > Os detalhes estão aqui: https://lindsonalmeida.pages.dev/produtos/landing/vereador/radar-da-cadeira/
-> Qual prazo fica melhor para você?
+> Para quando você precisa?
 
 **D3 · Bump do Mapa (só depois do sim ao Radar):**
 > Quer levar junto o Mapa da Câmara? É a Câmara inteira numa página: quem está mais frágil e o seu lugar na fila. 48 h, a partir de R$ 97.
 
-**D4 · Sem resposta em 7 dias (1 vez só, depois para):**
-> {Vereador|Nome}, toda segunda eu mando para alguns vereadores o que saiu sobre eles e sobre a Câmara. Quer receber a próxima de amostra?
+**D4 · Sem resposta em 7 dias (1 vez só, depois para) · revisadas 07/12 (Maquiavel + Copy):**
+Eleito:
+> Vereador {Nome}, tudo bem? Aqui é o Lindson.
+> Muita coisa sai sobre o mandato e a Câmara na semana, e quase ninguém tem tempo de acompanhar.
+> Eu junto o que saiu num resumo curto, toda segunda.
+> Posso te mandar o próximo, de amostra?
+
+Suplente (nunca chamar de Vereador):
+> {Nome}, tudo bem? Aqui é o Lindson.
+> Muita coisa sai sobre a Câmara na semana, e quase ninguém tem tempo de acompanhar.
+> Eu junto o que saiu num resumo curto, toda segunda.
+> Posso te mandar o próximo, de amostra?
 
 Proibido: prometer voto/reeleição, inventar "ele já está se mexendo", urgência falsa (as 2 vagas por dia do urgente são regra interna, não se fala), mandar preço da gestão.
 
