@@ -27,3 +27,6 @@ fundo grafite → brilho radial na cor → palavra Anton gigante → círculo ch
 
 ## Fotos (lote 26/11, painel admin → Fotos; nenhuma usada antes)
 vitrine mwxplswbmn63e4 · radar mwxplqpjo1mmex · mapa mwxplrm8r6usxl · alerta mwxplppopl5egt · prestação mwxpltya8vh7g2.
+
+## 05 · Plano de 90 dias (conta Zuleide, 07/12/2026)
+Pedido do Lindson: "mais um produto: plano de 90 dias foca em vereadores". Cor nova **magenta #FF3D7F** (não repete laranja, azul, âmbar, verde nem o amarelo da vitrine). Palavra atrás = "90" gigante, com o "0" centrado atrás da cabeça (o "9" fica inteiro; a regra de tipografia de 07/12 proíbe cabeça cobrindo letra inteira, por isso não "PLANO"/"90 DIAS"). Foto mwxplx55aslk5b (lote 26/11, **reuso**: já usada no carrossel CEO e nos stories; não havia foto inédita). Preço "a partir de R$ 297", botão WhatsApp (Hubla sem link). Amostra do PDF linkada na seção de valor: `exemplo-plano-90-dias.pdf` (gerado em `../plano-90-dias/`).

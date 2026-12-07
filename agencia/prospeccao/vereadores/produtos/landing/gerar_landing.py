@@ -15,10 +15,10 @@ BASE = '/produtos/landing/vereador/'
 ACC = ID.PARTY
 COR = {'hub': '#F5C518', 'radar': '#FF5A1F', 'mapa': '#4D82FF', 'alerta': '#FFC21A', 'prestacao': '#22D47E', 'plano': '#FF3D7F'}
 # 07/12/2026 (Zuleide): 5º produto, Plano de Comunicação do Mandato · 90 dias (magenta, cor nova da linha).
-ID.P.setdefault('plano', dict(nome='Plano do Mandato · 90 dias', a='PLANO', b='DE 90 DIAS'))
+ID.P.setdefault('plano', dict(nome='Plano de 90 dias', a='PLANO', b='DE 90 DIAS'))
 ID.SYMW.setdefault('plano', 96)
 FOTO = {'hub': 'hub', 'radar': 'radar', 'mapa': 'mapa', 'alerta': 'alerta', 'prestacao': 'prestacao', 'plano': 'plano'}
-WORD = {'hub': 'CADEIRA', 'radar': 'RADAR', 'mapa': 'MAPA', 'alerta': 'ALERTA', 'prestacao': 'MANDATO', 'plano': '90 DIAS'}
+WORD = {'hub': 'CADEIRA', 'radar': 'RADAR', 'mapa': 'MAPA', 'alerta': 'ALERTA', 'prestacao': 'MANDATO', 'plano': '90'}
 IMG = BASE + 'img/'
 
 
@@ -105,7 +105,7 @@ PROD = {
          ('Quanto vai custar?', 'O valor sai junto com a abertura. Quem está na lista fica sabendo primeiro.')]),
   'plano': dict(
     slug='plano-90-dias', ordem='05', etiqueta='Estratégia de comunicação · PDF de 19 páginas',
-    h1='Os próximos <b>90 dias</b> do seu mandato, no papel.',
+    h1='Seu mandato em <b>90 dias</b>, no papel.',
     sub='O mandato trabalha todo dia, mas a comunicação vai no improviso. Em 5 dias úteis você recebe o plano dos próximos 90 dias: o que dizer, como e quando, para a sua equipe executar.',
     dor=['A agenda do gabinete enche a semana. O que comunicar fica para a última hora, e o trabalho real não aparece.',
          'Sem um plano, cada post é uma decisão nova. A prestação de contas vira lembrança, não rotina.'],
@@ -208,6 +208,8 @@ footer p{font-family:var(--mo);font-size:12px;letter-spacing:.06em;color:var(--g
 .fig{position:absolute;right:0;top:0;bottom:0;width:56%%;height:auto;margin:0}.fig img{height:94%%;left:56%%}.fig .wd{top:8%%;left:52%%;font-size:clamp(200px,22vw,380px)}.fig .sh2{width:78%%;right:-14%%;bottom:-24%%}
 .stage .hero>div:first-child{position:relative;z-index:6}.fig .wd.lg{font-size:clamp(150px,14.5vw,250px)}}
 .fig .wd.lg{font-size:clamp(96px,24vw,250px)}
+.fig .wd.nv{font-size:clamp(260px,78vw,560px);left:calc(50%% - .25em);top:0}
+@media(min-width:960px){.fig .wd.nv{font-size:clamp(400px,40vw,640px);left:calc(56%% - .25em);top:2%%}}
 .list a:hover .t{color:var(--c)}.list .n{color:var(--c)}.list .t{color:var(--cr)}
 .list .sw{display:inline-block;width:10px;height:10px;border-radius:50%%;background:var(--c);margin-right:12px;vertical-align:middle}
 .fin h2 span{color:var(--acc)}
@@ -222,7 +224,7 @@ JS = ('<script>(function(){if(matchMedia("(prefers-reduced-motion: reduce)").mat
 
 
 def fig(k, alt):
-    return (f'<div class="fig" aria-hidden="false"><span class="wd{" lg" if len(WORD[k]) > 6 else ""}" aria-hidden="true">{WORD[k]}</span><span class="sh2" aria-hidden="true"></span>'
+    return (f'<div class="fig" aria-hidden="false"><span class="wd{" lg" if len(WORD[k]) > 6 else ""}{" nv" if k == "plano" else ""}" aria-hidden="true">{WORD[k]}</span><span class="sh2" aria-hidden="true"></span>'
             f'<span class="sh3" aria-hidden="true"></span><img src="{IMG}{FOTO[k]}.webp" alt="{e(alt)}" width="1000" height="1300" fetchpriority="high">'
             f'<p class="tag"><i></i>por Lindson Almeida</p></div>')
 
