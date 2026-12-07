@@ -68,3 +68,5 @@ Use como exemplo de como os 8 critérios viram itens concretos para cada cliente
 6. Rosto e mãos iluminados pela luz laranja da tela (sem luz de teto acesa que mate o clima).
 7. Geometria do carro: motorista sentado no próprio banco, volante na frente dele (Brasil: à esquerda), mãos perfeitas.
 8. Resolução: largura ≥ 2/3 da final (3240 px pede ≥ 2160 px), sem placa legível.
+
+**REGRA (Lindson, 07/12/2026: "nunca mais cometa esses erros") · CHECKLIST DE TIPOGRAFIA EM ARTE COM FOTO, antes de mostrar qualquer peça:** (1) palavra gigante atrás da pessoa continua legível: a cabeça cobre no máximo parte de 1 letra, nunca acento nem as últimas letras; (2) nada cortado na borda do quadro; (3) texto nunca sobre rosto ou corpo sem faixa escura; (4) elemento gráfico (número, "?", forma) nunca passa por baixo de texto ou caixa; (5) tamanho mínimo em 1080 px de largura: rótulo 26 px, texto corrido 34 px, com contraste; (6) conferir cada tela ampliada e no tamanho do celular. Um erro = refaz antes de mostrar.

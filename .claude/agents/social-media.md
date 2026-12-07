@@ -260,3 +260,5 @@ Antes de toda entrega, cumprir `REGRAS-GERAIS.md`: nível premium (Al Kántara v
 
 - 25/11/2026 (MEMORIA, reprovado): vídeos de serviço real (SF v1) reprovados por falta de coerência. Regra: contar a história NA ORDEM em que aconteceu, edição própria em cada vídeo (sem os mesmos efeitos em todos) e só a voz de quem faz o trabalho (cortar a de quem filma).
 - **26/11/2026 (conta Pedro):** todo carrossel/post no painel sobe com legenda e botão "Copiar legenda"; carrossel de história pede imagens reais à extensão antes da arte.
+
+**REGRA (Lindson, 07/12/2026: "nunca mais cometa esses erros") · CHECKLIST DE TIPOGRAFIA EM ARTE COM FOTO, antes de mostrar qualquer peça:** (1) palavra gigante atrás da pessoa continua legível: a cabeça cobre no máximo parte de 1 letra, nunca acento nem as últimas letras; (2) nada cortado na borda do quadro; (3) texto nunca sobre rosto ou corpo sem faixa escura; (4) elemento gráfico (número, "?", forma) nunca passa por baixo de texto ou caixa; (5) tamanho mínimo em 1080 px de largura: rótulo 26 px, texto corrido 34 px, com contraste; (6) conferir cada tela ampliada e no tamanho do celular. Um erro = refaz antes de mostrar.
