@@ -1,0 +1,22 @@
+# Identidade · linha de entrada para vereadores (v1, conta Zuleide, 07/12/2026)
+
+Spec: `../pesquisa/RESULTADO-EXTENSAO-2026-12-07.md` (sistema comum + 4 fichas). Demo com cor do PDT #E30613.
+Gerar de novo: `python3 gerar.py && node render.js` (SVG com fontes embutidas em subset; PNG 2×).
+
+## Arquivos
+- `board.png` (+ `board.html`): prancha da linha inteira.
+- `logo-{radar,mapa,alerta,prestacao}-{escuro,claro}.svg/.png`: 8 logos.
+- `selo-{radar,mapa,alerta,prestacao}-{escuro,claro}.svg/.png`: selos.
+- `capa-{radar,mapa,alerta,prestacao}.svg/.png`: capas/telas 1600×900 (números e manchetes marcados "de exemplo"; foto = silhueta cinza "foto do vereador").
+- `card-{radar,mapa,alerta,prestacao}.svg/.png`: cards de oferta WhatsApp 1080×1350 (R$ 147 · R$ 97 · R$ 97/mês · R$ 197/mês + "em validação jurídica").
+- `fontes/`: Anton, Archivo (+ itálico), IBM Plex Mono (OFL).
+
+## Referências (TEMPLATE)
+Escolhidas: 1. Eurasia Group, Top Risks (EUA): ranking numerado + tipografia → Mapa. 2. Pentagram, Coqual (EUA): número ampliado como imagem → número herói das capas. 3. The Economist 2018 (UK): um único vermelho sobre sistema neutro → cor do partido como 1 detalhe.
+Apoio: Pentagram Moholy-Nagy (paleta mínima), Satalia (grade), Capacity (dados), Punchbowl News, RANE.
+Descartadas: Koto MassiveMusic e Freetrade (gradiente/cara de app), GobernArte (infográfico colorido), FiscalNote (símbolo genérico de SaaS).
+
+## Notas
+- Nomes e one-liners: os da extensão (revisados por Copy e Brand squads: nomes curtos, concretos, sem promessa de resultado; mantidos).
+- Botão = bloco reto creme, sem pílula; sem glow nem colagem.
+- Pendente: foto real do vereador (P&B) no lugar da silhueta; Prestação depende do parecer jurídico.
