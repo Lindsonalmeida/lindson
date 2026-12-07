@@ -215,3 +215,4 @@ Pedido do Lindson: "quero que todas as equipes trabalhem como uma mente coletiva
 - 07/12/2026 (Zuleide): 15 stories "A estrutura" (abertura + 14 serviços) na marca preto/amarelo, em agencia/processos/estrutura-alkantara/stories-v1/ e painel/admin-rede/estrutura-stories/. Aguardando Lindson. Fotos reusadas (sem lote novo).
 - 07/12/2026 13:53 (Zuleide): landing da gestão completa no ar em /produtos/landing/gestao-completa/ (sem preço; aguarda preço e depoimentos do Lindson).
 | 07/12 14:00 | Zuleide | Stories da estrutura v2 (skill-instagram, 3 dias 5/5/6 quadros, pedido no quadro 4) em agencia/processos/estrutura-alkantara/stories-v2/ · voz-lindson.md a aprovar · aguarda Lindson |
+- 07/12/2026 17:11 · Zuleide: 13 stories da estrutura Al Kántara v2 postados no Instagram do Lindson via Windsor (sem os 3 de figurinha d1-04, d2-04, d3-04).
