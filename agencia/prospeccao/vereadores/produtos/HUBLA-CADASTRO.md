@@ -1,4 +1,5 @@
 # Cadastro na Hubla: linha para vereador (conta Zuleide, 07/12/2026)
+> Substituído por `TMB-CADASTRO.md` (Lindson, 08/12/2026: cadastro na TMB).
 Decisão do Lindson (07/12): "podemos cadastrar todos no hubla". Quem cadastra é o Lindson (conta e banco dele); a equipe troca os botões das páginas pelos links que ele mandar.
 
 Para cada linha da tabela: produto digital, nome, preço, capa = card em `produtos/identidade/` (`card-*.png`), garantia de 7 dias e checkout com nome, WhatsApp (obrigatório), e-mail e CPF. Acrescentar 2 campos: **Cidade/UF** e **Partido**.
