@@ -8,7 +8,7 @@ Gerar de novo: `python3 gerar.py && node render.js` (SVG com fontes embutidas em
 - `logo-{radar,mapa,alerta,prestacao}-{escuro,claro}.svg/.png`: 8 logos.
 - `selo-{radar,mapa,alerta,prestacao}-{escuro,claro}.svg/.png`: selos.
 - `capa-{radar,mapa,alerta,prestacao}.svg/.png`: capas/telas 1600×900 (números e manchetes marcados "de exemplo"; foto = silhueta cinza "foto do vereador").
-- `card-{radar,mapa,alerta,prestacao}.svg/.png`: cards de oferta WhatsApp 1080×1350 (a partir de R$ 147 · R$ 97 · R$ 97/mês · R$ 197/mês; Prestação com "em validação jurídica" e lista de espera).
+- `card-{radar,mapa,alerta,prestacao}.svg/.png`: cards de oferta WhatsApp 1080×1350 (a partir de R$ 297 · R$ 197 · R$ 297/tri, atualizado 08/12 para a TMB; Prestação com "em validação jurídica" e lista de espera).
 - `fontes/`: Anton, Archivo (+ itálico), IBM Plex Mono (OFL).
 
 ## Referências (TEMPLATE)

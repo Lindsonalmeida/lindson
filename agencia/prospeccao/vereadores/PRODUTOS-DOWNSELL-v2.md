@@ -27,7 +27,7 @@ Vendidos como **inteligência política e estratégia**, nunca como postagem.
 - **O que entrega:** PDF de 8 a 10 p. na cor do partido: a conta do quociente da chapa dele em 2024, distância em votos para cada suplente, quem são os 3 mais próximos (o que é público: votos, partido, cargos, presença pública e notícias dos últimos 30 dias), e 3 leituras estratégicas para o mandato.
 - **Prazo:** 72 h.
 - **Como a máquina produz:** lê `r_<uf>_0013.json` da cidade, ordena a chapa, roda o gerador do dossiê em modo curto para cada rival, puxa `/api/noticias`. Revisão humana com as REGRAS-DO-DOSSIE (homônimo não confirmado nunca atribuído; nenhum número inventado).
-- **Preço sugerido:** a partir de R$ 147 (SUGESTÃO; nenhum número de mercado usado).
+- **Preço sugerido:** a partir de R$ 297 (72 h). **Atualizado 08/12 para a TMB**, ver §7.
 - **Por que só ele tem:** o dado é público, mas a base já processada, o motor de 26 p. e a régua de qualidade são nossos. Ninguém em São Luís vende isso pronto em 72 h [Interpretação nossa, não pesquisado].
 
 ### P2 · Mapa da Câmara
@@ -35,7 +35,7 @@ Vendidos como **inteligência política e estratégia**, nunca como postagem.
 - **O que entrega:** quadro de todos os eleitos da Câmara dele (votos 2024, partido, % da chapa, suplência de cada partido), quem tem a cadeira mais frágil e onde ele está nessa fila. PDF 4 a 6 p.
 - **Prazo:** 48 h.
 - **Como a máquina produz:** o mesmo JSON do TSE já traz todos os candidatos do município; só falta o script de tabela.
-- **Preço sugerido:** a partir de R$ 97. Funciona como bump do P1.
+- **Preço sugerido:** a partir de R$ 197 (48 h). Nova porta de entrada e order bump do P1 (08/12, §7).
 - **Lacuna:** o ranking de **comunicação** (redes de cada vereador) não está automatizado; não vender essa parte até existir.
 
 ### P3 · Alerta da Cidade (recorrente)
@@ -43,7 +43,7 @@ Vendidos como **inteligência política e estratégia**, nunca como postagem.
 - **O que entrega:** toda segunda-feira, no WhatsApp do vereador, as notícias da semana sobre a cidade, a Câmara, ele e os rivais do P1, com 1 linha de leitura estratégica. Acesso a um painel simples na Central.
 - **Prazo:** 1ª edição em 7 dias; depois semanal.
 - **Como a máquina produz:** `/api/noticias` com as buscas salvas por cliente → triagem → envio. **Falta:** agendador e modelo de envio (trabalho de Builder).
-- **Preço sugerido:** a partir de R$ 97/mês, sem fidelidade.
+- **Preço sugerido:** Trimestral a partir de R$ 297 (substitui o mensal, 08/12, §7).
 
 ### P4 · Prestação do Mandato (canal de prestação de contas no WhatsApp; antes "Prestação Direta") (só depois de ajuste jurídico)
 - **Ativo exclusivo:** C (robô e chips).
@@ -114,8 +114,8 @@ Botão = WhatsApp 5598985621808 com mensagem pronta por produto e prazo ("Oi, Li
 **1. Preço por prazo (prioridade)**
 | Produto | Normal | Prioridade | Urgente |
 |---|---|---|---|
-| Radar da Cadeira | 72 h a partir de R$ 147 | 48 h R$ 197 | 24 h R$ 247 |
-| Mapa da Câmara | 48 h a partir de R$ 97 | — | 24 h R$ 147 |
+| Radar da Cadeira | 72 h a partir de R$ 297 | 48 h R$ 347 | 24 h R$ 397 | (08/12) |
+| Mapa da Câmara | 48 h a partir de R$ 197 | — | 24 h R$ 247 | (08/12) |
 **Regra interna (não mostrar como escassez):** no máximo 2 pedidos urgentes (24 h) por dia. O 3º pedido urgente do dia recebe a opção de 48 h.
 
 **2. Escada do Alerta da Cidade:** Mensal a partir de R$ 97/mês (sem fidelidade) → Anual R$ 970 (10 mensalidades) → Alerta + Conversa (30 min/mês com o Lindson) **sob consulta**. **[PENDENTE: preço do Alerta + Conversa, decisão do Lindson.]**
@@ -129,3 +129,24 @@ Botão = WhatsApp 5598985621808 com mensagem pronta por produto e prazo ("Oi, Li
 **6. Downsell no robô:** mensagens prontas em `DOWNSELL-SDR.md`, com o passo a passo para plugar em `functions/_sdr_fluxo.js`. **Não ativado** (espera o Lindson).
 
 **Pendentes do Lindson:** preço do Alerta + Conversa; preço da gestão; advogado eleitoral (Prestação e repasse do Alerta); links de pagamento (checkout); ativar o downsell no robô; aprovar os preços sugeridos.
+
+## 7. Preços novos para a TMB (08/12/2026, conta Zuleide) · valem sobre todos os anteriores
+Pedido do Lindson: "refaça todos os valores. Lá tem parcelamento em boleto e pix, isso é vantagem pra gente." **A Hubla foi substituída pela TMB** (cadastro em `produtos/TMB-CADASTRO.md`); a TMB recusa valores abaixo de ~R$ 180-197 (`produtos/TMB-LIMITE-DE-VALOR.md`).
+
+**Escada nova:** Mapa 48 h (porta de entrada) → Radar → Alerta Trimestral (recorrente) → Plano 90 dias.
+
+| # | Produto | Preço |
+|---|---|---|
+| 1 | Mapa da Câmara - 48 h (porta de entrada) | a partir de R$ 197 |
+| 2 | Mapa da Câmara - 24 h | R$ 247 |
+| 3 | Radar da Cadeira - 72 h | a partir de R$ 297 |
+| 4 | Radar da Cadeira - 48 h | R$ 347 |
+| 5 | Radar da Cadeira - 24 h | R$ 397 |
+| 6 | Alerta da Cidade - Trimestral (substitui o mensal) | a partir de R$ 297 |
+| 7 | Alerta da Cidade - Anual | R$ 970 |
+| 8 | Plano de Comunicação do Mandato - 90 dias | a partir de R$ 497 |
+| — | Alerta + Conversa | definir |
+
+- Order bump no checkout do Radar: Mapa 48 h (R$ 197). Upsell na página de obrigado: Alerta Trimestral.
+- Pagamento parcelado no Pix e no boleto (TMB). Nas páginas: só "parcelado no Pix ou no boleto", sem número nem valor de parcela até confirmar.
+- Os preços das §1, §2 e da tabela de 07/12 acima ficam como histórico.

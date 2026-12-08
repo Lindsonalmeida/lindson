@@ -51,7 +51,7 @@ PROD = {
          'Os 3 nomes mais perto da sua vaga, só com informação pública', '3 leituras do que isso muda para o seu mandato'],
     passos=['Você confirma a cidade e o partido no WhatsApp.', 'A gente cruza o resultado oficial do TSE da sua chapa.',
             'Você recebe o PDF de 8 a 10 páginas no prazo escolhido.'],
-    tiers=[('Normal', '72 h', 'a partir de', 'R$ 147', ''), ('Prioridade', '48 h', '', 'R$ 197', ''), ('Urgente', '24 h', '', 'R$ 247', '')],
+    tiers=[('Normal', '72 h', 'a partir de', 'R$ 297', ''), ('Prioridade', '48 h', 'a partir de', 'R$ 347', ''), ('Urgente', '24 h', 'a partir de', 'R$ 397', '')],
     msg='Oi, Lindson! Quero o Radar da Cadeira ({p}).', credito=True,
     faq=[('De onde vêm os números?', 'Do resultado oficial do TSE da eleição municipal de 2024, com a fonte em cada página.'),
          ('Vocês falam de eleitor?', 'Não. Só dado público de candidato e notícia publicada. Nenhum dado de eleitor.'),
@@ -67,7 +67,7 @@ PROD = {
          'PDF de 4 a 6 páginas, com a fonte do TSE em cada quadro'],
     passos=['Você diz a cidade no WhatsApp.', 'A gente organiza o resultado oficial do TSE da Câmara inteira.',
             'Você recebe o Mapa no prazo escolhido.'],
-    tiers=[('Normal', '48 h', 'a partir de', 'R$ 97', ''), ('Urgente', '24 h', '', 'R$ 147', '')],
+    tiers=[('Normal', '48 h', 'a partir de', 'R$ 197', ''), ('Urgente', '24 h', 'a partir de', 'R$ 247', '')],
     msg='Oi, Lindson! Quero o Mapa da Câmara ({p}).', credito=True,
     faq=[('O Mapa mostra redes sociais dos vereadores?', 'Não. Ele mostra votos, partidos e suplência, com dado oficial do TSE.'),
          ('Posso levar junto com o Radar?', 'Pode. É só pedir os dois na mesma mensagem.'),
@@ -80,15 +80,15 @@ PROD = {
     dor=['Notícia sobre você, sobre a Câmara e sobre quem quer a sua vaga sai todo dia, em sites diferentes.',
          'Quando chega até você, muitas vezes já virou assunto na sessão.'],
     rec=['Toda segunda, o que saiu sobre você, os rivais e a Câmara', 'Uma linha dizendo o que fazer com isso',
-         'Tudo guardado num painel só seu', 'Sem fidelidade no plano mensal'],
+         'Tudo guardado num painel só seu', 'Plano trimestral ou anual'],
     passos=['Você diz a cidade e os nomes que quer acompanhar.', 'A gente monta as buscas e lê o que saiu na semana.',
             'Toda segunda o resumo chega no seu WhatsApp.'],
-    tiers=[('Mensal', 'sem fidelidade', 'a partir de', 'R$ 97', '/mês'), ('Anual', '10 mensalidades', '', 'R$ 970', '/ano'),
+    tiers=[('Trimestral', '3 meses', 'a partir de', 'R$ 297', '/trimestre'), ('Anual', '12 meses', 'a partir de', 'R$ 970', '/ano'),
            ('Alerta + Conversa', '30 min por mês com o Lindson', '', 'sob consulta', '')],
     msg='Oi, Lindson! Quero o Alerta da Cidade ({p}).', credito=False,
     faq=[('Quando chega a primeira edição?', 'Na segunda-feira seguinte à contratação.'),
          ('Posso repassar o resumo?', 'O resumo é para você. Se for repassar, fale antes com a gente: aí ele vira comunicação sua.'),
-         ('Tem fidelidade?', 'O mensal não tem. O anual sai por 10 mensalidades.'),
+         ('Quais são os planos?', 'Trimestral (3 meses) ou anual (12 meses). Dá para pagar parcelado no Pix ou no boleto.'),
          ('O que é o Alerta + Conversa?', 'O Alerta com 30 minutos por mês de conversa com o Lindson sobre o que saiu. Valor na conversa.')]),
   'prestacao': dict(
     slug='prestacao-do-mandato', ordem='04', etiqueta='Em validação jurídica · lista de espera',
@@ -114,7 +114,7 @@ PROD = {
          'Uma métrica por mês para saber se a comunicação está chegando', 'PDF de 19 páginas na cor do seu partido'],
     passos=['Você responde 6 perguntas no WhatsApp sobre o mandato.', 'A gente lê o seu trabalho público (Câmara, notícias, perfil) e monta o plano.',
             'Em 5 dias úteis você recebe o PDF e 30 minutos de conversa para tirar dúvidas.'],
-    tiers=[('Plano 90 dias', '5 dias úteis', 'a partir de', 'R$ 297', '')],
+    tiers=[('Plano 90 dias', '5 dias úteis', 'a partir de', 'R$ 497', '')],
     msg='Oi, Lindson! Quero o Plano de 90 dias do mandato.', credito=False,
     faq=[('Vocês postam por mim?', 'Não. O plano é para a sua equipe executar. Se quiser que a gente execute, isso é a gestão completa, e a conversa é outra.'),
          ('Isso garante votos ou seguidores?', 'Não. Ninguém pode prometer voto nem crescimento. O plano organiza a comunicação do mandato e a prestação de contas.'),
@@ -278,9 +278,9 @@ def prod_page(k):
         if k == 'plano':
             note += 'O prazo conta a partir das respostas no WhatsApp. Inclui 30 minutos de conversa depois da entrega.'
         if k == 'alerta':
-            note += 'Primeira edição na segunda-feira seguinte. O mensal não tem fidelidade.'
+            note += 'Primeira edição na segunda-feira seguinte.'
         val = (f'<section class="w" id="valor"><div class="sh"><p class="mo">Prazo e valor</p><h2>{"Um plano, um prazo." if k == "plano" else "Você escolhe o prazo." if k != "alerta" else "Você escolhe o plano."}</h2></div>'
-               f'<ul class="tiers">{rows}</ul><p class="note">{e(note)}' + (' <a href="exemplo-plano-90-dias.pdf" target="_blank" rel="noopener">Ver um exemplo do PDF (vereador fictício) →</a>' if k == 'plano' else '') + '</p></section>')
+               f'<ul class="tiers">{rows}</ul><p class="note"><span class="parc">Parcelado no Pix ou no boleto.</span> {e(note)}' + (' <a href="exemplo-plano-90-dias.pdf" target="_blank" rel="noopener">Ver um exemplo do PDF (vereador fictício) →</a>' if k == 'plano' else '') + '</p></section>')
     else:
         val = (f'<section class="w" id="valor"><div class="sh"><p class="mo">Em validação jurídica</p><h2>Ainda não está à venda.</h2></div>'
                f'<div class="dor"><p>Envio de mensagem do mandato tem regra de LGPD e da Justiça Eleitoral. A gente só abre depois do parecer de advogado eleitoral.</p>'
@@ -295,7 +295,7 @@ def prod_page(k):
 
 def hub():
     rows = ''
-    precos = {'radar': 'a partir de R$ 147 · 72 h', 'mapa': 'a partir de R$ 97 · 48 h', 'alerta': 'a partir de R$ 97/mês', 'prestacao': 'lista de espera', 'plano': 'a partir de R$ 297 · 5 dias úteis'}
+    precos = {'radar': 'a partir de R$ 297 · 72 h', 'mapa': 'a partir de R$ 197 · 48 h', 'alerta': 'a partir de R$ 297/trimestre', 'prestacao': 'lista de espera', 'plano': 'a partir de R$ 497 · 5 dias úteis'}
     for k, d in PROD.items():
         p = ID.P[k]
         rows += (f'<li style="--c:{COR[k]}"><a href="{d["slug"]}/"><span class="n"><span class="sw"></span>{d["ordem"]}</span><span class="t">{e(p["nome"])}</span>'
@@ -306,7 +306,7 @@ def hub():
             f'<div class="cta"><a class="btn" href="radar-da-cadeira/">Começar pelo Radar<i>→</i></a><a class="ln" href="{wa("Oi, Lindson! Quero saber qual produto serve para o meu mandato.")}">Perguntar no WhatsApp</a></div></div>' + fig('hub', 'Lindson Almeida, estrategista de comunicação de mandato') + '</div></div>')
     lst = f'<section class="w"><div class="sh"><p class="mo">A linha</p><h2>Comece pelo Radar. Siga no seu ritmo.</h2></div><ol class="list">{rows}</ol></section>'
     cred = ('<section class="w"><div class="sh"><p class="mo">Crédito</p><div class="dor"><p>O que você pagar no Radar ou no Mapa vira crédito na gestão completa do mandato se você fechar em até 30 dias.</p>'
-            '<p>O dossiê completo de 26 páginas continua sendo o nosso primeiro presente para vereador: ele não é vendido.</p></div></div></section>')
+            '<p>Tudo pode ser pago parcelado no Pix ou no boleto.</p><p>O dossiê completo de 26 páginas continua sendo o nosso primeiro presente para vereador: ele não é vendido.</p></div></div></section>')
     return page('Inteligência do Mandato · por Lindson Almeida', 'Radar da Cadeira, Mapa da Câmara, Alerta da Cidade, Prestação do Mandato e Plano de 90 dias.', header() + hero + lst + cred, '')
 
 
