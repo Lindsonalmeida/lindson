@@ -143,3 +143,11 @@ Antes de toda entrega, cumprir `REGRAS-GERAIS.md`: nível premium (Al Kántara v
 - **Produtos baratos para vereador que recusou a gestão** (Maquiavel + Hormozi + Copy): `agencia/prospeccao/vereadores/PRODUTOS-DOWNSELL.md`.
   - Ordem: Raio-X do Mandato R$ 67 → Plano 90 dias R$ 297 → Kit Prestação de Contas R$ 197 → Conselho Mensal R$ 397/mês → complemento Calendário R$ 27.
   - Aguardando aprovação, abatimento e preço da gestão.
+
+## 16. Aprendizados de 07/12/2026
+- **Aprovado:** landings vereador v2, com camadas, as melhores fotos e cor viva por produto. Cor já usada não se repete (o Plano 90 dias ficou em magenta #FF3D7F).
+- **Reprovado:** stories da Estrutura Alkántara v1 ("péssimo"). A v2 foi feita com a skill-instagram (sequência por dia, rosto no frame 1, figurinha no frame 4). Checklist tipográfico: palavra gigante legível atrás da cabeça, nada cortado, texto sobre o corpo só com faixa escura, tamanho mínimo de 26/34 px.
+- **Reprovado:** produtos de entrada genéricos (plano, kit, calendário). Mesmo assim ele pediu o Plano 90 dias e ele foi entregue; confirmar se fica.
+- **Windsor:** só posta via subagente. Conferir duplicata com get_data antes de postar. Não põe figurinha (esses frames ficam para ele postar). Liberar permissão é com ele; o classificador bloqueia mexer em settings.
+- **Vídeos brutos do cliente:** guardar os originais num lugar durável (privado `dados/clientes-arquivos/<cliente>/`), nunca só no scratchpad. Os brutos da SF de 25/11 se perderam.
+- **Regra nova:** as 10 áreas da empresa norteiam tudo (`agencia/processos/10-areas-da-empresa.md`).
