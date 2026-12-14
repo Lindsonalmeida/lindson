@@ -151,3 +151,5 @@ Antes de toda entrega, cumprir `REGRAS-GERAIS.md`: nível premium (Al Kántara v
 - **Windsor:** só posta via subagente. Conferir duplicata com get_data antes de postar. Não põe figurinha (esses frames ficam para ele postar). Liberar permissão é com ele; o classificador bloqueia mexer em settings.
 - **Vídeos brutos do cliente:** guardar os originais num lugar durável (privado `dados/clientes-arquivos/<cliente>/`), nunca só no scratchpad. Os brutos da SF de 25/11 se perderam.
 - **Regra nova:** as 10 áreas da empresa norteiam tudo (`agencia/processos/10-areas-da-empresa.md`).
+
+- 13/12/2026: antes de rodar o SDR de vereadores, conferir `dados/equipes/log.md` da Central. Em 12/12 a fila passou a ter só os 3 eleitos mais votados por cidade; suplentes e candidatos ficam fora até o Lindson decidir. O SDR Orégano rende pouco sem Instagram (4 de 30), e a saída é a extensão do Chrome.
