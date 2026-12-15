@@ -153,3 +153,4 @@ Antes de toda entrega, cumprir `REGRAS-GERAIS.md`: nível premium (Al Kántara v
 - **Regra nova:** as 10 áreas da empresa norteiam tudo (`agencia/processos/10-areas-da-empresa.md`).
 
 - 13/12/2026: antes de rodar o SDR de vereadores, conferir `dados/equipes/log.md` da Central. Em 12/12 a fila passou a ter só os 3 eleitos mais votados por cidade; suplentes e candidatos ficam fora até o Lindson decidir. O SDR Orégano rende pouco sem Instagram (4 de 30), e a saída é a extensão do Chrome.
+- 14/12/2026: SDR Orégano sem Instagram direto rendeu 10 de 30; WhatsApp e seguidores saem dos trechos de bio da busca (com o link do perfil como fonte). Descartados antes podem ter celular novo na bio: listar ao Lindson em vez de reinserir sozinha.
