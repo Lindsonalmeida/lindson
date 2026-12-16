@@ -1,0 +1,13 @@
+# Feed real linha 1 (conta Leandro, 16/12/2026). Fotos do Flow (IA) sem logo: fotos-flow-lisas/. Estilo v2.1.
+src=open('../gerar.py').read(); exec(src.split("P_=[]")[0])
+IA='<div class="mo" style="position:absolute;right:40px;bottom:34px;font-size:13px;opacity:.6">Imagem gerada por IA</div>'
+S=[f'''<section class="f" id="real01" style="background:url(polo-azul-claro.jpg) center 30%/cover;color:{P}">
+<div style="position:absolute;top:60px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center">{hor(P,250)}<span class="mo" style="font-size:16px">Nova coleção</span></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:400px;background:linear-gradient(transparent,#F4F2EEf2 45%)"></div>
+<div style="position:absolute;left:70px;bottom:110px"><div class="mo" style="font-size:20px">N°01</div><div class="os" style="font-size:170px">Estrutura</div><div class="sc" style="font-size:52px">a polo que segura a forma.</div></div>{IA}</section>''',
+f'''<section class="f" id="real02" style="background:{P};color:{O}"><div style="position:absolute;left:0;right:0;top:0;height:930px;background:url(polos-bege-azul-verde.jpg) center 40%/cover"></div>
+<div style="position:absolute;left:70px;right:70px;top:990px;display:flex;justify-content:space-between;align-items:flex-end"><div><div class="mo" style="font-size:18px;color:{L}">N°01 · Estrutura</div><div class="sc" style="font-size:84px;line-height:1;margin-top:14px">Cores da<br>coleção.</div></div>
+<div style="text-align:right">{"".join(f"<div style='display:flex;align-items:center;justify-content:flex-end;gap:16px;margin-top:14px'><span class=mo style='font-size:15px'>{n}</span><i style='width:34px;height:34px;border-radius:50%;background:{c};border:1px solid #fff3'></i></div>" for n,c in [("Areia","#D3C09C"),("Céu","#A8C6E6"),("Floresta","#1E4A33")])}</div></div>{IA.replace("bottom:34px","bottom:30px")}</section>''',
+f'''<section class="f" id="real03" style="background:{O};color:{P}"><div style="position:absolute;left:0;right:0;top:0;height:1000px;background:url(close-gola-verde.jpg) center/cover"></div>
+<div style="position:absolute;left:70px;right:70px;top:1050px;display:flex;justify-content:space-between;align-items:flex-end"><div><div class="mo" style="font-size:18px">O tecido</div><div class="sc" style="font-size:80px;line-height:1;margin-top:10px">Piquet que respira.</div><div class="mo" style="font-size:15px;opacity:.65;margin-top:18px">Trama aberta · gola que fica de pé</div></div>{sym(P,64)}</div>{IA}</section>''']
+open('pecas.html','w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(S)}</body></html>')
