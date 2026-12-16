@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 100"><g><!-- Opção B: monograma. N construído só com retas, dentro do hexágono. -->
+<polygon points="50,8 86.4,29 86.4,71 50,92 13.6,71 13.6,29" fill="none" stroke="#EDE8DF" stroke-width="3"/>
+<path d="M36 68 V32 L64 68 V32" fill="none" stroke="#EDE8DF" stroke-width="5" stroke-linejoin="miter"/>
+</g>
+<text x="122" y="66" font-family="Cormorant Garamond, Georgia, serif" font-weight="500" font-size="50" letter-spacing="15" fill="#EDE8DF">NÚCLEO</text></svg>
