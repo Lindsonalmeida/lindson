@@ -10,3 +10,8 @@ Base de estilo para todos: editorial menswear photography, Brazilian men 25-40 (
 - **P9 modelo (3:4):** man in sand-colored shirt, hands in pockets, bone wall, bright soft daylight, framed on right side.
 - **O1 (3:4):** single folded graphite shirt on light grey seamless, studio product shot, soft shadow. **O2a/b/c (3:4):** shirt folded / perfume bottle (blank label) / boxer folded, each on graphite, coffee and black background.
 - **Site S1 hero (16:9):** cinematic portrait of man in black shirt, warm side light from right, deep shadow on left half for headline. **S2-S4:** one product per line on graphite/coffee/black. **S5-S10:** ecommerce product shots, man waist-up on warm dark backdrop, each product. **S11:** rack of shirts in neutral tones, warm low light.
+
+## v2.1 (novos códigos)
+- **P2b macro (4:5):** extreme macro of a black cotton piqué polo collar and two matte buttons, low raking side light revealing the knit texture, almost black frame, no text.
+- **P3a-d (16:5 cada, mesma sessão, bege/pedra):** a) piqué knit texture full frame; b) stand-up polo collar from above; c) ribbed sleeve cuff; d) blank inner neck label (no letters). Soft daylight.
+- **P7b / ST3 / S12 rocha (16:9 ou 9:16):** dark volcanic rock surface in a black studio, single narrow top light, upper 60% of frame completely black and empty, nothing on the rock (o frasco vetorial entra por cima como mockup da marca; se preferir foto, gerar com frasco de rótulo em branco e conferir os 8 critérios).
