@@ -229,3 +229,4 @@ Pedido do Lindson: "quero que todas as equipes trabalhem como uma mente coletiva
 - 14/12/2026 07:46 · Zuleide: SDR Orégano +10 pizzarias novas (281 no total), 33 descartadas; agencia/operacao-propria/sdr/leads-2026-12-14.csv
 - 15/12/2026 07:43 · Zuleide: SDR Orégano +4 pizzarias novas (Paulista/PE, Juazeiro/BA, Maracanaú/CE), 14 descartadas; total 285.
 - 2026-12-16 07:47 · Zuleide: SDR Orégano +8 pizzarias novas (Mossoró, Garanhuns, Salvador, Camaçari, JP, Teixeira de Freitas, Ilhéus), 26 descartadas; total 293. Busca no NE está saturada.
+- 20/12/2026 07:45 · Zuleide: SDR Orégano +7 pizzarias do Norte (Belém 5, Manaus 2), 24 descartadas; total 300.
