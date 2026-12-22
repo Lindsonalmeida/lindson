@@ -159,3 +159,4 @@ Antes de toda entrega, cumprir `REGRAS-GERAIS.md`: nível premium (Al Kántara v
 - 15/12/2026: SDR Orégano — celular na bio sem dizer "WhatsApp" não cumpre a regra; avisar o Lindson em vez de considerar confirmado.
 - 20/12/2026: REGRAS-DOS-SDRS.md (Central, 19/12) é o documento oficial dos SDRs e vence a rotina antiga: 'só os 3 mais votados' caiu; alvo = vereadores com mandato, estado por estado (RR, AP, AC... MA por último), Imperatriz fora, 30 novos/dia por número. Suplentes/candidatos não aparecem lá: não inserir sem ok.
 - 20/12/2026: SDR Orégano chegou a 300; Nordeste esgotado nas buscas abertas, seguir para o Norte (Belém/Manaus renderam 7). Perfis grandes sem WhatsApp em fonte aberta ficam fora.
+- 21/12/2026: SDR vereadores já pelas REGRAS-DOS-SDRS.md (49 com mandato entraram; fontes abertas esgotadas; pela linha de 21/12 só saem quando o Lindson liberar pessoas novas). SDR Orégano chegou a 319 (Centro-Oeste e Norte).
