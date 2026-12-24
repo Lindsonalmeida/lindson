@@ -1,0 +1,436 @@
+id,nome,cidade,motivo
+artesanal-pizza,Artesanal Pizza,a conferir,sem WhatsApp de celular do Brasil
+bella-pizza,Bella pizza,Pacatuba/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+bella-pizza-2,Bella Pizza,Lavras/MG,Instagram não confirmado na fonte
+bellapizzas,Bella Pizzas 🍕,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+brasa-pizzaria,BRASA PIZZARIA,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+central-pizza,Central Pizza,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+dom-pizza,dom pizza´s,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+dom-pizza-2,Dom Pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+donnapizzaria,DONNA PIZZA & SALGADERIA,Horizonte/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+famigliapizzaria,Famiglia Pizzaria,Cravinhos/SP,Instagram não confirmado na fonte
+imperiopizzaria,IImpério Pizzaria & Esfirraria,Toledo/MG,Instagram não confirmado na fonte
+imperiopizzas,Imperio Pizzas,Cascavel/PR,sem WhatsApp de celular do Brasil
+mais-pizza,Mais pizza,a conferir,Instagram não confirmado na fonte
+mais-pizza-2,Mais Pizza,Florianópolis/SC,sem WhatsApp de celular do Brasil
+mamma-pizzaria,Mamma Pizzaria,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mamma-pizzaria-2,Mamma Pizzaria,Formosa/GO,já carregada no SDR
+napoli-pizzas,Napoli Pizzas,Redenção/PA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+nonna-pizza,Nonna Pizza,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+nostra-pizza,Nostra pizza,a conferir,Instagram não confirmado na fonte
+nova-pizza,Nova pizza,Teresina/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+parma-pizzaria,Parma Pizzaria,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+parma-pizzaria-2,parma pizzaria,a conferir,Instagram não confirmado na fonte
+pizzaria-anapolis,Pizzaria Anápolis,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-bari,Pizzaria BARI,a conferir,já carregada no SDR
+pizzaria-bella,Pizzaria Bella,São Paulo/SP,Instagram não confirmado na fonte
+pizzaria-brasil,Pizzaria Brasil,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-central-2,Pizzaria Central - PASSA EFICA,Passa e Fica/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-express,PIZZARIA EXPRESS,a conferir,sem WhatsApp de celular do Brasil
+pizzaria-fornalha,Pizzaria Na fornalha,Capela do Alto/SP,Instagram não confirmado na fonte
+pizzaria-fornalha-2,Pizzaria Fornalha,a conferir,Instagram não confirmado na fonte
+pizzaria-gula,Pizzaria GULA,Abadia de Goiás/GO,Instagram não confirmado na fonte
+pizzaria-imperio,Pizzaria Império,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-imperio-2,Pizzaria Império7799667985,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-italia,Pizzaria Itália (Mogi Mirim),Mogi Mirim/SP,já carregada no SDR
+pizzaria-italia-2,Pizzaria Italia,a conferir,Instagram não confirmado na fonte
+pizzaria-italiana,PIZZARIA ITALIANA,a conferir,Instagram não confirmado na fonte
+pizzaria-joinville,pizzaria Joinville,Joinville/SC,Instagram não confirmado na fonte
+pizzaria-milano,Pizzaria Milano Delivery,Rio de Janeiro/RJ,já carregada no SDR
+pizzaria-milano-2,🇮🇹 Pizzaria Milano 🍕,Nova Odessa/SP,Instagram não confirmado na fonte
+pizzaria-premium-2,Pizzaria Premium,Itabuna/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-prime,Pizzaria Prime,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-sao-paulo,Pizzaria São Paulo,a conferir,Instagram não confirmado na fonte
+pizzariamassa,CHURRASCARIA E PIZZARIA MASSA,a conferir,cidade não confirmada na fonte
+pizzariapremium,PIZZARIA PREMIUM,Pinheiro/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+prime-pizza,Prime Pizza,Limeira/SP,Instagram não confirmado na fonte
+prime-pizzaria,Prime Pizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+real-pizzaria-2,Real Pizzaria,Cariacica/ES,já carregada no SDR
+real-pizzas,Real Pizzas,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+roma-pizzaria-2,Roma Pizzaria,a conferir,Instagram não confirmado na fonte
+super-pizza,Super pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+top-pizza,TOP PIZZA 🍕,Caratinga/MG,Instagram não confirmado na fonte
+top-pizza-2,TOP PIZZA,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+top-pizzaria-2,Top pizzaria,a conferir,sem WhatsApp de celular do Brasil
+top-pizzas,Top pizzas,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+toscana-pizzaria,Toscana Pizzaria,Patrocínio Paulista/SP,Instagram não confirmado na fonte
+veneza-pizza,Veneza Pizza,a conferir,Instagram não confirmado na fonte
+veneza-pizzaria-2,Veneza Pizzaria,Guaramirim/SC,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+verona-pizza-2,VERONA PIZZA 🍕,a conferir,sem WhatsApp de celular do Brasil
+vesuvio-pizzaria,Vesúvio Pizzaria,a conferir,cidade não confirmada na fonte
+villa-pizza,VILLA PIZZA,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+villa-pizza-2,Villa pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+villapizzas,Villa Pizzas,Rio de Janeiro/RJ,já carregada no SDR
+bella-pizza-3,Bella Pizza Aju,Aracaju/SE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+bella-pizzaria-3,Bella Pizzaria,a conferir,sem WhatsApp de celular do Brasil
+bella-pizzaria-4,Bella campo,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+bellapizza,BellaPizza - Serra Sede,Serra/ES,Instagram não confirmado na fonte
+bellapizza-3,BellaPizza,a conferir,Instagram não confirmado na fonte
+big-pizza,Big Pizza,Vitória/ES,Instagram não confirmado na fonte
+bigpizza,Big Pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+bigpizzaria,BigPizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+blackpizza,Delboca,Mossoró/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+ciaopizza,Dentisthree,a conferir,sem WhatsApp de celular do Brasil
+delicias-pizzas,Delicias pizzas,a conferir,Instagram não confirmado na fonte
+deliciaspizzaria,Delícias Pizzaria,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+don-pizzas,Don Pizza's,Caucaia/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+dona-pizza,Dona Pizza,a conferir,Instagram não confirmado na fonte
+estacao-pizza,Estação Pizza,Caruaru/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+imperiopizza,Imperio Pizza,João Pessoa/PB,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+italiana-pizzaria-3,Italiana pizzaria,Sete Lagoas/MG,já carregada no SDR
+luapizzaria,luapizzaria,Erechim/RS,Instagram não confirmado na fonte
+maispizza,+Pizza,Goiânia/GO,já carregada no SDR
+mania-pizzaria,Mania Pizzaria,Monte Mor/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+mania-pizzas,Mania Pizzas,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+master-pizza-3,Máster pizza,a conferir,sem WhatsApp de celular do Brasil
+master-pizza-4,master pizza,a conferir,Instagram não confirmado na fonte
+master-pizzas-2,Master Pizzas,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mega-pizza,Mega Pizza,a conferir,sem WhatsApp de celular do Brasil
+mega-pizza-2,MEGA PIZZA 🍕,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mega-pizza-3,Mega Pizza Curado,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mega-pizza-4,Mega pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mega-pizzaria-2,Mega Pizzaria,Curitiba/PR,Instagram não confirmado na fonte
+mega-pizzaria-4,Mega Pizzaria (Jataí-GO),a conferir,já carregada no SDR
+mister-pizza,MISTER PIZZA,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+misterpizza,Mister Pizzas,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+misterpizza-3,Mister Pizza,a conferir,sem WhatsApp de celular do Brasil
+nobre-pizza,Nobre Pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+nobre-pizzaria,Nobre Pizzaria,Timon/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+nobrepizzas,NOBRE PIZZAS,a conferir,Instagram não confirmado na fonte
+nostra-pizza-3,Nostra Pizza,Aracaju/SE,já carregada no SDR
+paixao-pizza,Paixão Pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-bella,P'izzabella,a conferir,sem WhatsApp de celular do Brasil
+pizza-boa-2,Pizza boa,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-chama,PIZZA CHAMA,a conferir,Instagram não confirmado na fonte
+pizza-cia,Pizza & Cia,São Paulo/SP,Instagram não confirmado na fonte
+pizza-cia-2,PIZZA & CIA,Parnaíba/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-express,Pizza Express,Bacabal/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-forneria,Pizza Forneria,Ponta Porã/MS,Instagram não confirmado na fonte
+pizza-king,Pizza King Delivery,Nova Venécia/ES,Instagram não confirmado na fonte
+pizza-mania,Pizza Mania,Quixadá/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-mania-2,Pizza Mania,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-mania-3,FULL ANTOJO,a conferir,sem WhatsApp de celular do Brasil
+pizza-mania-4,Pizza mania,Duque de Caxias/RJ,Instagram não confirmado na fonte
+pizza-mar,Pizza Mar,a conferir,sem WhatsApp de celular do Brasil
+pizza-master-3,Pizza Máster,a conferir,sem WhatsApp de celular do Brasil
+pizza-mia-2,Pizza Mía,a conferir,sem WhatsApp de celular do Brasil
+pizza-point,PIZZA POINT,a conferir,sem WhatsApp de celular do Brasil
+pizza-premium,Pizza Premium,Belo Jardim/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-prime,Pizza Prime,Belém/PA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-real,Pizza Real,a conferir,sem WhatsApp de celular do Brasil
+pizzaria-central-4,Pizzaria Central,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-estrela,Pizzaria Estrela,a conferir,Instagram não confirmado na fonte
+pizzaria-estrela-2,Pizzaria Estrela,a conferir,Instagram não confirmado na fonte
+pizzaria-express-4,Pizzaria Express,a conferir,sem WhatsApp de celular do Brasil
+pizzaria-italia-3,Pizzaria Itália,São Paulo/SP,já carregada no SDR
+pizzaria-italia-4,Pizzaria Itália,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-mania,Pizzaria mania,Campinas/SP,Instagram não confirmado na fonte
+pizzaria-mania-2,PIZZARIA E HOT DOG,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-recanto,Pizzaria Recanto,Barra do Mendes/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzarianobre,Pizzaria Nobre,a conferir,Instagram não confirmado na fonte
+pizzariarecanto,Pizzaria Recanto,Itabira/MG,sem WhatsApp de celular do Brasil
+pizzas-gourmet,Pizzas Gourmet,a conferir,Instagram não confirmado na fonte
+pizzas-premium,pizzas premium,Pontes e Lacerda/MT,Instagram não confirmado na fonte
+pizzas-real,PIZZA´S REAL,a conferir,sem WhatsApp de celular do Brasil
+pizzas-toscana,PIZZAS TOSCANA,a conferir,sem WhatsApp de celular do Brasil
+point-pizzaria,POINT PIZZARIA,Ivinhema/MS,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+serrapizza,SERRA PIZZA,Campos Belos/GO,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+tropical-pizzaria-2,Imperio Pizzas,Cascavel/PR,Instagram não confirmado na fonte
+tropical-pizzas,Tropical Pizzas,a conferir,Instagram não confirmado na fonte
+tropicalpizza,TROPICAL PIZZA,a conferir,sem WhatsApp de celular do Brasil
+villa-pizza-3,VILLA PIZZA,a conferir,sem WhatsApp de celular do Brasil
+bella-pizza-contagem,Bella Pizza Contagem,Contagem/MG,Instagram não confirmado na fonte
+fornalha-pizzaria-5,Fornalha pizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mega-pizza-5,Mega Pizza,Caruaru/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+nostra-pizza-7,NOSTRA PIZZA,a conferir,sem WhatsApp de celular do Brasil
+pizzaria-imperio-5,Pizzaria Império,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-imperio-8,Pizzaria IMPÉRIO,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-rio,pizzaria rio,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-vitoria-3,Pizzaria Vitória,a conferir,Instagram não confirmado na fonte
+55d4a287-257c-4626-b138-642e4e845a49,World Pizza,Barra Velha/SC,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+abinael-pizzaria,Abinael Pizzaria,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+acaidera-8,AÇAIDERA CS (Pizzaria e Sorveteria),Livramento de Nossa Sra./BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+aempizza,AeM Pizzaria e Cia,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+afavorita-pizzaria-esfiharia,A Favorita Pizzaria & HAMBÚRGUERIA,Juazeiro do Norte/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+ahoradapizza,A HORA DA PIZZA,Aracaju/SE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+ale-pizza,Alê Pizza,João Pessoa/PB,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+alien-pizzas,Alien Pizzas,Jaboatão dos Guararapes/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+almeida-pizzaria,Almeida Pizzaria,Pres. Tancredo Neves/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+alphonsus-delivery,Alphonsus Lanchonete e Pizzaria,Belo Horizonte/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+artezanale-pizzaria,Pizzaria Artezanale,Canaã dos Carajás/PA,já carregada no SDR
+artus-pizzaria,Artu's pizzaria,Cariacica/ES,Instagram não confirmado na fonte
+barantellosrestaurante,Barantellos Almoço Pizzaria & Petiscaria,Extremoz/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+batore-pizzas-hot-food-delivery,🇮🇹BATORÉ PIZZAS CARDÁPIO🇮🇹,Ibiúna/SP,Instagram não confirmado na fonte
+bella-massa-pizza-e-calzone,Bella Massa Pizza e Calzone,Uberlândia/MG,sem WhatsApp de celular do Brasil
+bellapizzavilalaura,BELLA PIZZA,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+bendittos-pizzaria-delivery,Bendittos Pizzaria Delivery,Jaboatão dos Guararapes/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+beto-pizzas-2,BETO PIZZAS CNPJ n° 33.366.932/0001-01,Belo Horizonte/MG,sem WhatsApp de celular do Brasil
+binao,Pizzaria Do Binão,Serra/ES,Instagram não confirmado na fonte
+bomgosto,Bom gosto lanches e pizzas,Alvorada/RS,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+brumas-pizzaria,Brumas Pizzaria,Brumado/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+bruthus-burger,Bruthus Burger & Pizza,Canindé/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+bulldogpizzas,BULLDOG PIZZAS DELIVERY🛵🐶,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+campanella-pizza-bar,Campanella Pizza Bar CNPJ 32.891.131 0001-00,São Bernardo do Campo/SP,Instagram não confirmado na fonte
+cantina-pizzaria-artesanal,Cantina - Pizzaria Artesanal,a conferir,cidade não confirmada na fonte
+cantinho-da-pizza-15,Cantinho da Pizza,Fernando Prestes/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+cantinho-dapizza,Cantinho da Pizza,a conferir,Instagram não confirmado na fonte
+cariocax-pizzas-e-esfihas,Cariocax Pizzas e Esfihas (Unidade Santa Rosa de Viterbo),Santa Rosa de Viterbo/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+casa-das-pizzas-3,(CASA DAS PIZZAS)98319-9466,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+casadaesfihaepizzaria-bra,CASA DA ESFIHA & PIZZARIA,Franco da Rocha/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+casadasuse,Casa da Suse Pizzaria,Olímpia/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+casafornarepizzaria,Casa Fornare Pizzaria - (31)98299.-4909,Conceição do Mato Dentro/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+central-lanchonete-e-pizzaria,Central Lanchonete e Pizzaria,Serra/ES,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+chaledapizzarg,Chalé Da Pizza,a conferir,Instagram não confirmado na fonte
+choperiaepizzariasaporito-bra,Choperia e pizzaria Saporito,Alegrete/RS,Instagram não confirmado na fonte
+cia-da-pizza,Cia da Pizza,Cotia/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+cia-da-pizza-7,CIA DA PIZZA,Lagoa Santa/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+click-pizzas-2,clickpizzas43@gmail.com,Registro/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+costa-pizzas-lanches,Costa Pizzas & Lanches,Serrana/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+d-casa-pizzaria-itamaraca,"D"" CASA PIZZARIA ITAMARACÁ",Ilha de Itamaracá/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+d-menor,D' menor Restaurante e Pizzaria,a conferir,cidade não confirmada na fonte
+dannyspizza,dannyspizzas3@gmail.com,Itapevi/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+dcasapizzaria-2,D'CASAPIZZARIA,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+deepburguer,DEEP BURGUER E PIZZARIA,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+delivery-bom-paladar,Bom Paladar Delivery de Pizza,João Pessoa/PB,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+dgust-pizzas,𝗗'𝗚𝗨𝗦𝗧 𝗣𝗜𝗭𝗭𝗔𝗦,Araçaí/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+dialepizzaria,DIALLE PIZZARIA,Patrocínio Paulista/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+disk-acai-lanches-e-pizzas,"Disk AÇAÍ, Lanches e Pizzas",Serra/ES,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+dokas-pizzaria-2,Doka’S Pizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+domjoaopizzariaauriflama,Dom João Pizzaria,Auriflama/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+donabellapizzaria,Dona Bella Pizzaria,Piaçabuçu/AL,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+donna-oliva-pizzaria,Donna Oliva Pizzaria Delivery,Amparo/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+dpaula-pizzaria,Dpaula pizzaria,Floriano/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+dream-pizzaria,Dream Pizzaria,São Lourenço da Mata/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+dubai,Dubai Esfiharia e Pizzaria,Saquarema/RJ,Instagram não confirmado na fonte
+durzello,Durzello Pizzaria & Lanchonete,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+elsaborpizzaria,EL SABOR PIZZARIA,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+empire-pizza,Empire Pizza,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+emporio-da-pizza-2,Empório Da Pizza,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+esfiharia-e-pizzaria-egipcio,Esfiharia e Pizzaria Egípcio & Dois Corações,São Paulo/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+estacao-da-pizza-ap,Estação da Pizza,Santana/AP,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+express-grill,EXPRESS GRILL & PIZZARIA,a conferir,Instagram não confirmado na fonte
+festa-show-pizza,Festa Show Pizza,Ponta Grossa/PR,Instagram não confirmado na fonte
+finna-massa-2,FINNA MASSA PIZZARIA DELIVERY,Vespasiano/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+fogazza-pizza-frita,Fogazza Pizza Frita | Pizzaria,Campos dos Goytacazes/RJ,já carregada no SDR
+fornneriapizzas,FORNNERIA PIZZARIA E RESTAURANTE,Palmares/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+fp-burguers,FP Burguer’s e Pizzas🍔🍕🚀,Belém/PA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+fredspizzaepetisco,🍕😋 FRED'S PIZZA E PETISCO 🍕😋,Rio de Janeiro/RJ,sem WhatsApp de celular do Brasil
+gamas-pizzaria,Gama’s Pizzaria,São Francisco do Sul/SC,Instagram não confirmado na fonte
+giardinocoxm,GIARDINO - PIZZARIA & FORNERIA,Coxim/MS,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+giba-pizzas-cajueiro,GIBA PIZZAS - CAJUEIRO,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+gm-lanches,GM Lanchonete e Pizzaria,Luziânia/GO,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+gps-pizzaria,GPS PIZZARIA,Pres. Tancredo Neves/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+gran-sabor-pizzaria,Gran Sabor Pizzaria,Duque de Caxias/RJ,Instagram não confirmado na fonte
+hamburgeria-srsimpsons,Hamburgueria e Pizzaria Família Simpsons,Arapuá/MG,Instagram não confirmado na fonte
+heros-burguer-e-pizza,UND. AEROPORTO | HERO'S BURGUER E PIZZA,Teresina/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+housepizza,House Pizza,a conferir,cidade não confirmada na fonte
+https,Pizzaria Mega Pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+httpsgalatas-pizza-burguersolaclickmenu,Galatas Pizza Burguers,Matinha/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+httpspizzas-do-claudio,Pizza do Cláudio,Itaboraí/RJ,Instagram não confirmado na fonte
+httpsum-amor-de-pizza-2olaclickfromqrcode,Um Amor de Pizza,Santa Bárbara d'Oeste/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+ibraimpizzaria,Ibraim Pizzaria,Cataguases/MG,Instagram não confirmado na fonte
+iimperiopizza,PIZZARIA DELIVERY IMPERIO PIZZA,a conferir,cidade não confirmada na fonte
+imperio-das-pizzas-4,IMPÉRIO DAS PIZZAS Dias d´ávila,Dias d'Ávila/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+imperio-do-frango-pg,Império Do Frango - Pizzaria e Assados.,Praia Grande/SP,Instagram não confirmado na fonte
+imperios-pizza-e-burger,IMPÉRIOS PIZZA E BURGER,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+invictus-pizzaria,INVICTUS pizzaria,Abreu e Lima/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+jameslanche,James Lanche e Pizzaria,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+jarofis-pizzas,Jarofi's pizzas,Dois Vizinhos/PR,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+joabespizzasss,JOABE'S PIZZARIA 🍕,Monte Mor/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+joice-pizzas,Joice Pizzas,a conferir,Instagram não confirmado na fonte
+joka-refeicoes-e-pizzaria,Joka Refeições,São Luís/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+jpprimepizzariaelanches,j.P.Prime Pizzaria,a conferir,Instagram não confirmado na fonte
+ki-delicia-17,Ki-Delícia Hambúrguer & Pizzas,Imbé de Minas/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+kome-kome-pizzaria,Kome Kome Pizzaria,Belford Roxo/RJ,Instagram não confirmado na fonte
+l-arte-pizzaria-2,L` ARTE PIZZARIA,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+lanchonete-e-pizzaria-duda-mel,Lanchonete e Pizzaria Duda Mel,Rio de Janeiro/RJ,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+lapizza-stc,La Pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+lapizzadelivery-bra,LAPIZZADELIVERY,Curitiba/PR,Instagram não confirmado na fonte
+lavitoriasabor,Lá Vitória Sabor Restaurante ye Pizzaria,Vitória/ES,sem WhatsApp de celular do Brasil
+leonciolanchesepizzaria,Leôncio Lanches e Pizzaria🍔🍕,Teresina/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+leopizzaria,LEÓ PIZZARIA,Buriti dos Montes/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+llpizzaria,LLpizzaria,Igaci/AL,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+loucos-por-mini-pizza,Loucos por Pizzas,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+lume-pizzaria,Lumê Pizzaria,Teresina/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+magnificaspizzas,Magnífica's Pizzas,Capinópolis/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+maike-lanche-pizzaria,Maike Lanche & Pizzaria,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+manospizza,Mano's Pizza,Manaus/AM,já carregada no SDR
+marllon-souza,Pizzaria cunhas,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+marquitopizzaehamburgueres,Marquito Pizza Artesanal,Olinda/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+massimo-pizzas-artesanais,Massimo Pizzas Artesanais,a conferir,cidade não confirmada na fonte
+master-chef-pizzaria-2,Master Chef Pizzaria,Lago do Junco/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+master-maria-pizzaria,Master Maria Pizzaria,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+maximus-pizzaria-burgs,Maximus pizzaria & burgs,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+maxpizzariassa,Max Pizzaria,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+menurealpizza,Real Pizza,Igarassu/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mercattorestauranteepizzaria,Mercatto Pizzaria ''FAROL'',Maceió/AL,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mg-pizzaria,M&G Pizzaria 🍕,a conferir,Instagram não confirmado na fonte
+minipizzasdaisa,MINI PIZZA’s DA ISA,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mix-hamburgueria-e-pizzaria,Mix Hamburgueria e Pizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+mmpizzas,MM PIZZAS,a conferir,Instagram não confirmado na fonte
+mrpotato-2,Mr.Potato - PIZZARIA E BATATA RECHEADA,a conferir,cidade não confirmada na fonte
+muraisushi,Murai sushi & pizzaria,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+nostracasapizza,Nostra Casa,Jundiaí/SP,sem WhatsApp de celular do Brasil
+ocadapizza,Óca da Pizza,São José dos Pinhais/PR,Instagram não confirmado na fonte
+ohh-yes-pizzas-massas,Ohh! Yes Pizzas burguer & Massas,Contagem/MG,Instagram não confirmado na fonte
+orientalday,Oriental e Pizza Day,Maceió/AL,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+ouro-pizza,OURO PIZZA Sempre Quentinha e Crocante!,Imperatriz/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+padaria-nossa-padoca,PADARIA E PIZZARIA NOSSA PADOCA,São José da Lapa/MG,Instagram não confirmado na fonte
+padokapizzaria,Padoka Pizzaria,Montividiu/GO,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pampehannapizza,PAMPEHANNA-PIZZA,Tietê/SP,Instagram não confirmado na fonte
+pangeia-pizzaria,Pangeia Pizzaria Morrinhos,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+paoeciapadariaerestaurante,Pão & Cia Padaria e Restaurante E Pizzaria,Hortolândia/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+parada-da-pizza,Parada da Pizza,Barra Mansa/RJ,Instagram não confirmado na fonte
+paulo-pizzas-artesanais,Paulo Pizzas Artesanais,Oscar Bressane/SP,Instagram não confirmado na fonte
+pegalevepizzas,Pega Leve Pizzas,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+pensepizza,Pense pizza,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+piabapizzaria,PIABA PIZZARIA E RESTAURANTE,a conferir,já carregada no SDR
+pititas-pizzaria,PITITAS PIZZARIA,Bonito/MS,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizza-drive,Pizza Drive,Barra dos Coqueiros/SE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-gyn-delivery,Pizza gyn - Itatiaia,a conferir,cidade não confirmada na fonte
+pizza-na-garagem-2,Pizza Na Garagem,Baraúna/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizza-viterbo,Pizza viterbo,Santa Rosa de Viterbo/SP,Instagram não confirmado na fonte
+pizza-zon,"Pizza Zon - Sua Pizza, Suas Regras!",Campo Grande/MS,Instagram não confirmado na fonte
+pizzaalvo,Aqui o Padrão é Alto!,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzacheffnatal,PIZZA CHEFF 🔥,Natal/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzadi20,PIZZA DI20 SÃO MANUEL,São Manuel/SP,Instagram não confirmado na fonte
+pizzaebasta,Pizza & Basta!,Casa Branca/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaehamburgueria-lc,LC Pizzaria&Hamburgueria,Lagoa Santa/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzafamilyburgers,Pizza Family Burgers,Palmas/TO,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzahouse-2,PIZZA HOUSE (AQUIRAZ-CE),a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzalamoreesabores,L´amore & Sabores,Jacupiranga/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzamania-3,Pizza Mania Delivery,Serrinha dos Pintos/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaonzaira,Pizza On,Mauá/SP,Instagram não confirmado na fonte
+pizzapapaleguas,Pizzaria Papaléguas,219 Mauá/SP,Instagram não confirmado na fonte
+pizzapointdelivery,Pizza Point Delivery,Agudo/RS,Instagram não confirmado na fonte
+pizzaria-262,PIZZARIA 262,Vila Velha/ES,Instagram não confirmado na fonte
+pizzaria-9,DNapoly,Aracruz/ES,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-alenha,Pizzaria Á LENHA,Serra/ES,Instagram não confirmado na fonte
+pizzaria-alta-horas2,PIZZARIA ALTAS HORAS2,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+pizzaria-andrade,Pizzaria Andrade,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-atelie,pizzaria_atelie,Mesquita/RJ,Instagram não confirmado na fonte
+pizzaria-bonitense,Pizzaria Bonitense,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-capiche,PIZZARIA CAPICHE,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-capriccio,PIZZARIA CAPRICCIO,a conferir,cidade não confirmada na fonte
+pizzaria-carioca-2,Pizzaria Carioca 🍕☺️,Rio de Janeiro/RJ,já carregada no SDR
+pizzaria-chico,Pizzaria Chicó,Água Branca/AL,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-colinas-assis,Pizzaria Colinas Assis,Assis/SP,Instagram não confirmado na fonte
+pizzaria-da-jack-2,deliciasdajack9@gmail.com,São Lourenço da Mata/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-diamantina-delivery,"Pizzaria , batatas,e açaí",a conferir,já carregada no SDR
+pizzaria-do-bala,Pizzaria do Bala,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-do-gordao-2,ESTAÇÃO DO GORDÃO BRASILÂNDIA,São Paulo/SP,Instagram não confirmado na fonte
+pizzaria-do-petrucio,Pizzaria do Petrucio,Aracaju/SE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-do-rodrigo-3,PIZZARIA DO RODRIGO  🍔 🍟 🍕,Natal/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-don-capone,Pizzaria don Capone,Cachoeirinha/RS,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-donna-filial02,DONNA BRANCA PIZZARIA- Jabuti Eusébio.,Eusébio/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-dos-gemeos,Pizzaria dos Gêmeos,Viana/ES,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-dos-gemeos-2,Pizzaria Dos gêmeos,Brumado/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-e-hamburgueria-fornalha,Pizzaria e Hamburgueria FORNALHA,Francisco Beltrão/PR,Instagram não confirmado na fonte
+pizzaria-e-hamburgueria-novo-mundo,Pizzaria e hamburgueria  novo mundo,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+pizzaria-e-hamburgueria-sabor-carioca,Pizzaria e hamburgueria SABOR CARIOCA,Rio de Janeiro/RJ,já carregada no SDR
+pizzaria-esperanca,Pizzaria Esperança,Campos dos Goytacazes/RJ,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-fispel,Pizzaria Fispel❣️,São José dos Campos/SP,Instagram não confirmado na fonte
+pizzaria-fornao,Pizzaria Fornão,Novo Hamburgo/RS,já carregada no SDR
+pizzaria-freitas,Pizzaria Freitas,Jaíba/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-granato,Granato Pizzaria,Taubaté/SP,Instagram não confirmado na fonte
+pizzaria-hambugueria-planeta,Planeta Pizzaria e Hambugueria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-hobbi,Pizzaria Hobbi,a conferir,Instagram não confirmado na fonte
+pizzaria-kadoshi-2,Pizzaria Kadoshi - A Melhor da Região,Campo Grande/MS,já carregada no SDR
+pizzaria-la-giacobina,Pizzaria La Giacobina,São João do Polêsine/RS,Instagram não confirmado na fonte
+pizzaria-leoos,PIZZARIA LEOO’S,Barra do Piraí/RJ,Instagram não confirmado na fonte
+pizzaria-macerata,PIZZARIA MACERATA,São Paulo/SP,Instagram não confirmado na fonte
+pizzaria-maria-bonita,Pizzaria e restaurante Maria Bonita,Floriano/PI,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-nova-zumkeller,PIZZARIA NOVA ZUMKELLER,São Paulo/SP,sem WhatsApp de celular do Brasil
+pizzaria-ns-sabor-do-parque,Pizzaria NS - Sabor do Parque | Itu-SP,Itu/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-o-gordinho,Pizzaria O Gordinho,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-piuttosto,Pizzaria Piuttosto,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-q-delicia,PIZZARIA Q'DELICIA,São Miguel das Matas/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-realeza-2,Pizzaria Realeza 2,Embu das Artes/SP,Instagram não confirmado na fonte
+pizzaria-ricellys,Pizzaria Ricellys,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-sao-jorge,Pizzaria São Jorge,a conferir,cidade não confirmada na fonte
+pizzaria-sao-luis,Pizzaria São Luís,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-sao-luiz-2,Pizzaria São Luiz WS,Pacatuba/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-scarinatta,Pizzaria Scarinatta,Curitiba/PR,Instagram não confirmado na fonte
+pizzaria-soares-3,PIZZARIA SOARES2,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-soteropolitana,PIZZARIA SOTEROPOLITANA,São Paulo/SP,Instagram não confirmado na fonte
+pizzaria-surf,Pizzaria e Restaurante Surf,Serra/ES,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-velasco,Pizzaria Velasco,Macaé/RJ,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-vikings-marituba,RESTAURANTE&PIZZARIA VIKINGS,Marituba/PA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzaria-vila-lima-2,🔺Pizzaria Vila Lima🔺,Ibiúna/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzaria-vista-da-serra,Pizzaria vista da serra,a conferir,Instagram não confirmado na fonte
+pizzaria-vitoria-6,Pizzaria Vitória,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariaamerica-bra,PIZZARIA AMERICA,Vitória da Conquista/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariabrasao,Pizzaria Brasão,Jacareí/SP,já carregada no SDR
+pizzariadelphinus,DELPHINUS PIZZARIA,Maceió/AL,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariadivinosabor,Pizzaria e Sushi Divino Sabor,Santa Luzia do Pará/PA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariadoandreigarassu,Pizzaria do Andre Igarassu,Igarassu/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariadoandreitamaraca,Pizzariadoandre Itamaracá,Ilha de Itamaracá/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariadoandreitapissuma,pizzariadoandreitapissuma,Itapissuma/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariadocareca,Pizzaria do Careca,Lauro de Freitas/BA,já carregada no SDR
+pizzariadonnielli,Pizzaria Don Nielli,Itapevi/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzarianonamaria10,Nona Maria,Brasília/DF,Instagram não confirmado na fonte
+pizzariaparaiso,Pizzaria Paraíso,Livramento de Nossa Sra./BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariasanruan,Pizzaria andrade,Nossa Sra. do Socorro/SE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pizzariasilvasoficial,PIZZARIAECHURRASCARIASILVAS@CARDAPIODIGITAL.C,a conferir,Instagram não confirmado na fonte
+pizzariatemperodemae,Restaurante e Pizzaria Tempero de Mãe,Betim/MG,Instagram não confirmado na fonte
+pizzariatidigao,Pizzaria Tidigão,Petrópolis/RJ,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzas-la-famiglia,🍕Pizzas La Famiglia🍕,Itanhandu/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+pizzasdasgalaxias,Pizzas das Galáxias,Balneário Camboriú/SC,sem WhatsApp de celular do Brasil
+pizzazone,Pizzazone,Manaus/AM,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pj-pizzaria,PJ PIZZARIA,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+plane-pizza,Pizzas assadas e Pré Assadas.,Vila Velha/ES,Instagram não confirmado na fonte
+planeta-das-pizzas,Planeta das Pizzas,a conferir,Instagram não confirmado na fonte
+plano-b-pizzaria-2,Conde + Plano B + Presidente29,São Paulo/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+point-da-panqueca-e-pizzaria,POINT DA PANQUECA E PIZZARIA,Petrolina/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+point-da-pizza-6,POINT PIZZA  🍕,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+pomodoro,Pomodoro Pizzeria,Indaial/SC,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+ponto-da-esfiha-e-da-pizza-filial,Ponto da Esfiha e da Pizza Filial  Bom futuro,Fortaleza/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+ponto-da-pizza-2,"🍕PONTO DA PIZZA🍕19,90",Piraquara/PR,já carregada no SDR
+quattro-pizza-artesanal,Quattro Pizza Artesanal,Linhares/ES,já carregada no SDR
+queens-pizzaria,Queen's pizzaria,a conferir,Instagram não confirmado na fonte
+quero-mais-pizza-sul,QUERO MAIS PIZZA,Florianópolis/SC,Instagram não confirmado na fonte
+rafaellopizzaria,Rafaello Pizzaria,Tocos do Moji/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+ramon-lanches-pizzaria,Ramon Lanches,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+ramos-fauclandes,Umari Pizzas,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+rangow-pizzaria,RANGOW PIZZARIA,São Luís/MA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+ratatouille-delivery,Ratatouille Pizzaria Delivery,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+re-pizzaria-delivery,R&E PIZZARIA | DELIVERY,Itaitinga/CE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+realmasterpizzaria,Real Master Pizzaria 👑,São José de Ubá/RJ,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+recanto-da-pizza-7,Recanto da Pizza 🍕,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+requinte-petiscaria-pizzaria,Requinte Petiscaria & Pizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+restaurante-e-pizzaria-bem-estar,Restaurante e Pizzaria Bem Estar,Chopinzinho/PR,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+restaurante-e-pizzaria-vo-dulce,Pizzaria Vó Dulce,Jaraguá do Sul/SC,já carregada no SDR
+restaurante-flor-de-macaxeira,Flor de Macaxeira Restaurante e Pizzaria,Lauro de Freitas/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+restauranteculturanordestina,Pizzaria Cultura Nordestina,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+rildorestaurante,Restaurante e Pizzaria do Rildo,Dr. Ulysses/PR,Instagram não confirmado na fonte
+sabordailhacom,Sabor da Ilha Pizzaria,Florianópolis/SC,sem WhatsApp de celular do Brasil
+saborella-pizzaria,Saborella Pizzaria,a conferir,cidade não confirmada na fonte
+sabupizzaria,SABÚ PIZZARIA,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+sandupizza,SanduPizza,Barra de São Miguel/AL,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+schekinaspizzaseesfihas1,Schekinah pizzas esfihas,Jacareí/SP,Instagram não confirmado na fonte
+seja-bem-vindo,075pizzeria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+sessentona-pizzaria,Sessentona Pizzaria,Nova Friburgo/RJ,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+siena-forno-e-pizza,Siena Forno & Pizza,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+skenta-esfihas-diadema,Pizzaria Velozz,Mongaguá/SP,Instagram não confirmado na fonte
+sottilepizzaria,PIZZARIA SOTTILE,Salvador/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+speed-pizza,Speed's Pizza 🍕,São Paulo/SP,já carregada no SDR
+steak-house,HAMGUERGUERIA E PIZZARIA,a conferir,cidade não confirmada na fonte
+tap-e-burgue,Tap e Burgue | Pizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+thapajospizzaria,Thapajós Pizzaria,Canaã dos Carajás/PA,sem WhatsApp de celular do Brasil
+thiagao-pit-dog-hamburgueria,Thiagao pit dog burguer e pizza,Firminópolis/GO,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+tilu-lanches,Tilu Lanches e Pizzas,São Joaquim da Barra/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+tonny-restaurante-e-pizzaria,Tonny Restaurante e Pizzaria,Mossoró/RN,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+top-10-riviera,IMPÉRIO PIZZARIA,Cascavel/PR,Instagram não confirmado na fonte
+top-pop-pizza,TOP POP PIZZA,Recife/PE,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+tsaf-pizza,Tsaf Pizza,Lauro de Freitas/BA,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+tunnelpizzariaerestaurante-bra,TUNNEL RESTAURANTE E PIZZARIA,Teófilo Otoni/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+unopizzasburgers,Uno Pizzas Burgers,Santana de Parnaíba/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+upa-lanches-e-pizzas,Upa Lanches e Pizzas,Nilópolis/RJ,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+viellapizzaria,Viella pizzaria,Cuiabá/MT,Instagram não confirmado na fonte
+villaspizzariacba,Villas Pizzaria Cuiabá,Cuiabá/MT,já carregada no SDR
+vinhedos-pizzaria,Vinhedos Pizzaria,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+vita-pizzas-e-esfihas,Vita Pizza & Esfihas 🍕,a conferir,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+vuptpizzaria,Pizzaria Vupt,Anápolis/GO,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+whiskadao-pizzaria,Whiskadao Pizzaria,Dom Silvério/MG,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
+wil-pizza-artesanal,Wil Pizza Artesanal,Vilhena/RO,fora de Sul/Sudeste/Centro-Oeste (Nordeste/Norte já esgotados)
+zaccabene,Zaccabene Pizzaria e Pastelaria,Bebedouro/SP,cidade pequena ou negócio onde pizza é secundária; sem sinal de porte além do cardápio
