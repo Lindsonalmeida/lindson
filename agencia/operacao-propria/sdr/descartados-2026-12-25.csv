@@ -1,0 +1,27 @@
+id,nome,cidade,motivo
+ligeirinhopizzariadelivery,Ligeirinho Pizzaria Delivery,Juazeiro/BA,fora de Sul/Sudeste/Centro-Oeste
+pizzaria-do-bairro,Pizzaria do bairro,Jaboatão dos Guararapes/PE,fora de Sul/Sudeste/Centro-Oeste
+camisa10pizzaria,camisa 10,Serra/ES,Instagram da fonte (@camisa10_ft) não confirma ser da pizzaria
+ligapizza,Liga Pizza,Florianópolis/SC,Instagram da fonte (@italiacampeche) com outro nome; não confirmado
+casa-do-daniel,Casa Daniel Pizzaria,Padre Bernardo/GO,cidade pequena
+galvao-delivery,Galvão Delivery,Rio de Janeiro/RJ,não é pizzaria
+loukosporkombos,Loukos por Kombos,São José dos Pinhais/PR,não é pizzaria
+formaggiopizzaria,Formaggio Pizzaria,Porto Alegre/RS,Instagram não confirmado na fonte
+rota81,Rota 81,Porto Alegre/RS,Instagram não confirmado na fonte
+fatia-legal-pizzaria,Pizzaria Fatia Legal,Guarulhos/SP,Instagram não confirmado na fonte
+pizzaria-supper,Pizzaria Supper,Santo André/SP,Instagram não confirmado na fonte
+la-fratelli-pizzaria,La Fratelli Pizzaria,Guarulhos/SP,só telefone fixo
+pizzaria-lc,Pizzaria LC,São Paulo/SP,Instagram não confirmado na fonte
+gordao-pizza,Gordão Pizza Express,Campinas/SP,Instagram não confirmado na fonte
+aliccellapizzaria,Aliccella Pizzaria,São Paulo/SP,Instagram não confirmado na fonte
+pizzas-forli,Pizzas Forli,Belo Horizonte/MG,só telefone fixo
+pizzaria-somos-1,Pizzaria Somos 1,Belo Horizonte/MG,Instagram não confirmado na fonte
+4pizza,Four Pizza,Rio de Janeiro/RJ,Instagram não confirmado na fonte
+barbante,Barbante,Juiz de Fora/MG,Instagram não confirmado na fonte; pizza secundária
+seumadruga,Seu Madruga Pizzaria,Joinville/SC,já carregada no SDR
+tio-pila-pizzaria,Tio Pila Pizzaria,Curitiba/PR,já carregada no SDR
+audacia-pizzaria,Audácia Pizzaria,Belo Horizonte/MG,já carregada no SDR
+pizzaria-camargos,Pizzaria Camargos,Belo Horizonte/MG,já carregada no SDR
+nossapizzaadelivery,Nossa Pizza Delivery,Niterói/RJ,já carregada no SDR
+pizzaria-bom-sabor-6,Pizzaria Bom Sabor,Uberlândia/MG,já carregada no SDR
+linktree-goomer-cardapioweb-anota,Linktree / Goomer / Cardápio Web / Anota.ai,várias,fontes testadas: Linktree bloqueou (429); Goomer sem Instagram na página; Cardápio Web e Anota.ai só carregam por app (sem dado lido)
