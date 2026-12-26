@@ -1,0 +1,121 @@
+# Artes de alto padrão no estilo Photoshop
+
+> **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
+> **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
+> **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
+> **Volume:** 10 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
+> Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
+
+**Este guia não derruba nenhuma regra da casa.** Continua proibido montar foto que finge cena real com pessoa de verdade (pôr alguém num lugar, evento ou companhia onde não esteve). O que vale aqui: recorte da pessoa sobre **fundo gráfico** da arte, luz, cor, textura, texto e acabamento. As técnicas de cenário servem para cenas sem pessoa real.
+
+## 1. A ordem do trabalho
+1. **Ideia e hierarquia:** decida o que o olho vê primeiro, segundo e terceiro.
+2. **Fotos que combinam:** mesma direção e dureza de luz. Foto ruim escolhida no começo não tem conserto no fim.
+3. **Recorte** com máscara, nunca apagando a foto.
+4. **Posição e tamanho** (linha do horizonte, se houver chão).
+5. **Brilho → saturação → cor**, nessa ordem.
+6. **Sombra** (contato, projetada e no corpo).
+7. **Luz do fundo na pessoa** (contorno e ambiente).
+8. **Profundidade:** algo atrás, a pessoa no meio, algo desfocado na frente.
+9. **Texto e detalhes.**
+10. **Acabamento único por cima de tudo:** cor, contraste, nitidez e grão.
+
+## 2. Hierarquia (o que faz a arte comunicar)
+- **Gancho principal:** o elemento com mais contraste e leitura. Só um.
+- **Gancho secundário:** perto do principal, completa a ideia.
+- **Apoio:** data, nome, link, selo. Pequeno, mas legível no celular.
+- Cinco ferramentas para criar ordem: **contraste, tamanho, cor, espaço e direção**. Podem ser somadas.
+- Teste: olhe a arte por um segundo, bem pequena. O que você viu primeiro é o que devia ser visto?
+- Se tudo grita, nada aparece. No vídeo 6, a versão ruim tinha todos os elementos grandes, brigando. A correção foi um elemento enorme e a pessoa pequena, para dar escala.
+
+## 3. Recorte limpo
+- Seleção automática (Select Subject na nuvem) resolve o grosso. O resto é à mão, com pincel na máscara.
+- Em Select and Mask: subir o contraste (perto de 20%) e **encolher a borda** (Shift Edge negativo) para matar o contorno claro da foto antiga.
+- Ponha uma **cor sólida provisória** atrás para enxergar as falhas. Confira no claro e no escuro.
+- Cabelo: pincel de refino; se não sair, pintar fios com pincel próprio ou tingir a sobra com a cor do fundo (modo Color + Blend If).
+- Sobra de 1 pixel claro: filtro Minimum na máscara, valor pequeno.
+- Transforme em **objeto inteligente** antes de redimensionar. Prefira reduzir; ampliar borra.
+
+## 4. Encaixe de brilho e cor
+**Brilho.** Crie uma camada Preto e Branco por cima de tudo, só para conferir. Com Curves ou Levels preso à pessoa, iguale o preto mais escuro e o branco mais claro aos do fundo. Se convence em preto e branco, convence em cor. Na dúvida, um pouco escuro é melhor que um pouco claro. Use o modo Luminosity para não mexer na cor.
+
+**Saturação.** Compare com o fundo. Pessoa saturada demais denuncia a montagem. Existe a "máscara de saturação" (Selective Color: cores com preto em −100, neutros com preto em +100): claro = saturado, escuro = apagado.
+
+**Cor.** Dois caminhos:
+- Rápido: Curves, Alt + Auto, "Find Dark & Light Colors", colher a sombra e a luz **do fundo, perto da pessoa**; modo Color; opacidade perto de 70%. Não salvar como padrão.
+- Fino: canais do Curves. Oposto de vermelho é ciano, de verde é magenta, de azul é amarelo. Tire a cor que sobra puxando para a oposta.
+
+Longe = mais claro, com menos contraste, menos saturado e com a cor do céu. Perto = escuro e contrastado.
+
+## 5. Sombra
+- **Contato:** bem escura e fina onde a coisa toca o chão.
+- **Projetada:** segue a direção da luz, é mais dura perto do objeto e mais macia longe.
+- **Geral:** elipse muito desfocada na base, Multiply, perto de 20%.
+- **No corpo:** Curves escuro com máscara preta, pintando com pincel macio e fluxo baixo, só no lado oposto à luz.
+- A cor da sombra é colhida da cena. Preto puro parece falso.
+
+## 6. Luz (onde nasce o ar de cartaz)
+**Fundo com brilho atrás da pessoa (vídeo 10):**
+1. Fundo escuro puxado da cor da roupa ou da marca.
+2. Três toques de pincel macio, cada um menor e mais claro: cor média, clara, quase branca. Fluxo de 60 a 80%.
+3. Passe essa luz para a pessoa: cópia do fundo com desfoque perto de 150, em Screen, só na borda dela (máscara contraída 15 px e invertida). Outra cópia em Soft Light a 20%.
+4. Bloom: cópia de tudo com desfoque, Screen a 40%, só nas áreas de luz.
+
+**Luz de contorno (vídeos 5 e 9):** cor da luz do fundo, bem clara, pincel macio com **fluxo de 2 a 5%**, várias passadas, só no lado de onde a luz vem. Se todo o contorno brilha, virou adesivo.
+
+**Detalhe que vende (vídeo 5):** pontinho de luz da mesma cor nos olhos e na maçã do rosto.
+
+**Névoa:** cor clara com fluxo baixo entre a pessoa e o fundo, e um pouco na frente do ombro. Cola as camadas.
+
+## 7. Texto e cartaz
+- Fonte grande e pesada como parte do desenho, não legenda jogada em cima.
+- A pessoa pode cobrir um pedaço da letra ou sair da moldura. Isso dá profundidade. **Confira se a palavra continua legível.**
+- Detalhes pequenos (linhas, listas, números, ícones) enchem com intenção. Todos na mesma cor e no mesmo efeito.
+- Textura: grão, papel, metal em Multiply, borda gasta. Um toque de ruído **antes** do Threshold guarda mais detalhe na foto de alto contraste.
+- Placa ou botão: retângulo com textura presa e um fio mais claro na borda.
+
+## 8. Acabamento final
+Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligente e use o Camera Raw:
+- temperatura para um lado só (frio ou quente), sombras em uma cor e luzes na oposta, de leve;
+- textura e clareza perto de 20;
+- nitidez só nas bordas (Alt no controle Masking);
+- **grão perto de 10** em tudo. Quem desfoca o fundo perde o grão, e isso denuncia a montagem;
+- partículas em Screen, sempre fora do rosto.
+
+## 9. Cara de amador: recuse
+- Contorno claro em volta do recorte.
+- Luz da pessoa vindo de um lado e a do fundo de outro.
+- Pessoa sem sombra ou com sombra preta e dura.
+- Brilho igual em todo o contorno.
+- Nitidez e saturação no máximo.
+- Tudo grande, tudo no centro, tudo gritando.
+- Fundo liso de computador atrás de foto real, sem grão nenhum.
+- Elemento duplicado e só espelhado.
+
+## 10. No nosso jeito de produzir (HTML/Python, sem Photoshop)
+As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adaptação nossa, ainda **a testar** peça por peça):
+
+| Photoshop | HTML/CSS ou Python |
+|---|---|
+| Screen, Multiply, Soft Light, Color | `mix-blend-mode` |
+| Máscara | `mask-image` com PNG ou degradê |
+| Brilho em 3 camadas | três `radial-gradient` em Screen |
+| Luz de contorno | cópia do recorte na cor da luz, desfocada e mascarada num lado só |
+| Bloom | cópia da arte com `blur`, Screen a 40% |
+| Sombra de base | elipse com `blur` em Multiply |
+| Igualar brilho e cor | Curves por canal com Pillow/NumPy, antes do HTML |
+| Grão | ruído em PNG por cima, em Overlay, bem fraco |
+| Encolher a borda | erosão de 1 a 2 px no canal alfa |
+
+**Na marca do Lindson (preto e amarelo):** fundo preto com brilho amarelo em 3 camadas atrás dele; contorno amarelo de um lado só; manchete pesada passando por trás do ombro; link na placa amarela, sempre em evidência; grão leve em tudo. Pele natural: o amarelo fica na borda, nunca no rosto inteiro.
+
+## 11. Antes de dizer "pronto"
+- [ ] Vi a arte pequena: a ordem de leitura está certa?
+- [ ] Vi em preto e branco: pessoa e fundo têm o mesmo brilho?
+- [ ] Dei zoom no cabelo, nas mãos e nos ombros?
+- [ ] A luz vem de um lado só?
+- [ ] Tem sombra onde encosta?
+- [ ] O grão cobre foto, fundo e texto por igual?
+- [ ] Link e texto legíveis no celular?
+- [ ] Nenhuma cena falsa com pessoa real?
