@@ -3,7 +3,7 @@
 > **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
 > **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
 > **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
-> **Volume:** 10 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Volume:** 60 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
 > **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
 > Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
 
@@ -37,6 +37,12 @@
 - Sobra de 1 pixel claro: filtro Minimum na máscara, valor pequeno.
 - Transforme em **objeto inteligente** antes de redimensionar. Prefira reduzir; ampliar borra.
 
+**Quando o cabelo não sai (aulas de PHLEARN, Brendan Williams e PiXimperfect):**
+- **Canais:** duplicar o canal com mais contraste entre cabelo e fundo (quase sempre o azul), exagerar no Levels, virar seleção e usar só na região do cabelo.
+- **Franja clara:** cor sólida colhida do cabelo, presa à pessoa, com a máscara dela invertida. Tinge só a beirada.
+- **Cinza na máscara:** pincel em Overlay, branco nos fios e preto no fundo.
+- Fundo original muito cheio: pintar alguns fios novos é mais rápido que salvar os antigos.
+
 ## 4. Encaixe de brilho e cor
 **Brilho.** Crie uma camada Preto e Branco por cima de tudo, só para conferir. Com Curves ou Levels preso à pessoa, iguale o preto mais escuro e o branco mais claro aos do fundo. Se convence em preto e branco, convence em cor. Na dúvida, um pouco escuro é melhor que um pouco claro. Use o modo Luminosity para não mexer na cor.
 
@@ -55,6 +61,10 @@ Longe = mais claro, com menos contraste, menos saturado e com a cor do céu. Per
 - **No corpo:** Curves escuro com máscara preta, pintando com pincel macio e fluxo baixo, só no lado oposto à luz.
 - A cor da sombra é colhida da cena. Preto puro parece falso.
 
+**As três sombras que fazem o objeto pousar (PiXimperfect):** a longa, que desfoca e some com a distância; um reflexo leve, perto de 28%; e a de contato, fina e escura. Se só der tempo de fazer uma, faça a de contato.
+
+Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do lado oposto à luz **mais forte** da cena.
+
 ## 6. Luz (onde nasce o ar de cartaz)
 **Fundo com brilho atrás da pessoa (vídeo 10):**
 1. Fundo escuro puxado da cor da roupa ou da marca.
@@ -66,6 +76,12 @@ Longe = mais claro, com menos contraste, menos saturado e com a cor do céu. Per
 
 **Detalhe que vende (vídeo 5):** pontinho de luz da mesma cor nos olhos e na maçã do rosto.
 
+**Luz sem lavar a cor:** clarear com branco deixa a pele cinza. Use Exposure (ou a própria cor mais clara) e pinte também nariz, bochecha e ombro, não só a borda.
+
+**Brilho forte:** some quatro cópias desfocadas (perto de 5, 15, 115 e 300 px) em Screen, com o fundo já escurecido. Um desfoque só parece mancha.
+
+**Volume no rosto:** duas camadas de Curves, uma clara e uma escura, riscadas seguindo a luz que já existe e fundidas com feather perto de 60; grupo a 60% ou menos. Não muda traço nem tom de pele.
+
 **Névoa:** cor clara com fluxo baixo entre a pessoa e o fundo, e um pouco na frente do ombro. Cola as camadas.
 
 ## 7. Texto e cartaz
@@ -75,6 +91,20 @@ Longe = mais claro, com menos contraste, menos saturado e com a cor do céu. Per
 - Textura: grão, papel, metal em Multiply, borda gasta. Um toque de ruído **antes** do Threshold guarda mais detalhe na foto de alto contraste.
 - Placa ou botão: retângulo com textura presa e um fio mais claro na borda.
 
+**Tipografia em números (GraphiqVibe):**
+- Título 5 vezes maior que o texto; em cartaz pode chegar a 15, se o pequeno continuar legível.
+- Pule um peso da fonte: Regular com ExtraBold, não com Bold.
+- Uma fonte, no máximo duas. Um alinhamento só. Nenhuma palavra sozinha na última linha.
+- A forma da letra já passa sentimento. Saiba dizer por que escolheu aquela.
+
+**Texto atrás da pessoa:** só convence com a **sombra dela sobre a letra**. Escureça um pouco o fundo para o texto saltar. Variação: letra cheia atrás e só o contorno na frente.
+
+**Ouro sem Photoshop pesado (Texturelabs):** letra em tons de cinza com relevo e um mapa de cores de ouro por cima. Quem faz o reflexo são os cinzas.
+
+**Textura:** uma textura real, cinza e neutra, em Overlay, vale mais que vinte. Clara vai em Multiply, escura em Screen. Tem que combinar com o tema.
+
+**Modos de mescla, o que decorar:** Multiply some com o branco; Screen some com o preto; Overlay e Soft Light somem com o cinza médio; Color muda a cor sem mexer na luz.
+
 ## 8. Acabamento final
 Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligente e use o Camera Raw:
 - temperatura para um lado só (frio ou quente), sombras em uma cor e luzes na oposta, de leve;
@@ -82,6 +112,8 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 - nitidez só nas bordas (Alt no controle Masking);
 - **grão perto de 10** em tudo. Quem desfoca o fundo perde o grão, e isso denuncia a montagem;
 - partículas em Screen, sempre fora do rosto.
+
+**Cor em ordem (Ronnix):** contraste, meio-tom quente, sombra fria, depois cor por cor. Vibrance no lugar de Saturation. Todas as fotos da arte recebem o **mesmo** ajuste.
 
 ## 9. Cara de amador: recuse
 - Contorno claro em volta do recorte.
@@ -92,6 +124,17 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 - Tudo grande, tudo no centro, tudo gritando.
 - Fundo liso de computador atrás de foto real, sem grão nenhum.
 - Elemento duplicado e só espelhado.
+
+- Margem apertada, texto colado na borda.
+- Vermelho, amarelo ou azul puros espalhados em tudo. Prefira tons profundos e **um** destaque forte.
+- Sombra preta padrão do programa (use cinza ou a cor da cena, de 30 a 50%).
+- Vários efeitos somados porque o programa tem.
+
+**Composição que resolve quase tudo:** monte primeiro em preto, branco e cinza, sem foto. Se funciona assim, a foto só melhora. Assunto e vazio em 1/3 e 2/3, nunca metade a metade. Tudo na grade e **um** elemento saindo dela.
+
+**Arte que vende (Satori Graphics):** entrada (frase curta, maior contraste), prova logo ao lado (número ou imagem concreta) e ação isolada, com espaço em volta e uma cor só dela. É o lugar do nosso link.
+
+**Arte que circula (Carlo Productions):** uma história e uma foto. Pele em P&B e só a roupa em cor, um símbolo aceso atrás e poucas palavras.
 
 ## 10. No nosso jeito de produzir (HTML/Python, sem Photoshop)
 As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adaptação nossa, ainda **a testar** peça por peça):
@@ -107,6 +150,10 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 | Igualar brilho e cor | Curves por canal com Pillow/NumPy, antes do HTML |
 | Grão | ruído em PNG por cima, em Overlay, bem fraco |
 | Encolher a borda | erosão de 1 a 2 px no canal alfa |
+| Sombra da pessoa na letra | cópia preta do recorte, deslocada e com `blur`, mascarada pela letra |
+| Mapa de cores (ouro, duotone) | trocar cada cinza por uma cor com Pillow (`ImageOps.colorize`) ou NumPy |
+| Meio-tom | padrão de pontos somado à foto em cinza e corte seco no meio |
+| Tinta entrando no papel | `feDisplacementMap` do SVG, valor de 2 a 5 |
 
 **Na marca do Lindson (preto e amarelo):** fundo preto com brilho amarelo em 3 camadas atrás dele; contorno amarelo de um lado só; manchete pesada passando por trás do ombro; link na placa amarela, sempre em evidência; grão leve em tudo. Pele natural: o amarelo fica na borda, nunca no rosto inteiro.
 
@@ -119,3 +166,5 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] O grão cobre foto, fundo e texto por igual?
 - [ ] Link e texto legíveis no celular?
 - [ ] Nenhuma cena falsa com pessoa real?
+- [ ] A pessoa faz sombra na letra que passa atrás dela?
+- [ ] Tem margem confortável e um só destaque de cor?
