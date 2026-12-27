@@ -3,7 +3,7 @@
 > **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
 > **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
 > **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
-> **Volume:** 60 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Volume:** 70 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
 > **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
 > Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
 
@@ -54,6 +54,12 @@
 
 Longe = mais claro, com menos contraste, menos saturado e com a cor do céu. Perto = escuro e contrastado.
 
+**Perspectiva (tutvid), antes da cor.** Para objeto e produto em cenário:
+1. Ache a linha do horizonte do fundo.
+2. No objeto, prolongue duas retas que na vida real são paralelas (base e topo das rodas, tampa e base da caixa). Onde se cruzam é o ponto de fuga.
+3. Suba ou desça o objeto até esse ponto cair no horizonte. Depois só ande para os lados e redimensione **a partir do ponto de fuga**.
+4. Horizonte alto na foto = câmera olhando para baixo. Se os ângulos forem muito diferentes, troque a foto.
+
 ## 5. Sombra
 - **Contato:** bem escura e fina onde a coisa toca o chão.
 - **Projetada:** segue a direção da luz, é mais dura perto do objeto e mais macia longe.
@@ -82,6 +88,12 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 
 **Volume no rosto:** duas camadas de Curves, uma clara e uma escura, riscadas seguindo a luz que já existe e fundidas com feather perto de 60; grupo a 60% ou menos. Não muda traço nem tom de pele.
 
+**Luz do cenário que toca o assunto (PiXimperfect):** para cada luz forte atrás, acenda a borda vizinha. Curves preso ao recorte, **clareando as sombras** e puxando para a cor da luz; máscara preta e pincel com fluxo de 5 a 10%.
+
+**Borda no mesmo foco do fundo:** fundo desfocado com recorte afiado parece papel colado. Desfoque um pouco só a beirada; rosto e olhos ficam nítidos.
+
+**Vidro e líquido (Q28a):** separe a foto da garrafa em duas cópias, a dos escuros em Multiply e a dos claros em Screen, e o fundo aparece através dela. Uma versão desfocada do cenário dentro do vidro e reflexos de luz no chão completam. Na água, o reflexo tem que mostrar tudo o que está na margem.
+
 **Névoa:** cor clara com fluxo baixo entre a pessoa e o fundo, e um pouco na frente do ombro. Cola as camadas.
 
 ## 7. Texto e cartaz
@@ -103,6 +115,8 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 
 **Textura:** uma textura real, cinza e neutra, em Overlay, vale mais que vinte. Clara vai em Multiply, escura em Screen. Tem que combinar com o tema.
 
+**Colagem de papel (Texturelabs):** reduza a foto a 4 tons chapados e preencha cada tom com um papel ou recorte de revista diferente. Funciona com retrato de luz dramática e forma simples; foto cheia de detalhe vira confusão.
+
 **Modos de mescla, o que decorar:** Multiply some com o branco; Screen some com o preto; Overlay e Soft Light somem com o cinza médio; Color muda a cor sem mexer na luz.
 
 ## 8. Acabamento final
@@ -115,8 +129,16 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 
 **Cor em ordem (Ronnix):** contraste, meio-tom quente, sombra fria, depois cor por cor. Vibrance no lugar de Saturation. Todas as fotos da arte recebem o **mesmo** ajuste.
 
+**Pele fora do banho de cor (PHLEARN):** ao pintar sombras de azul ou verde, proteja a pele com uma máscara tirada do **canal vermelho**, que é onde ela aparece mais clara. Sai mais suave que a seleção por cor.
+
+**Tirar cor que sobrou:** camada com a cor da mancha, invertida, em modo Color, de 20 a 30%, só nas luzes ou só nas sombras.
+
+**Pausa:** saia da arte uns 10 minutos antes de aprovar a cor. O olho se acostuma com o exagero.
+
+**Pele sem virar porcelana (Brendan Williams):** a separação de frequência põe a textura numa camada e a cor em outra; suavize só a cor, em áreas pequenas, sem cruzar cabelo nem contorno. Na casa, use só para mancha de luz e brilho da foto. Não muda traço, idade nem tom de pele.
+
 ## 9. Cara de amador: recuse
-- Contorno claro em volta do recorte.
+- Contorno claro em volta do recorte (sobra da foto antiga). Traço branco grosso, de adesivo, em thumbnail é escolha de estilo; fio claro sem querer é defeito.
 - Luz da pessoa vindo de um lado e a do fundo de outro.
 - Pessoa sem sombra ou com sombra preta e dura.
 - Brilho igual em todo o contorno.
@@ -131,6 +153,12 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 - Vários efeitos somados porque o programa tem.
 
 **Composição que resolve quase tudo:** monte primeiro em preto, branco e cinza, sem foto. Se funciona assim, a foto só melhora. Assunto e vazio em 1/3 e 2/3, nunca metade a metade. Tudo na grade e **um** elemento saindo dela.
+
+**Cor em proporção (The Futur Academy):** 60% cor principal, 30% neutros, 10% destaque. Comece com duas cores e dois neutros. Se a arte funciona em tons de cinza, funciona em cor; vermelho sobre verde do mesmo brilho some.
+
+**Série de posts (GraphiqVibe):** antes de abrir o programa, junte cores, fontes, formas e texturas da marca, escreva o texto de cada post e rabisque os nove quadros lado a lado. Mesma margem e mesmo tamanho de título em todos; o elemento se repete, a posição muda.
+
+**Card político (Acesso Designer):** nome bem maior que o cargo, número dentro de um bloco próprio com a cor de destaque, faixa embaixo segurando o texto. Com três pessoas, a principal na frente e maior, as outras duas na mesma altura. Bandeira só como fundo, bem desfocada. Junte só quem é mesmo da chapa e autorizou.
 
 **Arte que vende (Satori Graphics):** entrada (frase curta, maior contraste), prova logo ao lado (número ou imagem concreta) e ação isolada, com espaço em volta e uma cor só dela. É o lugar do nosso link.
 
@@ -153,6 +181,10 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 | Sombra da pessoa na letra | cópia preta do recorte, deslocada e com `blur`, mascarada pela letra |
 | Mapa de cores (ouro, duotone) | trocar cada cinza por uma cor com Pillow (`ImageOps.colorize`) ou NumPy |
 | Meio-tom | padrão de pontos somado à foto em cinza e corte seco no meio |
+| Foto em 4 tons com papéis | quatro faixas de cinza com NumPy; cada faixa vira máscara de uma textura |
+| Proteger a pele na cor | máscara a partir do canal vermelho com Pillow |
+| Vidro transparente | duas cópias do recorte, uma em `multiply` e outra em `screen` |
+| Borda no foco do fundo | cópia do recorte com `blur` de 1 a 3 px, mascarada só na beirada |
 | Tinta entrando no papel | `feDisplacementMap` do SVG, valor de 2 a 5 |
 
 **Na marca do Lindson (preto e amarelo):** fundo preto com brilho amarelo em 3 camadas atrás dele; contorno amarelo de um lado só; manchete pesada passando por trás do ombro; link na placa amarela, sempre em evidência; grão leve em tudo. Pele natural: o amarelo fica na borda, nunca no rosto inteiro.
@@ -163,6 +195,8 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] Dei zoom no cabelo, nas mãos e nos ombros?
 - [ ] A luz vem de um lado só?
 - [ ] Tem sombra onde encosta?
+- [ ] Objeto em cenário: o ponto de fuga cai no horizonte do fundo?
+- [ ] A borda do recorte tem o mesmo foco do fundo?
 - [ ] O grão cobre foto, fundo e texto por igual?
 - [ ] Link e texto legíveis no celular?
 - [ ] Nenhuma cena falsa com pessoa real?
