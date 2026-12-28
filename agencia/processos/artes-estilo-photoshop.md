@@ -3,7 +3,7 @@
 > **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
 > **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
 > **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
-> **Volume:** 70 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Volume:** 80 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
 > **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
 > Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
 
@@ -94,6 +94,12 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 
 **Vidro e líquido (Q28a):** separe a foto da garrafa em duas cópias, a dos escuros em Multiply e a dos claros em Screen, e o fundo aparece através dela. Uma versão desfocada do cenário dentro do vidro e reflexos de luz no chão completam. Na água, o reflexo tem que mostrar tudo o que está na margem.
 
+**Duas luzes coloridas (Photoshop Aí):** foto que já tem luz nas duas laterais, sobre fundo escuro. De cada lado, um mapa de cor que vai do preto até a cor da luz, com máscara muito macia. Deixe o **centro do rosto na cor natural**, limpe a cor de cima dos olhos e repita as duas cores no fundo, em Overlay. Sem a cor no fundo, a pessoa parece colada.
+
+**Neon (Spoon Graphics):** miolo branco, tubo na cor, um brilho curto e um médio em Linear Dodge, e um terceiro enorme a 20%. Passe o tubo por trás da pessoa num ponto e pela frente em outro. A cor dele pega só nas **partes claras** dela, nunca nas sombras.
+
+**Raios de luz (Texturelabs):** forma preta na frente de uma mancha branca, fundo preto e desfoque radial repetido, em Screen. O centro do desfoque é de onde a luz sai: para vir de cima, ponha esse centro acima da arte. Uma cor só por cima junta tudo.
+
 **Névoa:** cor clara com fluxo baixo entre a pessoa e o fundo, e um pouco na frente do ombro. Cola as camadas.
 
 ## 7. Texto e cartaz
@@ -110,6 +116,12 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 - A forma da letra já passa sentimento. Saiba dizer por que escolheu aquela.
 
 **Texto atrás da pessoa:** só convence com a **sombra dela sobre a letra**. Escureça um pouco o fundo para o texto saltar. Variação: letra cheia atrás e só o contorno na frente.
+
+**Letra com cara de impressa (Bracken):** arredonde de leve os cantos, entorte a borda em duas escalas (uma onda larga e um tremor fino) e abra pequenas falhas por dentro. Compare com um impresso real ampliado. Se o efeito aparece de longe, passou do ponto.
+
+**Logo em tecido, bandeira ou parede (photoshopCAFE):** o mapa sai do canal com mais contraste, com um desfoque leve para tirar o grão. Força perto de 10; muito acima disso a borda serrilha. Incline a logo no ângulo da peça antes e termine em Multiply. Só para mockup de peça, nunca para pôr marca na roupa de pessoa real.
+
+**Cartaz bruto (DGH Graphic Design):** título gigante de borda gasta, fotos de tamanhos diferentes presas na grade (a larga ocupa duas colunas, o retrato uma) e um único efeito de pontos e papel sobre tudo. Iguale a luz das fotos **antes** do efeito. Preto e papel, com a cor guardada para um ou dois detalhes.
 
 **Ouro sem Photoshop pesado (Texturelabs):** letra em tons de cinza com relevo e um mapa de cores de ouro por cima. Quem faz o reflexo são os cinzas.
 
@@ -137,6 +149,17 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 
 **Pele sem virar porcelana (Brendan Williams):** a separação de frequência põe a textura numa camada e a cor em outra; suavize só a cor, em áreas pequenas, sem cruzar cabelo nem contorno. Na casa, use só para mancha de luz e brilho da foto. Não muda traço, idade nem tom de pele.
 
+**Comida que dá fome (tutvid):**
+1. Marque os defeitos numa camada de anotação antes de limpar. Assim nada escapa e você não limpa demais.
+2. Acerte o branco por algo branco de verdade: clara do ovo, prato, guardanapo.
+3. Aqueça **cada parte separada**, em Soft Light com máscara: pão e batata em laranja queimado, carne e bacon em vermelho. O branco fica sem cor nenhuma.
+4. Escureça as frestas entre as camadas do lanche e acenda só os brilhos que já existem.
+5. Lanche gorduroso pede tom escuro e rico; salada pede foto clara e leve.
+
+O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a porção do cliente.
+
+**Produto em movimento (Nour Art):** produto inclinado no ar, com a sombra solta embaixo. Faísca, fumaça e ingredientes seguem **a mesma direção** e apontam para ele. A sombra acompanha a forma da garrafa, com um fio de luz refletida na borda escura. Fundo quente com um toque da cor oposta no rótulo faz o produto saltar.
+
 ## 9. Cara de amador: recuse
 - Contorno claro em volta do recorte (sobra da foto antiga). Traço branco grosso, de adesivo, em thumbnail é escolha de estilo; fio claro sem querer é defeito.
 - Luz da pessoa vindo de um lado e a do fundo de outro.
@@ -154,9 +177,13 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 
 **Composição que resolve quase tudo:** monte primeiro em preto, branco e cinza, sem foto. Se funciona assim, a foto só melhora. Assunto e vazio em 1/3 e 2/3, nunca metade a metade. Tudo na grade e **um** elemento saindo dela.
 
+**Grade modular (Typefool):** 4 colunas por 8 linhas, vão igual nos dois sentidos e margem três vezes maior que o vão, com mais folga embaixo para o rodapé. Cada foto ou texto ocupa blocos inteiros. Rabisque várias opções pequenas em cima da grade antes de montar. Na dúvida, foto maior e texto menor.
+
 **Cor em proporção (The Futur Academy):** 60% cor principal, 30% neutros, 10% destaque. Comece com duas cores e dois neutros. Se a arte funciona em tons de cinza, funciona em cor; vermelho sobre verde do mesmo brilho some.
 
 **Série de posts (GraphiqVibe):** antes de abrir o programa, junte cores, fontes, formas e texturas da marca, escreva o texto de cada post e rabisque os nove quadros lado a lado. Mesma margem e mesmo tamanho de título em todos; o elemento se repete, a posição muda.
+
+**Carrossel que faz arrastar (GraphiqVibe):** cinco telas, uma tarefa em cada: gancho, promessa, explicação, emoção e pedido. Desenhe todas lado a lado. Uma foto **cortada na borda continua na tela seguinte**. Alterne a cor do fundo e mantenha grade e fontes. Se um lado pesa, ponha um pedaço menor da mesma foto no canto oposto. Na última, um pedido só, com espaço em volta.
 
 **Card político (Acesso Designer):** nome bem maior que o cargo, número dentro de um bloco próprio com a cor de destaque, faixa embaixo segurando o texto. Com três pessoas, a principal na frente e maior, as outras duas na mesma altura. Bandeira só como fundo, bem desfocada. Junte só quem é mesmo da chapa e autorizou.
 
@@ -186,6 +213,12 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 | Vidro transparente | duas cópias do recorte, uma em `multiply` e outra em `screen` |
 | Borda no foco do fundo | cópia do recorte com `blur` de 1 a 3 px, mascarada só na beirada |
 | Tinta entrando no papel | `feDisplacementMap` do SVG, valor de 2 a 5 |
+| Raios de luz | média de várias cópias ampliadas a partir do ponto de luz (Pillow/NumPy), em Screen |
+| Neon | miolo branco com três ou quatro `drop-shadow` na cor, do curto ao longo |
+| Duas luzes | duas cópias coloridas com `ImageOps.colorize`, cada uma com máscara em degradê de um lado |
+| Logo na dobra do tecido | deslocar cada ponto pelo cinza da foto desfocada (NumPy) e aplicar em `multiply` |
+| Grade modular | `display: grid` com 4 colunas, 8 linhas e `gap` fixo |
+| Foto que atravessa o carrossel | uma página larga (5 × 1080 px) fotografada inteira e cortada em cinco |
 
 **Na marca do Lindson (preto e amarelo):** fundo preto com brilho amarelo em 3 camadas atrás dele; contorno amarelo de um lado só; manchete pesada passando por trás do ombro; link na placa amarela, sempre em evidência; grão leve em tudo. Pele natural: o amarelo fica na borda, nunca no rosto inteiro.
 
@@ -201,4 +234,6 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] Link e texto legíveis no celular?
 - [ ] Nenhuma cena falsa com pessoa real?
 - [ ] A pessoa faz sombra na letra que passa atrás dela?
+- [ ] A cor da luz aparece também no fundo, e não só na pessoa?
+- [ ] Comida: o branco está branco e o produto é o mesmo que o cliente entrega?
 - [ ] Tem margem confortável e um só destaque de cor?
