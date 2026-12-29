@@ -3,7 +3,7 @@
 > **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
 > **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
 > **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
-> **Volume:** 80 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Volume:** 90 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
 > **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
 > Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
 
@@ -42,6 +42,8 @@
 - **Franja clara:** cor sólida colhida do cabelo, presa à pessoa, com a máscara dela invertida. Tinge só a beirada.
 - **Cinza na máscara:** pincel em Overlay, branco nos fios e preto no fundo.
 - Fundo original muito cheio: pintar alguns fios novos é mais rápido que salvar os antigos.
+
+**Sem recortar, pelo brilho (Blend If, Photoshop Training Channel):** dois cliques ao lado do nome da camada. O controle de cima esconde partes dela; o de baixo deixa o fundo passar na frente (nuvem cobrindo o objeto). Segure Alt para partir o controle ao meio e a passagem ficar macia. Para trocar um céu claro, use o canal azul.
 
 ## 4. Encaixe de brilho e cor
 **Brilho.** Crie uma camada Preto e Branco por cima de tudo, só para conferir. Com Curves ou Levels preso à pessoa, iguale o preto mais escuro e o branco mais claro aos do fundo. Se convence em preto e branco, convence em cor. Na dúvida, um pouco escuro é melhor que um pouco claro. Use o modo Luminosity para não mexer na cor.
@@ -102,6 +104,13 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 
 **Névoa:** cor clara com fluxo baixo entre a pessoa e o fundo, e um pouco na frente do ombro. Cola as camadas.
 
+**Dia virando noite (photoshopCAFE), para cenário sem pessoa real:** duas versões da mesma foto, uma azul e escura e outra quente e clara. Uma máscara acende a versão quente nesta ordem:
+1. a lâmpada e as janelas;
+2. a **poça de luz** no chão e na parede, com pincel macio a 60% (chão molhado pede borda mais dura);
+3. as beiradas viradas para a lâmpada, com pincel fino a 40%.
+
+**Fogo e brasa (Nemanja Sekulic):** foto de fogo em fundo preto, em Screen, com os pretos fechados no Levels para sumir o retângulo. Molde a chama na forma do objeto. Depois pinte a luz dela, em Color Dodge com opacidade baixa, no que está perto. Sem essa luz, o fogo parece figurinha. Textura nova sobre um objeto só ganha volume com uma cópia dele em preto e branco por cima, em Overlay.
+
 ## 7. Texto e cartaz
 - Fonte grande e pesada como parte do desenho, não legenda jogada em cima.
 - A pessoa pode cobrir um pedaço da letra ou sair da moldura. Isso dá profundidade. **Confira se a palavra continua legível.**
@@ -115,6 +124,13 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 - Uma fonte, no máximo duas. Um alinhamento só. Nenhuma palavra sozinha na última linha.
 - A forma da letra já passa sentimento. Saiba dizer por que escolheu aquela.
 
+**Espaço entre letras (Will Paterson):** título grande precisa de ajuste à mão, letra por letra.
+- O vão tem que **parecer** igual, não medir igual. Imagine água enchendo cada vão: a mesma quantidade em todos.
+- Letra redonda (O, C, G) chega mais perto da reta (H, I, N). Reta com reta fica mais solta.
+- Comece pelo pior par. Depois desfoque a palavra ou aperte os olhos: buraco e aperto aparecem na hora.
+
+**Título em bloco (Luiz Viana Designer):** palavra curta partida em duas ou três linhas bem pesadas, com uma linha manuscrita cruzando por cima. Só parta se der para ler de primeira.
+
 **Texto atrás da pessoa:** só convence com a **sombra dela sobre a letra**. Escureça um pouco o fundo para o texto saltar. Variação: letra cheia atrás e só o contorno na frente.
 
 **Letra com cara de impressa (Bracken):** arredonde de leve os cantos, entorte a borda em duas escalas (uma onda larga e um tremor fino) e abra pequenas falhas por dentro. Compare com um impresso real ampliado. Se o efeito aparece de longe, passou do ponto.
@@ -122,6 +138,10 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 **Logo em tecido, bandeira ou parede (photoshopCAFE):** o mapa sai do canal com mais contraste, com um desfoque leve para tirar o grão. Força perto de 10; muito acima disso a borda serrilha. Incline a logo no ângulo da peça antes e termine em Multiply. Só para mockup de peça, nunca para pôr marca na roupa de pessoa real.
 
 **Cartaz bruto (DGH Graphic Design):** título gigante de borda gasta, fotos de tamanhos diferentes presas na grade (a larga ocupa duas colunas, o retrato uma) e um único efeito de pontos e papel sobre tudo. Iguale a luz das fotos **antes** do efeito. Preto e papel, com a cor guardada para um ou dois detalhes.
+
+**Anúncio de revista antiga (Jesse Nyberg):** foto grande em cima, frase forte no pé dela, coluna de texto pequeno embaixo e produto no canto. Letras e linhas bem juntas (perto de −25). A frase é metade da arte: escreva antes de cuidar do acabamento. A textura é real: imprima pequeno, escaneie e amplie, ou ponha papel e fotocópia escaneados em Darken, perto de 70%.
+
+**Dupla exposição (PHLEARN):** silhueta escura em fundo claro e a segunda foto em Screen, que aparece só dentro da pessoa. As duas precisam de contraste forte; foto de luz espalhada vira mancha. A segunda foto conta o assunto (cidade, mapa, lavoura) e não pode parecer lugar onde a pessoa esteve.
 
 **Ouro sem Photoshop pesado (Texturelabs):** letra em tons de cinza com relevo e um mapa de cores de ouro por cima. Quem faz o reflexo são os cinzas.
 
@@ -148,6 +168,11 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 **Pausa:** saia da arte uns 10 minutos antes de aprovar a cor. O olho se acostuma com o exagero.
 
 **Pele sem virar porcelana (Brendan Williams):** a separação de frequência põe a textura numa camada e a cor em outra; suavize só a cor, em áreas pequenas, sem cruzar cabelo nem contorno. Na casa, use só para mancha de luz e brilho da foto. Não muda traço, idade nem tom de pele.
+
+**Pele com cor errada (PiXimperfect):** serve para tirar mancha de cor da foto, nunca para mudar o tom da pessoa.
+1. Tire primeiro o que sobra (verde, por exemplo), mirando só essa cor.
+2. Rosto e pescoço diferentes: monte um mapa de cor com a sombra e a luz **da própria pele**. Teste num risco; quando o risco sumir, está certo.
+3. Aplique na pele em modo Color, perto de 60%, sem pegar boca, olhos e bochecha. Um pouco de diferença é natural.
 
 **Comida que dá fome (tutvid):**
 1. Marque os defeitos numa camada de anotação antes de limpar. Assim nada escapa e você não limpa demais.
@@ -179,6 +204,8 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 
 **Grade modular (Typefool):** 4 colunas por 8 linhas, vão igual nos dois sentidos e margem três vezes maior que o vão, com mais folga embaixo para o rodapé. Cada foto ou texto ocupa blocos inteiros. Rabisque várias opções pequenas em cima da grade antes de montar. Na dúvida, foto maior e texto menor.
 
+**Vazio com função (Dans Le Gris):** o espaço em volta aponta para o assunto e dá peso a ele. Antes de encher um canto, pergunte se o vazio já trabalha. No melhor caso ele forma uma segunda imagem, como a colher dentro da ponta da caneta. Funciona com forma simples e poucas cores.
+
 **Cor em proporção (The Futur Academy):** 60% cor principal, 30% neutros, 10% destaque. Comece com duas cores e dois neutros. Se a arte funciona em tons de cinza, funciona em cor; vermelho sobre verde do mesmo brilho some.
 
 **Série de posts (GraphiqVibe):** antes de abrir o programa, junte cores, fontes, formas e texturas da marca, escreva o texto de cada post e rabisque os nove quadros lado a lado. Mesma margem e mesmo tamanho de título em todos; o elemento se repete, a posição muda.
@@ -186,6 +213,10 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 **Carrossel que faz arrastar (GraphiqVibe):** cinco telas, uma tarefa em cada: gancho, promessa, explicação, emoção e pedido. Desenhe todas lado a lado. Uma foto **cortada na borda continua na tela seguinte**. Alterne a cor do fundo e mantenha grade e fontes. Se um lado pesa, ponha um pedaço menor da mesma foto no canto oposto. Na última, um pedido só, com espaço em volta.
 
 **Card político (Acesso Designer):** nome bem maior que o cargo, número dentro de um bloco próprio com a cor de destaque, faixa embaixo segurando o texto. Com três pessoas, a principal na frente e maior, as outras duas na mesma altura. Bandeira só como fundo, bem desfocada. Junte só quem é mesmo da chapa e autorizou.
+
+**Post de imóvel (Gabriel Juste):** pessoa recortada, título em bloco sobre uma placa e a foto da casa bem fraca dentro das faixas do fundo. Uma letra do título, gigante e quase apagada, vira elemento de fundo. Mostre imóvel do padrão que o público compra. Junte ideias de várias referências, nunca o layout de uma só, e use foto autorizada.
+
+**Área segura no feed:** arte de 1080 × 1350. Aulas antigas mandam caber no quadrado do meio; a grade do perfil hoje é mais alta que larga e corta um pouco **as laterais**. Deixe pelo menos 60 px livres de cada lado e confira no celular.
 
 **Arte que vende (Satori Graphics):** entrada (frase curta, maior contraste), prova logo ao lado (número ou imagem concreta) e ação isolada, com espaço em volta e uma cor só dela. É o lugar do nosso link.
 
@@ -219,6 +250,11 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 | Logo na dobra do tecido | deslocar cada ponto pelo cinza da foto desfocada (NumPy) e aplicar em `multiply` |
 | Grade modular | `display: grid` com 4 colunas, 8 linhas e `gap` fixo |
 | Foto que atravessa o carrossel | uma página larga (5 × 1080 px) fotografada inteira e cortada em cinco |
+| Blend If | transparência calculada pelo brilho de cada ponto, com passagem macia (NumPy) |
+| Espaço entre letras | `letter-spacing: -0.025em` no título e um `span` com margem negativa nos pares ruins |
+| Dupla exposição | segunda foto com `mix-blend-mode: screen` sobre a silhueta |
+| Dia virando noite | duas versões da foto empilhadas; a quente com `mask-image` de `radial-gradient` em cada lâmpada |
+| Papel e fotocópia | textura escaneada em `mix-blend-mode: darken` |
 
 **Na marca do Lindson (preto e amarelo):** fundo preto com brilho amarelo em 3 camadas atrás dele; contorno amarelo de um lado só; manchete pesada passando por trás do ombro; link na placa amarela, sempre em evidência; grão leve em tudo. Pele natural: o amarelo fica na borda, nunca no rosto inteiro.
 
@@ -236,4 +272,5 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] A pessoa faz sombra na letra que passa atrás dela?
 - [ ] A cor da luz aparece também no fundo, e não só na pessoa?
 - [ ] Comida: o branco está branco e o produto é o mesmo que o cliente entrega?
+- [ ] Desfoquei o título: algum buraco ou aperto entre as letras?
 - [ ] Tem margem confortável e um só destaque de cor?
