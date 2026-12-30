@@ -3,7 +3,7 @@
 > **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
 > **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
 > **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
-> **Volume:** 90 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Volume:** 100 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
 > **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
 > Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
 
@@ -44,6 +44,11 @@
 - Fundo original muito cheio: pintar alguns fios novos é mais rápido que salvar os antigos.
 
 **Sem recortar, pelo brilho (Blend If, Photoshop Training Channel):** dois cliques ao lado do nome da camada. O controle de cima esconde partes dela; o de baixo deixa o fundo passar na frente (nuvem cobrindo o objeto). Segure Alt para partir o controle ao meio e a passagem ficar macia. Para trocar um céu claro, use o canal azul.
+
+**Foto pequena do cliente (Brendan Williams):** peça primeiro o arquivo original, sem passar pelo WhatsApp. Se não existir:
+1. Amplie até perto de 3000 px no lado maior (Image Size, Preserve Details 2.0), com redução de ruído perto de 50. No máximo, a pele vira plástico.
+2. Nitidez por High Pass em Overlay, perto de 40%.
+3. Use a pessoa pequena na arte. Ampliar suaviza o quadriculado, mas não cria detalhe que a foto não tem.
 
 ## 4. Encaixe de brilho e cor
 **Brilho.** Crie uma camada Preto e Branco por cima de tudo, só para conferir. Com Curves ou Levels preso à pessoa, iguale o preto mais escuro e o branco mais claro aos do fundo. Se convence em preto e branco, convence em cor. Na dúvida, um pouco escuro é melhor que um pouco claro. Use o modo Luminosity para não mexer na cor.
@@ -109,6 +114,12 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 2. a **poça de luz** no chão e na parede, com pincel macio a 60% (chão molhado pede borda mais dura);
 3. as beiradas viradas para a lâmpada, com pincel fino a 40%.
 
+**Água (Envato):** respingo fotografado em fundo preto, em Screen. Separe em vários pedaços e entorte cada um para **seguir a curva do produto**; nunca repita o mesmo desenho de gota. Para cena debaixo d'água, uma textura de água em preto e branco, desfocada, em Color Dodge, faz a luz ondulada no fundo.
+
+**Partículas saindo (Photoshop Tutorials):** duas cópias do objeto. A normal perde pedaços na borda; a outra, esticada para o lado, só aparece onde o pincel de partículas passa. Um lado só, tamanhos variados e pincel girado a cada toque. Use em produto ou objeto, não em pessoa real.
+
+**Rastro de velocidade (Game Changer Design):** cópia desfocada no caminho do movimento, saindo só **para trás**. Apague o rastro do rosto, da marca e da parte da frente. Serve para moto de entrega, carro e produto.
+
 **Fogo e brasa (Nemanja Sekulic):** foto de fogo em fundo preto, em Screen, com os pretos fechados no Levels para sumir o retângulo. Molde a chama na forma do objeto. Depois pinte a luz dela, em Color Dodge com opacidade baixa, no que está perto. Sem essa luz, o fogo parece figurinha. Textura nova sobre um objeto só ganha volume com uma cópia dele em preto e branco por cima, em Overlay.
 
 ## 7. Texto e cartaz
@@ -135,7 +146,14 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 
 **Letra com cara de impressa (Bracken):** arredonde de leve os cantos, entorte a borda em duas escalas (uma onda larga e um tremor fino) e abra pequenas falhas por dentro. Compare com um impresso real ampliado. Se o efeito aparece de longe, passou do ponto.
 
-**Logo em tecido, bandeira ou parede (photoshopCAFE):** o mapa sai do canal com mais contraste, com um desfoque leve para tirar o grão. Força perto de 10; muito acima disso a borda serrilha. Incline a logo no ângulo da peça antes e termine em Multiply. Só para mockup de peça, nunca para pôr marca na roupa de pessoa real.
+**Arte em tecido, sacola, bandeira ou parede (PiXimperfect e photoshopCAFE):**
+1. **Base neutra:** tire perto de 60% da cor do material, senão ela suja a arte.
+2. **Dobra:** mapa tirado do canal com mais contraste, com desfoque leve. Força perto de 4 em pano quase liso e de 10 em pano com dobra; muito acima disso a borda serrilha. Incline a arte no ângulo da peça antes.
+3. **Duas cópias da arte:** uma em Multiply, para as sombras, e outra em Screen, só nas partes claras do material. Só com Multiply, o brilho do pano some.
+4. **Desfoque de 0,5 a 1 px:** impresso nunca é tão nítido quanto o arquivo.
+5. **Menos cor nas sombras** e pretos da arte um pouco mais claros.
+
+Só para mockup de peça, nunca para pôr marca na roupa de pessoa real.
 
 **Cartaz bruto (DGH Graphic Design):** título gigante de borda gasta, fotos de tamanhos diferentes presas na grade (a larga ocupa duas colunas, o retrato uma) e um único efeito de pontos e papel sobre tudo. Iguale a luz das fotos **antes** do efeito. Preto e papel, com a cor guardada para um ou dois detalhes.
 
@@ -148,6 +166,10 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 **Textura:** uma textura real, cinza e neutra, em Overlay, vale mais que vinte. Clara vai em Multiply, escura em Screen. Tem que combinar com o tema.
 
 **Colagem de papel (Texturelabs):** reduza a foto a 4 tons chapados e preencha cada tom com um papel ou recorte de revista diferente. Funciona com retrato de luz dramática e forma simples; foto cheia de detalhe vira confusão.
+
+**Papel rasgado (Spoon Graphics):** uma faixa rasgada no meio da foto mostra outra imagem, ou a mesma em cor com o resto em preto e branco. A borda é papel de verdade, escaneado. Sombra perto de 20 px, em Overlay a 50%, caindo para dentro do rasgo. Alinhe a foto de baixo com a de cima. Com pessoa real, só a versão da mesma foto.
+
+**Vidro canelado (Learn Creative):** foto inteira distorcida, em cinza e com grão, e uma faixa vertical nítida e em cor no ponto principal. O olho vai direto para a faixa. Frase curta ao lado, no vazio.
 
 **Modos de mescla, o que decorar:** Multiply some com o branco; Screen some com o preto; Overlay e Soft Light somem com o cinza médio; Color muda a cor sem mexer na luz.
 
@@ -183,6 +205,8 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 
 O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a porção do cliente.
 
+**Arte de pizzaria (PSD Flyer IA):** três cores tiradas do próprio tema, e tudo o que entra (fundo, roupa, folhas soltas) puxa para elas. A pizza vem na frente, maior que a pessoa. Se a fatia da mão e a pizza da mesa forem diferentes, dá para notar: use a mesma, sempre a do cliente. Folha e tomate soltos ganham desfoques diferentes, para dar profundidade. Erro a evitar: preço, título e contato pequenos.
+
 **Produto em movimento (Nour Art):** produto inclinado no ar, com a sombra solta embaixo. Faísca, fumaça e ingredientes seguem **a mesma direção** e apontam para ele. A sombra acompanha a forma da garrafa, com um fio de luz refletida na borda escura. Fundo quente com um toque da cor oposta no rótulo faz o produto saltar.
 
 ## 9. Cara de amador: recuse
@@ -204,6 +228,8 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 
 **Grade modular (Typefool):** 4 colunas por 8 linhas, vão igual nos dois sentidos e margem três vezes maior que o vão, com mais folga embaixo para o rodapé. Cada foto ou texto ocupa blocos inteiros. Rabisque várias opções pequenas em cima da grade antes de montar. Na dúvida, foto maior e texto menor.
 
+**Estilo suíço (Kittl):** a letra é a imagem. Fonte sem serifa enorme, tudo na grade, peso jogado para um lado, preto, branco e **uma** cor. Foto só se for muito boa. Pergunte de cada elemento: soma ou tira? É o caminho mais seguro quando o cliente não tem foto que preste.
+
 **Vazio com função (Dans Le Gris):** o espaço em volta aponta para o assunto e dá peso a ele. Antes de encher um canto, pergunte se o vazio já trabalha. No melhor caso ele forma uma segunda imagem, como a colher dentro da ponta da caneta. Funciona com forma simples e poucas cores.
 
 **Cor em proporção (The Futur Academy):** 60% cor principal, 30% neutros, 10% destaque. Comece com duas cores e dois neutros. Se a arte funciona em tons de cinza, funciona em cor; vermelho sobre verde do mesmo brilho some.
@@ -213,6 +239,12 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 **Carrossel que faz arrastar (GraphiqVibe):** cinco telas, uma tarefa em cada: gancho, promessa, explicação, emoção e pedido. Desenhe todas lado a lado. Uma foto **cortada na borda continua na tela seguinte**. Alterne a cor do fundo e mantenha grade e fontes. Se um lado pesa, ponha um pedaço menor da mesma foto no canto oposto. Na última, um pedido só, com espaço em volta.
 
 **Card político (Acesso Designer):** nome bem maior que o cargo, número dentro de um bloco próprio com a cor de destaque, faixa embaixo segurando o texto. Com três pessoas, a principal na frente e maior, as outras duas na mesma altura. Bandeira só como fundo, bem desfocada. Junte só quem é mesmo da chapa e autorizou.
+
+**Santinho impresso (Alisson Pawilak):** 7 × 10 cm, 300 dpi, CMYK.
+- Frente: foto, nome forte e cada algarismo do número dentro de um quadrado branco.
+- Verso: colinha com foto, nome e número de cada cargo, na ordem da urna.
+- Letra nunca abaixo de 8 pontos e texto longe da borda. Converta as fontes em curvas e mande em PDF/X.
+- A aula não cobre, mas confira: 3 mm de sangria com a gráfica, e os dados obrigatórios do impresso (CNPJ ou CPF, tiragem, vice, partido) com o jurídico da campanha.
 
 **Post de imóvel (Gabriel Juste):** pessoa recortada, título em bloco sobre uma placa e a foto da casa bem fraca dentro das faixas do fundo. Uma letra do título, gigante e quase apagada, vira elemento de fundo. Mostre imóvel do padrão que o público compra. Junte ideias de várias referências, nunca o layout de uma só, e use foto autorizada.
 
@@ -247,6 +279,11 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 | Raios de luz | média de várias cópias ampliadas a partir do ponto de luz (Pillow/NumPy), em Screen |
 | Neon | miolo branco com três ou quatro `drop-shadow` na cor, do curto ao longo |
 | Duas luzes | duas cópias coloridas com `ImageOps.colorize`, cada uma com máscara em degradê de um lado |
+| Arte em sacola ou caixa | a mesma arte duas vezes: `multiply`, e `screen` com máscara tirada das partes claras da foto |
+| Papel rasgado | PNG de papel escaneado com `drop-shadow`, e `mask-image` na foto de baixo |
+| Vidro canelado | tiras verticais da foto, cada uma comprimida ou deslocada (NumPy), com ruído; faixa nítida por cima |
+| Rastro de velocidade | média de várias cópias deslocadas na mesma direção (NumPy), com máscara no rosto e na marca |
+| Ampliar foto pequena | Pillow com `LANCZOS` e depois `UnsharpMask` fraco |
 | Logo na dobra do tecido | deslocar cada ponto pelo cinza da foto desfocada (NumPy) e aplicar em `multiply` |
 | Grade modular | `display: grid` com 4 colunas, 8 linhas e `gap` fixo |
 | Foto que atravessa o carrossel | uma página larga (5 × 1080 px) fotografada inteira e cortada em cinco |
@@ -273,4 +310,6 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] A cor da luz aparece também no fundo, e não só na pessoa?
 - [ ] Comida: o branco está branco e o produto é o mesmo que o cliente entrega?
 - [ ] Desfoquei o título: algum buraco ou aperto entre as letras?
+- [ ] Mockup: a arte tem sombra **e** brilho do material?
+- [ ] Impresso: letra de 8 pontos ou mais, sangria e fontes em curvas?
 - [ ] Tem margem confortável e um só destaque de cor?
