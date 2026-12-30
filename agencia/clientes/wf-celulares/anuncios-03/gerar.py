@@ -17,7 +17,7 @@ GRAD = lambda t: f'<span style="background:{TG};-webkit-background-clip:text;col
 VIDRO = 'background:rgba(255,255,255,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.16)'
 selo = lambda t: f'<span style="display:inline-block;{VIDRO};border-radius:40px;padding:14px 28px;font:400 24px Inter;color:{BRANCO};margin:0 10px 12px 0">{t}</span>'
 MARCA = f'<div style="display:flex;align-items:center;gap:14px">{g.sim_bm(64)}<span style="font:500 24px Inter;color:{BRANCO};letter-spacing:-.01em">WF Celulares</span></div>'
-ZAP = f'<div style="font:300 24px Inter;color:{PRATA};letter-spacing:.02em">WhatsApp (98) 98827-1882</div>'
+ZAP = f'<div style="font:300 24px Inter;color:{PRATA};letter-spacing:.02em">WhatsApp (98) 9120-8085</div>'
 ILU = lambda pos='right:30px;top:28px': f'<div style="position:absolute;{pos};font:300 14px Inter;color:#6e6e73">Imagem ilustrativa · Apple Newsroom</div>'
 def preco(v, t=120, al='left'):
     r, c = v.split(',')
