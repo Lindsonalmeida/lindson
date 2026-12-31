@@ -3,7 +3,7 @@
 > **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
 > **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
 > **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
-> **Volume:** 100 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Volume:** 110 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
 > **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
 > Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
 
@@ -21,6 +21,11 @@
 9. **Texto e detalhes.**
 10. **Acabamento único por cima de tudo:** cor, contraste, nitidez e grão.
 
+**Três travas para não se perder (Texturelabs):** arte com muita camada desanda rápido.
+- Até a hora da cor final, use só os modos Normal e Screen (e Multiply nas sombras).
+- Escolha **um** elemento para separar os planos (fumaça, brilho ou névoa) e repita só ele, em tamanhos diferentes.
+- Travou? Desligue as camadas uma a uma. Quase sempre é uma só que está sobrando.
+
 ## 2. Hierarquia (o que faz a arte comunicar)
 - **Gancho principal:** o elemento com mais contraste e leitura. Só um.
 - **Gancho secundário:** perto do principal, completa a ideia.
@@ -35,6 +40,7 @@
 - Ponha uma **cor sólida provisória** atrás para enxergar as falhas. Confira no claro e no escuro.
 - Cabelo: pincel de refino; se não sair, pintar fios com pincel próprio ou tingir a sobra com a cor do fundo (modo Color + Blend If).
 - Sobra de 1 pixel claro: filtro Minimum na máscara, valor pequeno.
+- Fio claro que some só se comer a borda: faça o contrário (Texturelabs). Deixe a máscara quieta e **empurre a cor de dentro para fora**: selecione uma faixa de 5 px na beirada da foto e passe o Minimum perto de 3, ou carimbe a cor vizinha. Guarda dedo, orelha e fio de cabelo.
 - Transforme em **objeto inteligente** antes de redimensionar. Prefira reduzir; ampliar borra.
 
 **Quando o cabelo não sai (aulas de PHLEARN, Brendan Williams e PiXimperfect):**
@@ -60,6 +66,15 @@
 - Fino: canais do Curves. Oposto de vermelho é ciano, de verde é magenta, de azul é amarelo. Tire a cor que sobra puxando para a oposta.
 
 Longe = mais claro, com menos contraste, menos saturado e com a cor do céu. Perto = escuro e contrastado.
+
+**O céu manda (Nour Art):** em cenário, acerte primeiro a cor do céu ou da luz principal e só depois encaixe o resto, um plano por vez. Sol baixo pede luz quente e sombra fria em **todas** as camadas.
+
+**Trocar a cor de um produto ou peça (PiXimperfect):**
+- **Já tem cor:** Hue/Saturation mirando só aquela cor. Se ela for parecida com a pele, máscara antes.
+- **É branco:** cor sólida em Multiply; as dobras continuam.
+- **Branco para preto, ou preto para branco:** primeiro o brilho, com Curves, depois a cor. Guarde um pouco de luz nas partes claras, senão vira mancha chapada. O recorte tem que ser perfeito.
+
+Serve para mostrar as cores que o cliente vende mesmo. Não anuncie cor que não existe.
 
 **Perspectiva (tutvid), antes da cor.** Para objeto e produto em cenário:
 1. Ache a linha do horizonte do fundo.
@@ -116,6 +131,13 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 
 **Água (Envato):** respingo fotografado em fundo preto, em Screen. Separe em vários pedaços e entorte cada um para **seguir a curva do produto**; nunca repita o mesmo desenho de gota. Para cena debaixo d'água, uma textura de água em preto e branco, desfocada, em Color Dodge, faz a luz ondulada no fundo.
 
+**Chuva e chão molhado (Spoon Graphics), para rua sem pessoa real:** o chão convence mais que os pingos.
+1. Copie a cena, vire de cabeça para baixo e ponha no chão em Color Dodge, com desfoque perto de 4 px.
+2. Abra falhas nesse reflexo com uma textura de nuvem achatada: são as poças.
+3. Chuva em três camadas de ruído borrado na mesma direção, em Screen: miúda e curta ao longe, grande e comprida perto. Apague pedaços para não ficar uniforme.
+
+Funciona em foto noturna, com luzes acesas.
+
 **Partículas saindo (Photoshop Tutorials):** duas cópias do objeto. A normal perde pedaços na borda; a outra, esticada para o lado, só aparece onde o pincel de partículas passa. Um lado só, tamanhos variados e pincel girado a cada toque. Use em produto ou objeto, não em pessoa real.
 
 **Rastro de velocidade (Game Changer Design):** cópia desfocada no caminho do movimento, saindo só **para trás**. Apague o rastro do rosto, da marca e da parte da frente. Serve para moto de entrega, carro e produto.
@@ -135,6 +157,12 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 - Uma fonte, no máximo duas. Um alinhamento só. Nenhuma palavra sozinha na última linha.
 - A forma da letra já passa sentimento. Saiba dizer por que escolheu aquela.
 
+**Duas fontes que combinam (Kittl):** têm que ser bem diferentes; parecidas brigam.
+- Pares seguros: com serifa e sem serifa; larga e pesada com manuscrita fina; a mesma fonte em dois pesos.
+- Em nome e subtítulo, comece com a segunda linha em um terço da primeira. Isso não muda a regra do título 5 vezes maior que o texto corrido.
+- As duas linhas não devem terminar com a mesma largura por acaso: ou a de baixo fica claramente mais curta, ou o bloco é alinhado de propósito.
+- Subtítulo fino e pequeno melhora com as letras mais abertas.
+
 **Espaço entre letras (Will Paterson):** título grande precisa de ajuste à mão, letra por letra.
 - O vão tem que **parecer** igual, não medir igual. Imagine água enchendo cada vão: a mesma quantidade em todos.
 - Letra redonda (O, C, G) chega mais perto da reta (H, I, N). Reta com reta fica mais solta.
@@ -145,6 +173,8 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 **Texto atrás da pessoa:** só convence com a **sombra dela sobre a letra**. Escureça um pouco o fundo para o texto saltar. Variação: letra cheia atrás e só o contorno na frente.
 
 **Letra com cara de impressa (Bracken):** arredonde de leve os cantos, entorte a borda em duas escalas (uma onda larga e um tremor fino) e abra pequenas falhas por dentro. Compare com um impresso real ampliado. Se o efeito aparece de longe, passou do ponto.
+
+**Impresso antigo de poucas cores (Spoon Graphics):** três cores e papel, nada mais. Separe **cada cor numa camada**, entorte a borda, abra falhas de tinta e desloque uma delas alguns pontos, para aparecer um fio de papel no encontro. Aqui, letra esticada para encher a linha é permitida; fora desse estilo, não.
 
 **Arte em tecido, sacola, bandeira ou parede (PiXimperfect e photoshopCAFE):**
 1. **Base neutra:** tire perto de 60% da cor do material, senão ela suja a arte.
@@ -168,6 +198,8 @@ Só para mockup de peça, nunca para pôr marca na roupa de pessoa real.
 **Colagem de papel (Texturelabs):** reduza a foto a 4 tons chapados e preencha cada tom com um papel ou recorte de revista diferente. Funciona com retrato de luz dramática e forma simples; foto cheia de detalhe vira confusão.
 
 **Papel rasgado (Spoon Graphics):** uma faixa rasgada no meio da foto mostra outra imagem, ou a mesma em cor com o resto em preto e branco. A borda é papel de verdade, escaneado. Sombra perto de 20 px, em Overlay a 50%, caindo para dentro do rasgo. Alinhe a foto de baixo com a de cima. Com pessoa real, só a versão da mesma foto.
+
+**Recorte de tesoura (iamrealism):** a mesma forma em três camadas: a foto, um fio de papel cinza-claro um pouco maior e torto, e uma sombra cinza-escura, desfocada e deslocada uns 3 px. Grão só no pedaço e pretos mais claros nele. Corte com retas, como tesoura de verdade. Serve para destacar um detalhe da própria foto.
 
 **Vidro canelado (Learn Creative):** foto inteira distorcida, em cinza e com grão, e uma faixa vertical nítida e em cor no ponto principal. O olho vai direto para a faixa. Frase curta ao lado, no vazio.
 
@@ -205,6 +237,15 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 
 O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a porção do cliente.
 
+**Lanche em cima da mesa (Multiforme Academy):** escolha fotos que já tenham a mesma cor e a mesma luz; isso poupa metade do ajuste. Faça sombra em **cada** encosto (lanche na tábua, tábua na mesa) e escureça a lateral da tábua que não recebe luz. Título em duas linhas da mesma largura, com o lanche cobrindo só o pé das letras. Batata ou folha borrada na frente dá profundidade.
+
+**Cardápio e folheto de comida (Brandon Shepherd):**
+- **Frente:** a comida gigante cobre um bloco de palavras repetidas, que vira fundo. Uma das repetições tem que ficar legível.
+- **Bloco de palavras:** junte tudo num retângulo; letras parecidas nunca vizinhas; a palavra pequena vai numa barra cheia.
+- **Verso limpo:** nome grande, tipo pequeno na cor de destaque, descrição discreta. Um desenho bem apagado atrás de cada item ajuda a achar.
+- **Preço:** número grande e porção pequena. Tirar o cifrão é costume de restaurante caro; em promoção e delivery, mantenha o R$.
+- O fundo precisa fazer sentido: fogo sobre madeira parece incêndio, sobre metal parece churrasqueira.
+
 **Arte de pizzaria (PSD Flyer IA):** três cores tiradas do próprio tema, e tudo o que entra (fundo, roupa, folhas soltas) puxa para elas. A pizza vem na frente, maior que a pessoa. Se a fatia da mão e a pizza da mesa forem diferentes, dá para notar: use a mesma, sempre a do cliente. Folha e tomate soltos ganham desfoques diferentes, para dar profundidade. Erro a evitar: preço, título e contato pequenos.
 
 **Produto em movimento (Nour Art):** produto inclinado no ar, com a sombra solta embaixo. Faísca, fumaça e ingredientes seguem **a mesma direção** e apontam para ele. A sombra acompanha a forma da garrafa, com um fio de luz refletida na borda escura. Fundo quente com um toque da cor oposta no rótulo faz o produto saltar.
@@ -237,6 +278,8 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 **Série de posts (GraphiqVibe):** antes de abrir o programa, junte cores, fontes, formas e texturas da marca, escreva o texto de cada post e rabisque os nove quadros lado a lado. Mesma margem e mesmo tamanho de título em todos; o elemento se repete, a posição muda.
 
 **Carrossel que faz arrastar (GraphiqVibe):** cinco telas, uma tarefa em cada: gancho, promessa, explicação, emoção e pedido. Desenhe todas lado a lado. Uma foto **cortada na borda continua na tela seguinte**. Alterne a cor do fundo e mantenha grade e fontes. Se um lado pesa, ponha um pedaço menor da mesma foto no canto oposto. Na última, um pedido só, com espaço em volta.
+
+**Data comemorativa delicada (PSD Flyer IA):** fundo claro, flores só nos cantos, em tamanhos diferentes e um pouco desfocadas. Flor de fundo branco entra em Multiply, sem recorte. Para a cor do título, amplie um pedaço da própria flor, desfoque muito e prenda dentro das letras: tudo combina. Cuidado: tom claro sobre fundo claro some. Confira data e frase no celular.
 
 **Card político (Acesso Designer):** nome bem maior que o cargo, número dentro de um bloco próprio com a cor de destaque, faixa embaixo segurando o texto. Com três pessoas, a principal na frente e maior, as outras duas na mesma altura. Bandeira só como fundo, bem desfocada. Junte só quem é mesmo da chapa e autorizou.
 
@@ -292,6 +335,14 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 | Dupla exposição | segunda foto com `mix-blend-mode: screen` sobre a silhueta |
 | Dia virando noite | duas versões da foto empilhadas; a quente com `mask-image` de `radial-gradient` em cada lâmpada |
 | Papel e fotocópia | textura escaneada em `mix-blend-mode: darken` |
+| Chão molhado | cópia da cena com `transform: scaleY(-1)`, `blur(4px)` e `color-dodge`, com máscara de ruído achatado |
+| Chuva | três PNGs de ruído borrado na mesma direção (NumPy), em `screen` |
+| Tinta fora de registro | cada cor num SVG ou camada, uma com `translate` de 2 a 4 px, em `multiply` |
+| Título com a cor da foto | pedaço da foto desfocado como `background-image` com `background-clip: text` |
+| Recorte de tesoura | `clip-path: polygon()` na foto, a mesma forma maior e clara atrás e `drop-shadow` |
+| Produto branco colorido | cor chapada em `multiply`, com `mask-image` do recorte do produto |
+| Bloco de palavras | linhas de texto ajustadas à mesma largura (medir com JavaScript), repetidas atrás do produto |
+| Tirar o fio claro | espalhar a cor de dentro para a beirada antes de aplicar o alfa (NumPy/OpenCV) |
 
 **Na marca do Lindson (preto e amarelo):** fundo preto com brilho amarelo em 3 camadas atrás dele; contorno amarelo de um lado só; manchete pesada passando por trás do ombro; link na placa amarela, sempre em evidência; grão leve em tudo. Pele natural: o amarelo fica na borda, nunca no rosto inteiro.
 
@@ -309,6 +360,7 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] A pessoa faz sombra na letra que passa atrás dela?
 - [ ] A cor da luz aparece também no fundo, e não só na pessoa?
 - [ ] Comida: o branco está branco e o produto é o mesmo que o cliente entrega?
+- [ ] Comida: preço, contato e marca estão na arte e dá para ler no celular?
 - [ ] Desfoquei o título: algum buraco ou aperto entre as letras?
 - [ ] Mockup: a arte tem sombra **e** brilho do material?
 - [ ] Impresso: letra de 8 pontos ou mais, sangria e fontes em curvas?
