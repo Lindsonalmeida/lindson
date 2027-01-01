@@ -3,7 +3,7 @@
 > **Cópia.** O original fica na Central e é atualizado todo dia. Não edite aqui.
 > **Para:** todas as equipes que fazem arte, capa, card, flyer, cartaz ou thumbnail.
 > **Pesquisa:** YouTube, 10 vídeos novos por dia, a pedido do Lindson (começou em 26/12/2026).
-> **Volume:** 110 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
+> **Volume:** 120 vídeos até agora. Lista e diário ficam na Central: `dados/agencia/referencias/photoshop-alto-padrao/`.
 > **Como foi estudado:** a fala de cada aula lida inteira e algumas cenas conferidas na tela. Não é o vídeo assistido segundo a segundo.
 > Referência é para estudo. Nunca copie layout, foto ou texto de outro designer.
 
@@ -51,6 +51,12 @@
 
 **Sem recortar, pelo brilho (Blend If, Photoshop Training Channel):** dois cliques ao lado do nome da camada. O controle de cima esconde partes dela; o de baixo deixa o fundo passar na frente (nuvem cobrindo o objeto). Segure Alt para partir o controle ao meio e a passagem ficar macia. Para trocar um céu claro, use o canal azul.
 
+**Véu, renda, asa e plástico fino (PiXimperfect):** só sai bem de fundo liso ou de uma cor só. Com fundo cheio, troque a foto.
+1. Tecido fino: pincel de refino por cima da parte transparente **inteira**, não só na borda.
+2. Fundo de uma cor: selecione essa cor (Color Range), inverta e vire máscara. Limpe com pincel preto em Overlay.
+3. Tire a cor antiga que ficou **dentro** da transparência, mirando só nela.
+4. Em fundo escuro ou colorido, use duas cópias: a de baixo em Multiply, a de cima normal e só na parte sólida.
+
 **Foto pequena do cliente (Brendan Williams):** peça primeiro o arquivo original, sem passar pelo WhatsApp. Se não existir:
 1. Amplie até perto de 3000 px no lado maior (Image Size, Preserve Details 2.0), com redução de ruído perto de 50. No máximo, a pele vira plástico.
 2. Nitidez por High Pass em Overlay, perto de 40%.
@@ -68,6 +74,11 @@
 Longe = mais claro, com menos contraste, menos saturado e com a cor do céu. Perto = escuro e contrastado.
 
 **O céu manda (Nour Art):** em cenário, acerte primeiro a cor do céu ou da luz principal e só depois encaixe o resto, um plano por vez. Sol baixo pede luz quente e sombra fria em **todas** as camadas.
+
+**Encaixe por IA (Harmonize, Photoshop Training Channel):** um clique iguala luz, cor e sombra do objeto com o fundo. Serve para **produto e objeto**; nunca para pôr pessoa real em outro lugar nem trocar rosto.
+- A saída tem no máximo 1024 × 1024 px. Corte a tela perto do objeto (sem apagar o resto), deixando espaço para a sombra, gere e depois abra a tela de novo.
+- Devolva o grão e a nitidez que a IA apaga.
+- Confira rótulo, logo e cor do produto: a IA redesenha a peça. No exemplo dos óculos, a lente perdeu a cor.
 
 **Trocar a cor de um produto ou peça (PiXimperfect):**
 - **Já tem cor:** Hue/Saturation mirando só aquela cor. Se ela for parecida com a pele, máscara antes.
@@ -113,6 +124,12 @@ Sol direto = borda dura. Dia nublado ou estúdio = borda macia. A sombra fica do
 **Luz do cenário que toca o assunto (PiXimperfect):** para cada luz forte atrás, acenda a borda vizinha. Curves preso ao recorte, **clareando as sombras** e puxando para a cor da luz; máscara preta e pincel com fluxo de 5 a 10%.
 
 **Borda no mesmo foco do fundo:** fundo desfocado com recorte afiado parece papel colado. Desfoque um pouco só a beirada; rosto e olhos ficam nítidos.
+
+**Fundo desfocado sem aura (PHLEARN):** desfocar a foto inteira espalha a cor da pessoa em volta dela.
+1. Recorte a pessoa numa camada.
+2. Na camada de baixo, **apague a pessoa** e preencha com o fundo. Pode ficar imperfeito.
+3. Desfoque só essa camada, mais forte quanto mais longe, e ponha perto de 20% de grão.
+4. Fio de cabelo claro volta com uma cópia da foto em Lighten, só ali.
 
 **Vidro e líquido (Q28a):** separe a foto da garrafa em duas cópias, a dos escuros em Multiply e a dos claros em Screen, e o fundo aparece através dela. Uma versão desfocada do cenário dentro do vidro e reflexos de luz no chão completam. Na água, o reflexo tem que mostrar tudo o que está na margem.
 
@@ -185,6 +202,18 @@ Funciona em foto noturna, com luzes acesas.
 
 Só para mockup de peça, nunca para pôr marca na roupa de pessoa real.
 
+**Retrato em quatro cores, estilo cartaz de rua (Texturelabs):** preto, branco e dois tons do meio.
+1. Recorte de borda dura, sem nada macio.
+2. Abra as sombras da foto e simplifique várias vezes (filtro de pintura a óleo), até virar mancha limpa.
+3. Nos olhos e na boca, volte a versão menos simplificada. É o que guarda a semelhança.
+4. Reduza a quatro tons e troque cada um por uma cor da marca. Tudo o que entrar (raios, flor, pontos) obedece às mesmas quatro.
+
+Salva foto fraca de cliente, desde que o rosto tenha luz e sombra bem marcadas.
+
+**Fotocópia puxada (LetsPhotoshop):** duas cópias borradas na horizontal (500 e 1000 px numa foto de 2000), com o centro do rosto limpo. Por cima, preto e branco, linhas finas e grão, tudo na **mesma direção**. Bom para música, moda e evento; não use em retrato de político nem de profissional de saúde.
+
+**Palavra atravessada por um objeto (Alisson Pawilak):** palavra enorme atrás do objeto e, por cima, só o contorno fino dela. O pedaço coberto continua legível.
+
 **Cartaz bruto (DGH Graphic Design):** título gigante de borda gasta, fotos de tamanhos diferentes presas na grade (a larga ocupa duas colunas, o retrato uma) e um único efeito de pontos e papel sobre tudo. Iguale a luz das fotos **antes** do efeito. Preto e papel, com a cor guardada para um ou dois detalhes.
 
 **Anúncio de revista antiga (Jesse Nyberg):** foto grande em cima, frase forte no pé dela, coluna de texto pequeno embaixo e produto no canto. Letras e linhas bem juntas (perto de −25). A frase é metade da arte: escreva antes de cuidar do acabamento. A textura é real: imprima pequeno, escaneie e amplie, ou ponha papel e fotocópia escaneados em Darken, perto de 70%.
@@ -228,6 +257,8 @@ Junte tudo em uma camada nova (Ctrl+Alt+Shift+E), transforme em objeto inteligen
 2. Rosto e pescoço diferentes: monte um mapa de cor com a sombra e a luz **da própria pele**. Teste num risco; quando o risco sumir, está certo.
 3. Aplique na pele em modo Color, perto de 60%, sem pegar boca, olhos e bochecha. Um pouco de diferença é natural.
 
+**Dente e olho sem azul (Ronnix):** não esfrie a cor. Clareie pouco e tire **parte** da saturação, só no branco. Se alguém notar, passou do ponto. Não mude o formato do dente.
+
 **Comida que dá fome (tutvid):**
 1. Marque os defeitos numa camada de anotação antes de limpar. Assim nada escapa e você não limpa demais.
 2. Acerte o branco por algo branco de verdade: clara do ovo, prato, guardanapo.
@@ -249,6 +280,13 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 **Arte de pizzaria (PSD Flyer IA):** três cores tiradas do próprio tema, e tudo o que entra (fundo, roupa, folhas soltas) puxa para elas. A pizza vem na frente, maior que a pessoa. Se a fatia da mão e a pizza da mesa forem diferentes, dá para notar: use a mesma, sempre a do cliente. Folha e tomate soltos ganham desfoques diferentes, para dar profundidade. Erro a evitar: preço, título e contato pequenos.
 
 **Produto em movimento (Nour Art):** produto inclinado no ar, com a sombra solta embaixo. Faísca, fumaça e ingredientes seguem **a mesma direção** e apontam para ele. A sombra acompanha a forma da garrafa, com um fio de luz refletida na borda escura. Fundo quente com um toque da cor oposta no rótulo faz o produto saltar.
+
+**Bebida gelada e fruta (Nour Art):**
+- **Sombra com cor:** do amarelo, passe pelo laranja e pelo vermelho antes do escuro. Sombra marrom ou cinza mata o suco.
+- **Parte mais escura** um pouco para dentro da borda; na borda mesmo, um fio de luz refletida.
+- **Gotas com volume:** duas cópias da mesma foto de gotas, uma em Multiply só com os escuros e outra em Screen só com os brilhos. Apague perto da borda da garrafa.
+- **Fundo na cor oposta** à do produto (suco laranja, fundo verde-azulado), mais escuro nos cantos.
+- Cada fruta encostada na garrafa faz sombra de contato nela.
 
 ## 9. Cara de amador: recuse
 - Contorno claro em volta do recorte (sobra da foto antiga). Traço branco grosso, de adesivo, em thumbnail é escolha de estilo; fio claro sem querer é defeito.
@@ -277,6 +315,13 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 
 **Série de posts (GraphiqVibe):** antes de abrir o programa, junte cores, fontes, formas e texturas da marca, escreva o texto de cada post e rabisque os nove quadros lado a lado. Mesma margem e mesmo tamanho de título em todos; o elemento se repete, a posição muda.
 
+**Projeto com várias peças (Jesse Nyberg):** aprove **uma** peça principal antes de abrir as outras. Dela saem as regras do resto: duas fontes, um tipo de moldura e uma cor forte. No lugar de preto e branco puros, use um creme e a versão bem escura da cor principal. Fotos de origens diferentes recebem a mesma cor e a mesma textura. Pergunte ao cliente que símbolo é dele: no exemplo, a melhor ideia veio daí.
+
+**Série de negócio local (Alisson Pawilak):** pegue um sinal que todo mundo reconhece do ramo (a listra da barbearia, a toalha xadrez da pizzaria) e repita **fino**, no mesmo canto, em todos os posts. Três pautas que servem a quase todos:
+- **Agendamento:** a cadeira vazia esperando o cliente, com o WhatsApp.
+- **Oferta:** serviço e preço grande.
+- **Avaliação no Google:** só a nota verdadeira, conferida no dia, e o caminho para avaliar.
+
 **Carrossel que faz arrastar (GraphiqVibe):** cinco telas, uma tarefa em cada: gancho, promessa, explicação, emoção e pedido. Desenhe todas lado a lado. Uma foto **cortada na borda continua na tela seguinte**. Alterne a cor do fundo e mantenha grade e fontes. Se um lado pesa, ponha um pedaço menor da mesma foto no canto oposto. Na última, um pedido só, com espaço em volta.
 
 **Data comemorativa delicada (PSD Flyer IA):** fundo claro, flores só nos cantos, em tamanhos diferentes e um pouco desfocadas. Flor de fundo branco entra em Multiply, sem recorte. Para a cor do título, amplie um pedaço da própria flor, desfoque muito e prenda dentro das letras: tudo combina. Cuidado: tom claro sobre fundo claro some. Confira data e frase no celular.
@@ -294,6 +339,8 @@ O retoque melhora a foto, não o produto: não invente ingrediente nem aumente a
 **Área segura no feed:** arte de 1080 × 1350. Aulas antigas mandam caber no quadrado do meio; a grade do perfil hoje é mais alta que larga e corta um pouco **as laterais**. Deixe pelo menos 60 px livres de cada lado e confira no celular.
 
 **Arte que vende (Satori Graphics):** entrada (frase curta, maior contraste), prova logo ao lado (número ou imagem concreta) e ação isolada, com espaço em volta e uma cor só dela. É o lugar do nosso link.
+
+**Título 3D de thumbnail (iGust):** perto de oito cópias da palavra, cada uma 1 px para o lado e para baixo e um pouco mais escura. Depois, sombra preta de um lado e fio branco do outro. Fundo desfocado **e** escurecido. Combina com jogos e tecnologia; na marca do Lindson, prefira a letra chapada. Teste no tamanho da lista do YouTube, no fundo claro e no escuro.
 
 **Arte que circula (Carlo Productions):** uma história e uma foto. Pele em P&B e só a roupa em cor, um símbolo aceso atrás e poucas palavras.
 
@@ -343,6 +390,13 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 | Produto branco colorido | cor chapada em `multiply`, com `mask-image` do recorte do produto |
 | Bloco de palavras | linhas de texto ajustadas à mesma largura (medir com JavaScript), repetidas atrás do produto |
 | Tirar o fio claro | espalhar a cor de dentro para a beirada antes de aplicar o alfa (NumPy/OpenCV) |
+| Retrato em quatro cores | `cv2.bilateralFilter` ou `medianBlur` repetido, cortes em três níveis de cinza e uma cor para cada faixa (NumPy) |
+| Fundo desfocado sem aura | `cv2.inpaint` no lugar da pessoa, `blur` no fundo e o recorte nítido por cima |
+| Fotocópia puxada | média horizontal longa (NumPy) com máscara no centro e `repeating-linear-gradient` para as linhas |
+| Título 3D | vários `text-shadow` de 1 em 1 px, cada um mais escuro |
+| Palavra atravessada | o mesmo texto duas vezes: cheio atrás e só com `-webkit-text-stroke` na frente |
+| Listra que se repete | `repeating-linear-gradient` inclinado, numa faixa de 20 a 30 px |
+| Gotas com volume | a foto das gotas em `multiply` (só escuros) e em `screen` (só brilhos) |
 
 **Na marca do Lindson (preto e amarelo):** fundo preto com brilho amarelo em 3 camadas atrás dele; contorno amarelo de um lado só; manchete pesada passando por trás do ombro; link na placa amarela, sempre em evidência; grão leve em tudo. Pele natural: o amarelo fica na borda, nunca no rosto inteiro.
 
@@ -354,6 +408,8 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] Tem sombra onde encosta?
 - [ ] Objeto em cenário: o ponto de fuga cai no horizonte do fundo?
 - [ ] A borda do recorte tem o mesmo foco do fundo?
+- [ ] Fundo desfocado: sobrou alguma aura em volta da pessoa?
+- [ ] Usou IA no encaixe: rótulo, logo e cor do produto continuam iguais aos de verdade?
 - [ ] O grão cobre foto, fundo e texto por igual?
 - [ ] Link e texto legíveis no celular?
 - [ ] Nenhuma cena falsa com pessoa real?
@@ -361,6 +417,7 @@ As equipes geram arte por HTML fotografado e Python. O efeito equivalente (adapt
 - [ ] A cor da luz aparece também no fundo, e não só na pessoa?
 - [ ] Comida: o branco está branco e o produto é o mesmo que o cliente entrega?
 - [ ] Comida: preço, contato e marca estão na arte e dá para ler no celular?
+- [ ] Nota, preço e oferta são verdadeiros e foram conferidos hoje?
 - [ ] Desfoquei o título: algum buraco ou aperto entre as letras?
 - [ ] Mockup: a arte tem sombra **e** brilho do material?
 - [ ] Impresso: letra de 8 pontos ou mais, sangria e fontes em curvas?
